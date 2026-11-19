@@ -1,0 +1,2 @@
+# Only instance inheritance, repeated by forward chaining for longer paths.
+[inheritance: (?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?c) (?c <http://www.w3.org/2000/01/rdf-schema#subClassOf> ?parent) -> (?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?parent)]

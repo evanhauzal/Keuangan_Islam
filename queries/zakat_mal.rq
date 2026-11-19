@@ -1,0 +1,12 @@
+PREFIX kbr: <http://kbr.quran.expert/ontology#>
+SELECT DISTINCT ?kasus ?subjek ?namaAset ?nilai ?inferensi ?aturan ?ketentuan ?kodeAyat ?teksArab ?terjemahan WHERE {
+  { VALUES ?subjek { kbr:Kasus001 } BIND(?subjek AS ?kasus) }
+  UNION
+  { VALUES ?kasus { kbr:Kasus001 } ?kasus kbr:memilikiAset ?subjek . OPTIONAL { ?subjek kbr:namaAset ?namaAset } OPTIONAL { ?subjek kbr:nilaiRupiah ?nilai } }
+  OPTIONAL {
+    ?subjek a ?inferensi .
+    ?inferensi kbr:kodeAturan ?aturan ; kbr:ketentuan ?ketentuan ; kbr:didukungOleh ?dalil .
+    ?dalil kbr:kodeAyat ?kodeAyat ; kbr:teksArab ?teksArab ; kbr:terjemahanIndo ?terjemahan .
+  }
+}
+ORDER BY ?subjek ?aturan ?kodeAyat

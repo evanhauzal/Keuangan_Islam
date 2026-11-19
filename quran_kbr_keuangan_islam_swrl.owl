@@ -1,0 +1,2933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:kbr="http://kbr.quran.expert/ontology#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+>
+  <rdf:Description rdf:nodeID="N96b0ae5394a84bc6b49351eead214aeb">
+    <rdf:first rdf:nodeID="N447e18a007ed4f9dbd4c58b45b42122c"/>
+    <rdf:rest rdf:nodeID="N520c8a71bf42445fab07f531a9aea1df"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2cbe4f990d43405abe854df29d6ec3d6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BarangPribadiNonZakat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c2f9fb61f28425583a489699f620f5f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahIstri"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#i"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na605c8ebac05466c9de5097fd91132be">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahIstri"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahIstri"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#RaddLayak">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR15</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Ada sisa, tidak ada ashabah dalam subset, dan ada anak perempuan penerima radd.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS02">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS02</rdfs:label>
+    <swrl:body rdf:nodeID="N5d8860d4b2e54b31bc35b2bf2c79e7f4"/>
+    <swrl:head rdf:nodeID="Nb9b32a89b33f4023ba37aefa2c5685f3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9495269a9bdd42619c89f756b8d64003">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#n"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca12942b66bd4dc5861c657c0a45c732">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#RaddLayak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf67855c508e448c4bae9e944b6331c7b">
+    <rdf:first rdf:nodeID="Nb0ba2dc3017643a4859bf7f2b11c7c96"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#tanggalPerhitungan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0ba2dc3017643a4859bf7f2b11c7c96">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N8b1d6ec972fb4d2e840c1b21659c9e88"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd07e796915d3435d9e247b5cb9eb8bac">
+    <rdf:first rdf:nodeID="Nfdccca8d92304017aedbc6d99248bf30"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fa37dbdbaf145cd86773508d0ca5806">
+    <rdf:first rdf:nodeID="N8f3747f819874ae4ad924bd95e15d703"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR12">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR12</rdfs:label>
+    <swrl:body rdf:nodeID="N32de8381b38f4e38b23296efd3f2ce55"/>
+    <swrl:head rdf:nodeID="Nd781b6a1143f4db1a61f847441543287"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#ayahHidup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3758478399ed421ca1a293523987f3bc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7f6613fe1464ec590288322bf1233a1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#PenerimaRaddAnakPerempuan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncda24289028b46d3af35326316a1c2d9">
+    <rdf:first rdf:nodeID="N1626bb4990b542b79a5e2eeb687e2e00"/>
+    <rdf:rest rdf:nodeID="N108a0f2fceac4fc9ba921c05ecabe7f1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne36570d790a44dad8452b3dfab4a17a7">
+    <rdf:first rdf:nodeID="N0760a61bf3784db2bd5e610fa1080d4b"/>
+    <rdf:rest rdf:nodeID="N11aeb81790e2461f956ed65593494f20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#ibuHidup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd6c4064735ae447eb3c62ecf9c64fe71">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8251c31850244529e4be6f4a38969e6">
+    <rdf:first rdf:nodeID="N26e58d6a332641f1bf8ceef519f35114"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N76d3d3de60424c2483e708dcf9e1e606">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraRelevanIbu"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#SaudaraKandungTerhalangOlehAyah">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR13</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Saudara kandung terhalang oleh ayah dalam subset tercakup.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_176"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N369927930ff3493ebf30b91b4f8dd816">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianIbuSepertiga"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5279e494bab84f69be34314033e35879">
+    <rdf:first rdf:nodeID="Nd73ca0f439944afb883f287805b6d8f3"/>
+    <rdf:rest rdf:nodeID="N9f528fa09bf74c8a84e539417b1a2fb1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR11B">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR11B</rdfs:label>
+    <swrl:body rdf:nodeID="Nca5214d66ef849afbee562081ab2afef"/>
+    <swrl:head rdf:nodeID="Ne52c6409aeda48eea804763084236019"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e090a1dc6824bb7b1e11fd63b4e8ed6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">piutang_lancar</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e046020370944cda31b858e118e3b6e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#nisabTerpenuhi"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianSuamiSeperempat">
+    <kbr:ketentuan xml:lang="id">Bagian suami 1/4 sebelum penyesuaian.</kbr:ketentuan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR03</kbr:kodeAturan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ba812e0e59840e2b44c320741d38c25">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnak"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#haulTerpenuhi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment xml:lang="id">Fakta turunan aplikasi dari riwayat nilai dan tanggal berdasarkan satu tahun hijriah serta kebijakan fikih yang dipilih. Jika riwayat tidak cukup, jangan isi nilai false secara otomatis.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR15B">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR15B</rdfs:label>
+    <swrl:body rdf:nodeID="Nd2c40c95cfd24a2a909537426ae3ff9d"/>
+    <swrl:head rdf:nodeID="N29760b7e1deb4082a48cd5a42f294ea5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#jumlahSuami">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N36d1cb7ef4e54509836e8a47b3597bf6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a33cf6e15e741639d54ee48926e2512">
+    <rdf:first rdf:nodeID="Nd74b650b29da423889250846d7d51159"/>
+    <rdf:rest rdf:nodeID="N05347d605d1a4551875108b2273afe2c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a5509141109490fba4c08dc1fb95606">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Nca46a062abfe4c9b87f25892eeb6f11a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b29858fc314406e836ebffff715253a">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#IbuSepertigaSisaSuami">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR16</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Ibu memperoleh sepertiga sisa setelah bagian suami dalam umariyatain.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5edea50e6274ddea0d56d70ace9aa3e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#penyebutBagianTetap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#q"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7891035fe3f945c79775b739b38ee349">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#PiutangDagangLancar"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#IbuSepertigaSisaIstri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR16</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Ibu memperoleh sepertiga sisa setelah bagian istri dalam umariyatain.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N405023a6f0604f0fbcd9ea73f9b3633e">
+    <rdf:first rdf:nodeID="Naac9aefb367f47e5ba65374f150d9422"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasusZakatPribadi">
+    <rdfs:label xml:lang="id">Zakat harta pribadi</rdfs:label>
+    <rdfs:comment xml:lang="id">Satu kasus penghitungan per kelompok basis uang atau emas. Cakupan awal uang/tabungan dan emas simpanan. Hitung basis masing-masing; jika perlu penggabungan nisab, tunggu kebijakan fikih tervalidasi. Jangan hitung aset usaha dua kali. Utang pribadi dan kasus emas perhiasan/investasi memerlukan evaluasi lanjutan.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://baznas.go.id/artikel-show/Nisab-Zakat-Penghasilan%2C-Emas%2C-dan-Tabungan%3A-Panduan-Lengkap/2508"/>
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32de8381b38f4e38b23296efd3f2ce55">
+    <rdf:first rdf:nodeID="N8d4116608a894abd9d574be16c4424de"/>
+    <rdf:rest rdf:nodeID="N064b2a253b1645d6917a680ad4343101"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Necd3b5f3101c4fd4864435b509e5beb5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">kas_usaha</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56dbdb7f13c74353a24091a81766c553">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5147a7d12857495c9e2fca206d719a5a">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndfe6724f4ff242d28469e730c8e285c4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSuami"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne2b86d8b1d6e4ebfb91935a42c1fcf68">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#penyebutBagianTetap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#q"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#memilikiUtang">
+    <rdfs:range rdf:resource="http://kbr.quran.expert/ontology#Utang"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusKonsultasi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR16A">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR16A</rdfs:label>
+    <swrl:body rdf:nodeID="N5cec1137be5e4f5db1cb0e383d4aed06"/>
+    <swrl:head rdf:nodeID="Ndbaa1afbe6e54b5da03eeaeb990101ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N38e04b4b513a4388a6b61d1537cf2951">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnakLakiLaki"/>
+    <rdf:rest rdf:nodeID="N485422b0e80b4639810b11fef06674c2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#alokasiKepada">
+    <rdfs:range rdf:resource="http://kbr.quran.expert/ontology#AhliWaris"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#AlokasiAset"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf51ce29124a94249a92f410b3cb4bc99">
+    <rdf:first rdf:resource="urn:swrl:var#s"/>
+    <rdf:rest rdf:nodeID="N7c98a59856a643959ecd4ea76dc7b720"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f8cbc8af0134a01ba124202321589e3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N46217597c4174c858e40e042554f5919"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e1ee81ce5a745fc9d34d1981eaede95">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#pembilangBagianTetap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR08">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR08</rdfs:label>
+    <swrl:body rdf:nodeID="N96b9008b7d3c4b8bb13516909d0631f2"/>
+    <swrl:head rdf:nodeID="N0a62a4cd704d4246a752338ebc61630b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#memilikiCalonAhliWaris">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://kbr.quran.expert/ontology#AhliWaris"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N013159e9ed8d4a9a9eb3bb1e4c88eb44">
+    <rdf:first rdf:nodeID="N6c55a20b499e4951babbfe4733c50165"/>
+    <rdf:rest rdf:nodeID="N8b95518276ce427cbab744351020da36"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb771a6a7c37d40a8b8cb241f9213c0e4">
+    <rdf:first rdf:nodeID="N09e79171083444f5ba6966a7264339b0"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#EmasSimpananZakat">
+    <kbr:ketentuan xml:lang="id">Emas simpanan kandidat basis zakat emas; perhiasan tidak dicakup.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_009_034"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_009_035"/>
+    <kbr:kodeAturan>AS02</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N390076696a934327acd0df2d0ccb54fb">
+    <rdf:first rdf:nodeID="Na04a103062954d0cbcd8f8aab8b53945"/>
+    <rdf:rest rdf:nodeID="Nb18d92c404a04e53bc28a8905fa2b090"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR04">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR04</rdfs:label>
+    <swrl:body rdf:nodeID="N8a9dc81912da484ea1f0d5f5fd69706b"/>
+    <swrl:head rdf:nodeID="N1265e01b6d2f4717b8597fe18a2ff957"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe4926664ebd4b7788ef101ead1b5a15">
+    <rdf:first rdf:nodeID="Na82f8709a3744c899476c9a4b23eb3dd"/>
+    <rdf:rest rdf:nodeID="Ne40c20f3c54c4fd6b2f7c5f3f6ed9560"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N583750148fbd4513b0ece6a2391bffe2">
+    <rdf:first rdf:nodeID="N493dc66468e64de5a3badd9c4dd23b7e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1db2b17d9364475cbb88330b55ca4950">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N07ab4cc261214aed90e805d1cd3d81d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5e444ae652e4f03868bccedf315154a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianDasarAyahSeperenam"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1b80717acc594742b980281b10365ca4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#bagianTetapSelesai"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7fa425cb4f4c4a84ab4b06cc5625c90c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakLakiLaki"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#l"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS06">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS06</rdfs:label>
+    <swrl:body rdf:nodeID="Nd3aa0b84b8e74d6194bcbfa495c91f1a"/>
+    <swrl:head rdf:nodeID="Nf4f7ec38e6ff426d95b0aec39db2aeac"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0d9814c24d14ef4b34a6bb18a9d4071">
+    <rdf:first rdf:nodeID="Ndfe6724f4ff242d28469e730c8e285c4"/>
+    <rdf:rest rdf:nodeID="N56f734fb9a9740b19679ca0f4a94cced"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#AyahPenerimaSisa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR12</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Ayah berhak atas sisa ketika tidak ada anak laki-laki dalam subset tercakup.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08a57ac4ab0c41c1920db1114227c94a">
+    <rdf:first rdf:nodeID="N81058c5fd2424ec5a0f2ae313fe5a921"/>
+    <rdf:rest rdf:nodeID="Na82067306c85426cad6c731c1c5bf99b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianIstriSeperdelapan">
+    <kbr:ketentuan xml:lang="id">Bagian kolektif istri 1/8 sebelum penyesuaian.</kbr:ketentuan>
+    <kbr:kodeAturan>WR01</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bbfbafe5da7422391c0881279041264">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc760bd49d0df4a5fac38815804c3942d">
+    <rdf:first rdf:nodeID="Nc718e07732dd4e0eac67bc42e68a4557"/>
+    <rdf:rest rdf:nodeID="Ncda24289028b46d3af35326316a1c2d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf820985e08d942d1bdac848147da9f92">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakLakiLaki"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnakLakiLaki"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5635af8ee7e04766991344d448b45072">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7c411a4e91c34629b1d0a7c7a1ed1182">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakLakiLaki"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnakLakiLaki"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR15A">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR15A</rdfs:label>
+    <swrl:body rdf:nodeID="Nbd757d4ba2e14202991d703c05f53180"/>
+    <swrl:head rdf:nodeID="N78b58f67ef2f4224b622d7e113dc0086"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_009_103">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">خُذْ مِنْ أَمْوَٰلِهِمْ صَدَقَةًۭ تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَوٰتَكَ سَكَنٌۭ لَّهُمْ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ</kbr:teksArab>
+    <kbr:kodeAyat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9:103</kbr:kodeAyat>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ambillah zakat dari sebagian harta mereka, dengan zakat itu kamu membersihkan dan mensucikan mereka dan mendoalah untuk mereka. Sesungguhnya doa kamu itu (menjadi) ketenteraman jiwa bagi mereka. Dan Allah Maha Mendengar lagi Maha Mengetahui.</kbr:terjemahanIndo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0760a61bf3784db2bd5e610fa1080d4b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#penyebutBagianTetap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#q"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N653598102ff44471abf1c66049f6a7a5">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnak"/>
+    <rdf:rest rdf:nodeID="N5ff3005bad0047398a0d7f194341348f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3eb0fe91eae4b68969733d843c8a027">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#PenerimaRaddIbu"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N224fe86014dd4f74a7bdaf0951bb0d68">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasDagang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f08faa7dbb3457594fcb6d820ff6107">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#pembilangBagianTetap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf4f715ddca0a47de9c4d18d95042db43">
+    <rdf:first rdf:nodeID="N30a1b57abc7e4398818f9538b50a8ae2"/>
+    <rdf:rest rdf:nodeID="Ne6c915212b904bcfa9eb42b022bd94d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2062fb2a7d564763a27488b66e13d08c">
+    <rdf:first rdf:nodeID="N3758478399ed421ca1a293523987f3bc"/>
+    <rdf:rest rdf:nodeID="Nae5d96db99b740bc8cf20abaedc21c69"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N493dc66468e64de5a3badd9c4dd23b7e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#SaudaraKandungTerhalangOlehAyah"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf597090bdb043148e27499c37d5dfed">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianAnakPerempuanDuaPertiga"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd73ca0f439944afb883f287805b6d8f3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N27367af9de094efea67fb10c4379abaa">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_002_043">
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ</kbr:teksArab>
+    <kbr:kodeAyat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2:43</kbr:kodeAyat>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dan dirikanlah shalat, tunaikanlah zakat dan ruku'lah beserta orang-orang yang ruku'.</kbr:terjemahanIndo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae3f7a8e20ee45ca8f14d1743eb4dca4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahIstri"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#i"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbaedef75775b42dc94c2bd56135e6c7c">
+    <rdf:first rdf:nodeID="Nf26c0abef4654e42b8fe6ce2714e02e2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS04">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS04</rdfs:label>
+    <swrl:body rdf:nodeID="Nbaa17b8973534422a7814e63e5486fda"/>
+    <swrl:head rdf:nodeID="Nf56015b34c8f43829ee49967d0518af7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR05">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR05</rdfs:label>
+    <swrl:body rdf:nodeID="Ncaf4bae0261d489287d893a0210c93f9"/>
+    <swrl:head rdf:nodeID="N16f9061546244a59a429c55d2bdbe1f6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ce0113bde8e4b7782423d603b29a0dc">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4ccef7a93bb3419986b98ad03beb496f">
+    <rdf:first rdf:nodeID="Nfd6a223889ec47d285fab95f4843f923"/>
+    <rdf:rest rdf:nodeID="N0dd2c949eb484471ab13b9f35efbf19d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6738b28f27b4e4381f986ee29d9abd4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1626bb4990b542b79a5e2eeb687e2e00">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahIstri"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahIstri"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b3d0001b00a42959fac279a4ccb97a3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simpanan</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f94ae61f9e542708b351a34fd39cd16">
+    <rdf:first rdf:nodeID="Nbc1b5f963ca74bb38f19e2776ebdf0da"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd74b650b29da423889250846d7d51159">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraKandung"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9d2d3fe9fdf42f0a93c2cab79318b4f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianAnakPerempuanDuaPertiga"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na82f8709a3744c899476c9a4b23eb3dd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf609f7e7d04b44b4a0b20ca2153c9a21">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ibuHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09e79171083444f5ba6966a7264339b0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianIstriSeperempat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nebc18f28fe4d41c2b0f2defb71209d50">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#AyahPenerimaSisa"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd691da4c6bc94b6187c0bcc7bc56fca1">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnakPerempuan"/>
+    <rdf:rest rdf:nodeID="N8f0c8ccba7ac46e78d15a5e1f71a95f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N669cb8c485a945c1b83c3032f71c6556">
+    <rdf:first rdf:nodeID="N38e81602062a417c9b2501405ae6b08b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne38998d5e80047babf8a38d676bf0151">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSuami"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4e61d0881fab494c952443d4fa19d389">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N952b0813dbad419d900893ef04b70ad0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N00d1350cd4cd406ba4a8709448a94713">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N6cd4664d44834a0a9fbc902e05775148"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N161b37f4113041beba55ca1bd043e772">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#PenerimaRaddAnakPerempuan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR15</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Anak perempuan adalah penerima radd dalam subset yang memenuhi syarat.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#faktaKeluargaLengkap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7e934ef431de43ccaa96f1e9b8d8a54b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N1fd1abe56a6b4b0e924cb5bd97b20119"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a1dbf063a91457b990ca20de4986255">
+    <rdf:first rdf:nodeID="Na5e444ae652e4f03868bccedf315154a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5f174bd0ca84414aa34a52fa836145c">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N980175b863dc4281adb24bac98110139">
+    <rdf:first rdf:nodeID="Ncb7c2328326f4fdb8f480bfac8f8f87a"/>
+    <rdf:rest rdf:nodeID="N052f2db2890e4c6fb64342e2725c16cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3dda91acc8c24b07b1c8f4662817c6fa">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakLakiLaki"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnakLakiLaki"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndd3402bc87bf4172a3d127dafbe0c52d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N5cdf1f6617e04d6da42cb60b4d231a1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#kodeAyat">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee68ffed7eee4314abb8a9b058acf8ec">
+    <rdf:first rdf:nodeID="Nddfd4e01e3e04bf8a266c0319e9bb208"/>
+    <rdf:rest rdf:nodeID="N713aa09b15e44f1e8faa931e5db7049a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3aa0b84b8e74d6194bcbfa495c91f1a">
+    <rdf:first rdf:nodeID="N2723672e6df3454cb9ecd4c1ce53b0e6"/>
+    <rdf:rest rdf:nodeID="N2b0ea0f1dfcb40e48b609ea271412506"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#AlokasiAset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="id">Skema keluaran CSP, belum solver: setiap aset tak terbagi maksimal satu penerima; aset likuid bisa dibagi; jumlah alokasi per orang harus sama hak final; total sesuai aset bersih tersedia; jika tidak feasible, jangan memaksakan solusi. Pembagian fisik membutuhkan persetujuan.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Aset">
+    <rdfs:comment xml:lang="id">Satu individu per aset dan kasus; tujuan adalah fakta penggunaan, bukan status hukum. Nilai nominal merupakan bagian milik subjek (hindari menghitung aset bersama atau ganda).</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N44773dad15dd42d4a4a1aded7a696bff">
+    <rdf:first rdf:resource="urn:swrl:var#n"/>
+    <rdf:rest rdf:nodeID="Na5f174bd0ca84414aa34a52fa836145c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbfb6778ea2694acb9b80bfe01749621c">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda065674789d476e8b542bf6113c43b8">
+    <rdf:first rdf:nodeID="Nd4e2dba73389421b8e03756500b309df"/>
+    <rdf:rest rdf:nodeID="N6606dfbebde441d79ec5e08a30187488"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f37c0e800af47e0a399e2a9c4587ff0">
+    <rdf:first rdf:nodeID="N34ddb7276860425b8ea79487e94e79be"/>
+    <rdf:rest rdf:nodeID="Nf4f715ddca0a47de9c4d18d95042db43"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N038e92c1c48942faa2192f0bd597a4bb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1040ad732c54e1b8de737ecebdf599b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N8dedc0460cfd4bdf8acf4dac8f348909"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na4f1ce15f7b544108701c4cb92779551">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N34fa98c27e324bc4b671d04225afbad3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N37c38e204cbf4de4a5b826d54bf690d3">
+    <rdf:first rdf:nodeID="N1a5509141109490fba4c08dc1fb95606"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology">
+    <rdfs:label xml:lang="id">HIKMAH – Sistem Pakar Keuangan dan Kewajiban Harta Islam</rdfs:label>
+    <owl:versionInfo>4.1.0</owl:versionInfo>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="id">Prototipe akademik: faraid, zakat harta pribadi, zakat perdagangan. Aturan SWRL menggantikan 18 definisi equivalentClass lama dan menghasilkan klasifikasi satu arah. Input kasus harus tervalidasi (termasuk datatype, kelengkapan, cakupan); jumlahAnak, nisab dan haul adalah fakta turunan aplikasi. Aturan fikih perlu validasi pakar. Jena memerlukan penerjemahan SWRL ke Jena Rules dan inferensi hierarki superclass. Tanpa RAG/LLM.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0a62a4cd704d4246a752338ebc61630b">
+    <rdf:first rdf:nodeID="N7310b2bda97a4f58b3f009c415a669eb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4e6a3221189544c1a7886ba68bd116f8">
+    <rdf:first rdf:nodeID="N768e2b5bf64b4f1287d3d9496bbeadfc"/>
+    <rdf:rest rdf:nodeID="Nbe4926664ebd4b7788ef101ead1b5a15"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N627cde8536344a6bbcf57f8c9eff6b61">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9cbd9cf887864c7685c48ca850b059fa">
+    <rdf:first rdf:nodeID="Nd3bfe5fb45ed4b3ea9262a8e16d51e05"/>
+    <rdf:rest rdf:nodeID="Nccb1e5201fbe47cf8be50bec9a9648c0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbf43a4063b2849778ffff5c4f6c2cccd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">operasional</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR03">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR03</rdfs:label>
+    <swrl:body rdf:nodeID="N471c904e925e4655adfb9265d9f70006"/>
+    <swrl:head rdf:nodeID="N9e499200f58a407fb1afa0ea347cfefc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7185458ad9c94099b320648ba16235cc">
+    <rdf:first rdf:nodeID="Nc1585f92b4354f7987cddf2463652523"/>
+    <rdf:rest rdf:nodeID="N1004476a85c84fa6942543b5e0da1281"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbdf0c232580947a2a4ca272bd39b4938">
+    <rdf:first rdf:nodeID="N21ff4a8e6ead4e70840ddc4bb722b6f4"/>
+    <rdf:rest rdf:nodeID="N960b048d8cd64ee895d94a86f21087ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd01ede488ef34478bbe9e2f70792e30c">
+    <rdf:first rdf:nodeID="N801c4d93b94b48e682a678601b387c06"/>
+    <rdf:rest rdf:nodeID="Ndf36fb1ffaaa4c4aa5c417ab35b09a70"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf51b62451f3f4fe1bbeffd6e9f62a991">
+    <rdf:first rdf:nodeID="N676f764bfb674eda8020278074143182"/>
+    <rdf:rest rdf:nodeID="N8764d429fccb49b4adadbae126649e6f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6123708c7ad04f8eac6bf0748a4cc858">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Barang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9deead2d23c4c2fb9940a7fdcfa0dcf">
+    <rdf:first rdf:nodeID="N7e046020370944cda31b858e118e3b6e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c3dd6f53cdd4e5c86229cf5d576e8ea">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ibuHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94037b1ac2564ea38a2acee6bacd9a61">
+    <rdf:first rdf:nodeID="N03315739f0e8428388220054d3a7479d"/>
+    <rdf:rest rdf:nodeID="Nff9f6f8a48374fd7ba78207f15942fed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N14498e9495f2418fa0647592aa6b6449">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#StokDagang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N38e81602062a417c9b2501405ae6b08b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianAnakPerempuanTunggal"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_004_176">
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">يَسْتَفْتُونَكَ قُلِ ٱللَّهُ يُفْتِيكُمْ فِى ٱلْكَلَٰلَةِ ۚ إِنِ ٱمْرُؤٌا۟ هَلَكَ لَيْسَ لَهُۥ وَلَدٌۭ وَلَهُۥٓ أُخْتٌۭ فَلَهَا نِصْفُ مَا تَرَكَ ۚ وَهُوَ يَرِثُهَآ إِن لَّمْ يَكُن لَّهَا وَلَدٌۭ ۚ فَإِن كَانَتَا ٱثْنَتَيْنِ فَلَهُمَا ٱلثُّلُثَانِ مِمَّا تَرَكَ ۚ وَإِن كَانُوٓا۟ إِخْوَةًۭ رِّجَالًۭا وَنِسَآءًۭ فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۗ يُبَيِّنُ ٱللَّهُ لَكُمْ أَن تَضِلُّوا۟ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۢ</kbr:teksArab>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mereka meminta fatwa kepadamu (tentang kalalah). Katakanlah: "Allah memberi fatwa kepadamu tentang kalalah (yaitu): jika seorang meninggal dunia, dan ia tidak mempunyai anak dan mempunyai saudara perempuan, maka bagi saudaranya yang perempuan itu seperdua dari harta yang ditinggalkannya, dan saudaranya yang laki-laki mempusakai (seluruh harta saudara perempuan), jika ia tidak mempunyai anak; tetapi jika saudara perempuan itu dua orang, maka bagi keduanya dua pertiga dari harta yang ditinggalkan oleh yang meninggal. Dan jika mereka (ahli waris itu terdiri dari) saudara-saudara laki dan perempuan, maka bahagian seorang saudara laki-laki sebanyak bahagian dua orang saudara perempuan. Allah menerangkan (hukum ini) kepadamu, supaya kamu tidak sesat. Dan Allah Maha Mengetahui segala sesuatu.</kbr:terjemahanIndo>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <kbr:kodeAyat>4:176</kbr:kodeAyat>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66bcec924b244bee9261ab700ab4f1dc">
+    <rdf:first rdf:nodeID="N65d4f909401d40fc8ad18687d71c617b"/>
+    <rdf:rest rdf:nodeID="N7a6bd8310ed44623989ebc63877197bc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#beratEmasGram">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Emas"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a6cb5029a3245fd941da65b97dd06fb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Nde131884327341a7af2ea4fac86899ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb8b368a5028a45b0a56ccb4f6b660ab6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5574ab635dc74b20af35b5876254b4a1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6786b7af268444328d11cc8dda401f4a">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b0299c947cc4948ba3ed471b4fc2f0e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Barang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na51bdbf36fb94b458fa8619c3fe15ce9">
+    <rdf:first rdf:resource="urn:swrl:var#u"/>
+    <rdf:rest rdf:nodeID="N7c94d7608f79445e87f1c7e80c34ff80"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbaa1afbe6e54b5da03eeaeb990101ff">
+    <rdf:first rdf:nodeID="N1bb37b87c0c34f2d941bfbf8859a2e81"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR07">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR07</rdfs:label>
+    <swrl:body rdf:nodeID="N924d0031334b47cb9ed2c419b58a7686"/>
+    <swrl:head rdf:nodeID="N95b4a2f1b15f4c70ad241e628938136f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b82e9bff78d461fb814533c6a3e587f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N857081b20223458ba4d1337f0f5ea42c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1bc9a790edf245cc9117534d5a917113">
+    <rdf:first rdf:nodeID="N1db2b17d9364475cbb88330b55ca4950"/>
+    <rdf:rest rdf:nodeID="N0d968312f919412c9d9bf67452a04b07"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb68bd07621a641158788745af88ae9a1">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95d11ace12884f5d8b02a1672f2c8c3c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Uang">
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf26c0abef4654e42b8fe6ce2714e02e2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N86554259b479484fbee82498a57eeb9f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92b7e3ff09714c4d9807668cc65b161c">
+    <rdf:first rdf:nodeID="N36d1cb7ef4e54509836e8a47b3597bf6"/>
+    <rdf:rest rdf:nodeID="N4e16a5c13d024bafbc5b589c3124c674"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c55a20b499e4951babbfe4733c50165">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraKandung"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8cf460b6ad5b4f698c7d89fb9c91a4c4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#bagianTetapSelesai"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae4a094c882544cb8d2c683bc55672c1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Uang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR15C">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR15C</rdfs:label>
+    <swrl:body rdf:nodeID="N0c38af6cfa7b4b56bd16576a5bdb60a7"/>
+    <swrl:head rdf:nodeID="N4a80fd6be0564d099ae86eb17392d339"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#ZakatWajibDalamCakupan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:ketentuan xml:lang="id">Indikasi wajib zakat dalam cakupan apabila tiga hasil evaluasi terkonfirmasi. Tarif 2,5% untuk basis yang memenuhi syarat. Tidak aktif jika fakta belum diketahui.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_009_103"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_002_043"/>
+    <kbr:kodeAturan>ZK01</kbr:kodeAturan>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30003c44b39d42ff9e116c7b464d3ea8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#EmasSimpananZakat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#AnakLakiLakiAshabah">
+    <kbr:ketentuan xml:lang="id">Anak laki-laki menerima sisa; bila ada anak perempuan, bobot masing-masing 2 dan 1. Hitung berdasarkan jumlah anak aktual.</kbr:ketentuan>
+    <kbr:kodeAturan>WR07</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc718e07732dd4e0eac67bc42e68a4557">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N801c4d93b94b48e682a678601b387c06">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d44cb2844ae40768378a32f4a6d1935">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianAnakPerempuanTunggal"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3f16d9488c04a98bb0635cb0273faa1">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N71ea0bb847bc4a36bc7bb894d8714a5c">
+    <rdf:first rdf:nodeID="Ndd3402bc87bf4172a3d127dafbe0c52d"/>
+    <rdf:rest rdf:nodeID="Nd935e88ab10942c586b1991592c357a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR09">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR09</rdfs:label>
+    <swrl:body rdf:nodeID="Na6f26381695b4beb9622a83ae5953713"/>
+    <swrl:head rdf:nodeID="N669cb8c485a945c1b83c3032f71c6556"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b1d6ec972fb4d2e840c1b21659c9e88">
+    <rdf:first rdf:resource="urn:swrl:var#s"/>
+    <rdf:rest rdf:nodeID="Nc02dec3607c240eba0040b9dd72f9181"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef5c36dfd8f943189ff9ead246433153">
+    <rdf:first rdf:nodeID="Na69a90dd26cf448c824af0ebd89c7302"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34ddb7276860425b8ea79487e94e79be">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ibuHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N20fd740f87ad43f2a05bd03295bcab9e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2dad2168cad14d5f86535414590f0267">
+    <rdf:first rdf:resource="urn:swrl:var#p"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N960b048d8cd64ee895d94a86f21087ba">
+    <rdf:first rdf:nodeID="N30874006bab84534bf2d17dd81c26003"/>
+    <rdf:rest rdf:nodeID="N0c1f52ab99494dad85314aaba46715a9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#q">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#nilaiBasisZakat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N58734f6ce4b14a5aba42dd87ab32cf7d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#AsetSimpananZakat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR17">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR17</rdfs:label>
+    <swrl:body rdf:nodeID="N68022c4ef8964587b8717949904bb758"/>
+    <swrl:head rdf:nodeID="Nd07e796915d3435d9e247b5cb9eb8bac"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N16f9061546244a59a429c55d2bdbe1f6">
+    <rdf:first rdf:nodeID="N61c0a68f514e4fc49c8b7ab1a8c3df86"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#namaAset">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65d4f909401d40fc8ad18687d71c617b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraRelevanIbu"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc056d548978a4450b53bd88b82a03bd8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraRelevanIbu"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_004_007">
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bagi orang laki-laki ada hak bagian dari harta peninggalan ibu-bapa dan kerabatnya, dan bagi orang wanita ada hak bagian (pula) dari harta peninggalan ibu-bapa dan kerabatnya, baik sedikit atau banyak menurut bahagian yang telah ditetapkan.</kbr:terjemahanIndo>
+    <kbr:kodeAyat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4:7</kbr:kodeAyat>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">لِّلرِّجَالِ نَصِيبٌۭ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ وَلِلنِّسَآءِ نَصِيبٌۭ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًۭا مَّفْرُوضًۭا</kbr:teksArab>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce54fd590aa049dbae1ec3101a5a746e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#pembilangBagianTetap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd757d4ba2e14202991d703c05f53180">
+    <rdf:first rdf:nodeID="Nc3eb284af2014ebeae1fc15dc2ad5491"/>
+    <rdf:rest rdf:nodeID="Nc9f6434a64104e4097ee02762531c0b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#tanggalJatuhTempo">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Utang"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff9f6f8a48374fd7ba78207f15942fed">
+    <rdf:first rdf:nodeID="N9495269a9bdd42619c89f756b8d64003"/>
+    <rdf:rest rdf:nodeID="Ndacd51792a0440438cc8a5d91ec2e69a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N88809bafd3854fe39ba6f6b7d16f1d8e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Ne7e5e40f33bf467ab62320cfa8a14aeb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR10">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR10</rdfs:label>
+    <swrl:body rdf:nodeID="Ne344b64de8ea4624ac3500d776afe066"/>
+    <swrl:head rdf:nodeID="N59e88cb149d94ff9b04a71db196f1b1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#penyebutBagianTetap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc06d970d06743c79f78f5a4e36db094">
+    <rdf:first rdf:nodeID="Nd801f7c552b2476fa1f5fbd3f9f9c61e"/>
+    <rdf:rest rdf:nodeID="N3fa37dbdbaf145cd86773508d0ca5806"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS01">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS01</rdfs:label>
+    <swrl:body rdf:nodeID="Na695b28cdb9c455eac5d9da95f54a37c"/>
+    <swrl:head rdf:nodeID="N6e04b3af1d28434d9deea0c1a3565207"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na844f4bb9b3e4c3ebd9423839d2bb7d2">
+    <rdf:first rdf:nodeID="Ne38998d5e80047babf8a38d676bf0151"/>
+    <rdf:rest rdf:nodeID="N5af99fc68810486cb207ef13feb57b97"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd86cb695bbc14ffb8d1ccf69708d6d98">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86554259b479484fbee82498a57eeb9f">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahSaudaraKandung"/>
+    <rdf:rest rdf:nodeID="Nf14023eb8294441eb725853f3831e97b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#kategoriBasisZakat">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndeecc2b405fd48d89a96cfe98dc9cba2">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahIstri"/>
+    <rdf:rest rdf:nodeID="N4536aea11a674d218ac5b8643ea4763a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf8fc339e67f9476eb0e37e1f3df18e77">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Na51bdbf36fb94b458fa8619c3fe15ce9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfa3b93e7401746b481707c767b98505f">
+    <rdf:first rdf:nodeID="Nd86cb695bbc14ffb8d1ccf69708d6d98"/>
+    <rdf:rest rdf:nodeID="N3a923560d5fc4a5ca9c53185f482cf8d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne344b64de8ea4624ac3500d776afe066">
+    <rdf:first rdf:nodeID="N2716cbe253504a329a7525daa2e8742b"/>
+    <rdf:rest rdf:nodeID="N47391b5b36a6465490b6ebced833d6cc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahAnakLakiLaki">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1fd1abe56a6b4b0e924cb5bd97b20119">
+    <rdf:first rdf:resource="urn:swrl:var#p"/>
+    <rdf:rest rdf:nodeID="N14b66116af27493b90f15b8a33f77bf0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#pengurangLainSah">
+    <rdfs:comment xml:lang="id">Bukan modul wasiat. Hanya nominal pengurangan yang sudah ditetapkan secara sah; jika ada kewajiban belum selesai/arbitrase, rujuk pakar.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndacd51792a0440438cc8a5d91ec2e69a">
+    <rdf:first rdf:nodeID="N970e2cab70d8421e900a64018c8ba504"/>
+    <rdf:rest rdf:nodeID="Nf51b62451f3f4fe1bbeffd6e9f62a991"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6942f671eb944ceb9892f40bbbe5f2d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda8a48f533dc4e2ba86e50b82cff88cb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc1b5f963ca74bb38f19e2776ebdf0da">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianAnakPerempuanDuaPertiga"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93ed753ca6eb4593a6f7c62c889bcb20">
+    <rdf:first rdf:resource="urn:swrl:var#p"/>
+    <rdf:rest rdf:nodeID="N354734a65d2743b489aa2c0089ae6f1c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N84ce542cf5884b64afa5fec5e0209a2c">
+    <rdf:first rdf:nodeID="N627cde8536344a6bbcf57f8c9eff6b61"/>
+    <rdf:rest rdf:nodeID="Nbed9938010424bbd8abc704108235dca"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfdccca8d92304017aedbc6d99248bf30">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#TidakAdaAshabahTercakup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb060f53104f472c9d43378024e47b22">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N471c904e925e4655adfb9265d9f70006">
+    <rdf:first rdf:nodeID="N6916505ee7c44fd182cfb18149ffec5d"/>
+    <rdf:rest rdf:nodeID="N532ff50b8b8b42c3b45914fbce54c06d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N354e916eb7df4d1abc26f47c61744d06">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Ndeecc2b405fd48d89a96cfe98dc9cba2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#p">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahSuami">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nafc8d780af8745d587517b15ce3a9b5e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianIbuSepertiga"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13f326a5f36b4feab4847a3f2e11426f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Emas"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf5e1229da0454471bac3126e62006801">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30a1b57abc7e4398818f9538b50a8ae2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a0222a8d07f471bac8c910707c4f20b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Nfc20367fbf87445ab98e029ed9f51a77"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1deed07f270743d9a01077042d2bd69c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N653598102ff44471abf1c66049f6a7a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b1bf049382a45b7981c4b56d45acbd3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pribadi</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N40c7f2ca4ce443f98bab44e7f6b9aac2">
+    <rdf:first rdf:nodeID="N3dda91acc8c24b07b1c8f4662817c6fa"/>
+    <rdf:rest rdf:nodeID="Nd50147f0ec7b4858aa95eb4824038520"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_009_035">
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">يَوْمَ يُحْمَىٰ عَلَيْهَا فِى نَارِ جَهَنَّمَ فَتُكْوَىٰ بِهَا جِبَاهُهُمْ وَجُنُوبُهُمْ وَظُهُورُهُمْ ۖ هَٰذَا مَا كَنَزْتُمْ لِأَنفُسِكُمْ فَذُوقُوا۟ مَا كُنتُمْ تَكْنِزُونَ</kbr:teksArab>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pada hari dipanaskan emas perak itu dalam neraka jahannam, lalu dibakar dengannya dahi mereka, lambung dan punggung mereka (lalu dikatakan) kepada mereka: "Inilah harta bendamu yang kamu simpan untuk dirimu sendiri, maka rasakanlah sekarang (akibat dari) apa yang kamu simpan itu".</kbr:terjemahanIndo>
+    <kbr:kodeAyat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9:35</kbr:kodeAyat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BarangPribadiNonZakat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:ketentuan xml:lang="id">Barang penggunaan pribadi bukan objek zakat uang/emas atau stok dagang; bukan pengecualian dari warisan.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_009_103"/>
+    <kbr:kodeAturan>AS06</kbr:kodeAturan>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N713aa09b15e44f1e8faa931e5db7049a">
+    <rdf:first rdf:nodeID="N0a2343916e2e4cf59bd886c67a886810"/>
+    <rdf:rest rdf:nodeID="Nbd1cf11cd53f4cb1992517253fba5eb9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8f3747f819874ae4ad924bd95e15d703">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N8ebb3588ba0343f3b96857311b3cf248"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae5d96db99b740bc8cf20abaedc21c69">
+    <rdf:first rdf:nodeID="N655b6626673c4dcdafa1c5d69f2a9724"/>
+    <rdf:rest rdf:nodeID="Ne6a1e5ce4edb4c70a5af28abb69e178c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b4de12f661e4348a7889412a11fb23c">
+    <rdf:first rdf:nodeID="N7dc3e2f38c0c46f2947cb630a6dd8603"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nddfd4e01e3e04bf8a266c0319e9bb208">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N38e04b4b513a4388a6b61d1537cf2951"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b0ea0f1dfcb40e48b609ea271412506">
+    <rdf:first rdf:nodeID="N9b1bf049382a45b7981c4b56d45acbd3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81058c5fd2424ec5a0f2ae313fe5a921">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N871f1fe883ab4835b0e4434688916f8e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Na9d4aaf61d304e9c9d683468a0742637"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS05">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS05</rdfs:label>
+    <swrl:body rdf:nodeID="N9cbd9cf887864c7685c48ca850b059fa"/>
+    <swrl:head rdf:nodeID="N1779f130c86541e790cbfaa01d7a5fe9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nccb1e5201fbe47cf8be50bec9a9648c0">
+    <rdf:first rdf:nodeID="N6e090a1dc6824bb7b1e11fd63b4e8ed6"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N46217597c4174c858e40e042554f5919">
+    <rdf:first rdf:resource="urn:swrl:var#s"/>
+    <rdf:rest rdf:nodeID="N2e136b29e2594922aecf7f8feffbba86"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne7e5e40f33bf467ab62320cfa8a14aeb">
+    <rdf:first rdf:resource="urn:swrl:var#s"/>
+    <rdf:rest rdf:nodeID="N161b37f4113041beba55ca1bd043e772"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahSaudaraKandung">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N38deeab03e994659b5a224bc27aa029a">
+    <rdf:first rdf:nodeID="N00a43a1dae1447b3a5a746b910be048b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09b08d6b0efb413e9f431237b7511bc2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simpanan</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd781b6a1143f4db1a61f847441543287">
+    <rdf:first rdf:nodeID="Nebc18f28fe4d41c2b0f2defb71209d50"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb18d92c404a04e53bc28a8905fa2b090">
+    <rdf:first rdf:nodeID="Na605c8ebac05466c9de5097fd91132be"/>
+    <rdf:rest rdf:nodeID="N71ea0bb847bc4a36bc7bb894d8714a5c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6f26381695b4beb9622a83ae5953713">
+    <rdf:first rdf:nodeID="N5574ab635dc74b20af35b5876254b4a1"/>
+    <rdf:rest rdf:nodeID="N8c8c753d57634792802b0d88638f5761"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60417fc8224d4e2b8c3a93797df91126">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSuami"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahSuami"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#nisabTerpenuhi">
+    <rdfs:comment xml:lang="id">Hasil hitung backend dari basis zakat sesuai kategori dan sumber rujukan. Nisab 85 gram emas; jangan menggabung emas dan uang tanpa kebijakan yang divalidasi.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5f635a97bb049e6893c2e12d542e48d">
+    <rdf:first rdf:nodeID="N8c3dd6f53cdd4e5c86229cf5d576e8ea"/>
+    <rdf:rest rdf:nodeID="N6c3a8ebc422342fd8c891c39277e4f75"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3569632a2a8e4a8784f0924e7f775363">
+    <rdf:first rdf:nodeID="N09da94c7548e43d6ad79397355f8ce58"/>
+    <rdf:rest rdf:nodeID="N405023a6f0604f0fbcd9ea73f9b3633e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N088ca81dfccb4670aa1ea0280abd2cfc">
+    <rdf:first rdf:nodeID="N59e4b7e065a0457f815c4b054458488b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#nilaiRupiah">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N153b75d49b63459cb27a28243f60202a">
+    <rdf:first rdf:nodeID="Nd645e0472c984d00ace6fade7291602b"/>
+    <rdf:rest rdf:nodeID="Na844f4bb9b3e4c3ebd9423839d2bb7d2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#hargaEmasPerGram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_ZK01">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>ZK01</rdfs:label>
+    <swrl:body rdf:nodeID="Nd01ede488ef34478bbe9e2f70792e30c"/>
+    <swrl:head rdf:nodeID="N9b4de12f661e4348a7889412a11fb23c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6c338d070034a7996647ca4a0042940">
+    <rdf:first rdf:nodeID="N79097bd05c6f47aeaae595296c7e9de4"/>
+    <rdf:rest rdf:nodeID="N7185458ad9c94099b320648ba16235cc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahIstri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd50147f0ec7b4858aa95eb4824038520">
+    <rdf:first rdf:nodeID="N2f8058dfeba84520b9f36c5fa1b8671d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd801f7c552b2476fa1f5fbd3f9f9c61e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnak"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb4475d7296ae44c7b7477378a631d9ab">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N6d573f4b957f46e397675bb8114c360b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3ab1a9dc4f0446fd9ac08659ac6647c8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#RaddLayak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N970e2cab70d8421e900a64018c8ba504">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N44773dad15dd42d4a4a1aded7a696bff"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8d4116608a894abd9d574be16c4424de">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9d4aaf61d304e9c9d683468a0742637">
+    <rdf:first rdf:resource="urn:swrl:var#n"/>
+    <rdf:rest rdf:nodeID="N5147a7d12857495c9e2fca206d719a5a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9b221a0b81a49b1a7852c65b5e6e159">
+    <rdf:first rdf:nodeID="Nca12942b66bd4dc5861c657c0a45c732"/>
+    <rdf:rest rdf:nodeID="N5adc0a8471ee42ba8f8628cc80127e18"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2d0b2e02e644870a63c668fd6fd65da">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N532ff50b8b8b42c3b45914fbce54c06d">
+    <rdf:first rdf:nodeID="N60417fc8224d4e2b8c3a93797df91126"/>
+    <rdf:rest rdf:nodeID="Nd8a7db0048034e1db9c4fc442f828a7c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7310b2bda97a4f58b3f009c415a669eb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#SaudaraKandungTerhalangOlehAnakLakiLaki"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59e4b7e065a0457f815c4b054458488b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#tujuanKepemilikan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dijual_kembali</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N089d639d183040f1ab9bfbe173375021">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#bagianTetapSelesai">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30caee2033944d81ad02ac9ca3e20aba">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#RaddLayak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3bfe5fb45ed4b3ea9262a8e16d51e05">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Piutang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfde78d4503cc411096d44657cea5bd0e">
+    <rdf:first rdf:nodeID="N871f1fe883ab4835b0e4434688916f8e"/>
+    <rdf:rest rdf:nodeID="Naaf850a6b6544d58b41ee5219d882757"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#pembilangBagianTetap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56f734fb9a9740b19679ca0f4a94cced">
+    <rdf:first rdf:nodeID="Nb2b9f8d1bd304a6192213b45d4a00ac1"/>
+    <rdf:rest rdf:nodeID="N15b6790fa2ff4c7aade526393127e417"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf36fb1ffaaa4c4aa5c417ab35b09a70">
+    <rdf:first rdf:nodeID="Ncadab433205644fca8551aa390ffa5bf"/>
+    <rdf:rest rdf:nodeID="N52bb5c63824b4c0b9e9b6b0166245cba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianAnakPerempuanTunggal">
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:ketentuan xml:lang="id">Bagian awal anak perempuan tunggal 1/2 bila tidak ada anak laki-laki. Penyesuaian sisa/atau aul di luar aksioma ini.</kbr:ketentuan>
+    <kbr:kodeAturan>WR09</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb420d47395c04558bcdbcbe2a0a77c10">
+    <rdf:first rdf:nodeID="N85631debe0f74b758abfdcbd7a2675b8"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9651c926fb64843a183841bedf4fba2">
+    <rdf:first rdf:nodeID="Nf609f7e7d04b44b4a0b20ca2153c9a21"/>
+    <rdf:rest rdf:nodeID="N08a57ac4ab0c41c1920db1114227c94a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbea5edaf2ad44a84b89193c618ad33ef">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraRelevanIbu"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Piutang">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc9f6434a64104e4097ee02762531c0b1">
+    <rdf:first rdf:nodeID="Nda8a48f533dc4e2ba86e50b82cff88cb"/>
+    <rdf:rest rdf:nodeID="N054d9d5a46b646fc8d176d942711d4c5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neda32362e9a8412db4d9d3b0bf43ee1e">
+    <rdf:first rdf:nodeID="Nc056d548978a4450b53bd88b82a03bd8"/>
+    <rdf:rest rdf:nodeID="N309f46ac80064aefbc2dd0904822c15c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b95518276ce427cbab744351020da36">
+    <rdf:first rdf:nodeID="N5fdc03ce374b457e82545cb4de94f953"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a6586b7abe84c49a2c0d288d1dca4d9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N4d9f4376b56e4bf687b59418f100e8d8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90a1deaa032c4c50b3f2ed86cc60b395">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnak"/>
+    <rdf:rest rdf:nodeID="Nba4ec6c617aa401cbae356dca7d03903"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca46a062abfe4c9b87f25892eeb6f11a">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnak"/>
+    <rdf:rest rdf:nodeID="N047075b06dbc4b41a44af79a18810022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_004_011">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">يُوصِيكُمُ ٱللَّهُ فِىٓ أَوْلَٰدِكُمْ ۖ لِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۚ فَإِن كُنَّ نِسَآءًۭ فَوْقَ ٱثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ ۖ وَإِن كَانَتْ وَٰحِدَةًۭ فَلَهَا ٱلنِّصْفُ ۚ وَلِأَبَوَيْهِ لِكُلِّ وَٰحِدٍۢ مِّنْهُمَا ٱلسُّدُسُ مِمَّا تَرَكَ إِن كَانَ لَهُۥ وَلَدٌۭ ۚ فَإِن لَّمْ يَكُن لَّهُۥ وَلَدٌۭ وَوَرِثَهُۥٓ أَبَوَاهُ فَلِأُمِّهِ ٱلثُّلُثُ ۚ فَإِن كَانَ لَهُۥٓ إِخْوَةٌۭ فَلِأُمِّهِ ٱلسُّدُسُ ۚ مِنۢ بَعْدِ وَصِيَّةٍۢ يُوصِى بِهَآ أَوْ دَيْنٍ ۗ ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ لَا تَدْرُونَ أَيُّهُمْ أَقْرَبُ لَكُمْ نَفْعًۭا ۚ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًۭا</kbr:teksArab>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Allah mensyari'atkan bagimu tentang (pembagian pusaka untuk) anak-anakmu. Yaitu: bahagian seorang anak lelaki sama dengan bagahian dua orang anak perempuan; dan jika anak itu semuanya perempuan lebih dari dua, maka bagi mereka dua pertiga dari harta yang ditinggalkan; jika anak perempuan itu seorang saja, maka ia memperoleh separo harta. Dan untuk dua orang ibu-bapa, bagi masing-masingnya seperenam dari harta yang ditinggalkan, jika yang meninggal itu mempunyai anak; jika orang yang meninggal tidak mempunyai anak dan ia diwarisi oleh ibu-bapanya (saja), maka ibunya mendapat sepertiga; jika yang meninggal itu mempunyai beberapa saudara, maka ibunya mendapat seperenam. (Pembagian-pembagian tersebut di atas) sesudah dipenuhi wasiat yang ia buat atau (dan) sesudah dibayar hutangnya. (Tentang) orang tuamu dan anak-anakmu, kamu tidak mengetahui siapa di antara mereka yang lebih dekat (banyak) manfaatnya bagimu. Ini adalah ketetapan dari Allah. Sesungguhnya Allah Maha Mengetahui lagi Maha Bijaksana.</kbr:terjemahanIndo>
+    <kbr:kodeAyat>4:11</kbr:kodeAyat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR15D">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR15D</rdfs:label>
+    <swrl:body rdf:nodeID="Nb80a18c362fa4eb489b705e0e212d348"/>
+    <swrl:head rdf:nodeID="N38deeab03e994659b5a224bc27aa029a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N106dca987921482ba3b0fc0c6d4e01f9">
+    <rdf:first rdf:nodeID="Nc6942f671eb944ceb9892f40bbbe5f2d"/>
+    <rdf:rest rdf:nodeID="Nd9b221a0b81a49b1a7852c65b5e6e159"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N15b6790fa2ff4c7aade526393127e417">
+    <rdf:first rdf:nodeID="Nae3f7a8e20ee45ca8f14d1743eb4dca4"/>
+    <rdf:rest rdf:nodeID="N433aa93f72f543eaaa62ff8e62130e52"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N064b2a253b1645d6917a680ad4343101">
+    <rdf:first rdf:nodeID="N5f3128baa9774db6bcdc840cbf35958b"/>
+    <rdf:rest rdf:nodeID="N27e79ccbe8134153a11c668efa92e62f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N44f4f562f3b541a88b22e19887e2c0eb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#AnakLakiLakiAshabah"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na73c8bcb9ec240588f300f8588234e12">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianIbuSeperenam"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb97c13e4c0d4ddcb84bc498c9ed1c55">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR06">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR06</rdfs:label>
+    <swrl:body rdf:nodeID="N7b15d2668183432792db7e13c7e81c4f"/>
+    <swrl:head rdf:nodeID="N8a1dbf063a91457b990ca20de4986255"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc1585f92b4354f7987cddf2463652523">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianAnakPerempuanTunggal"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8f0c8ccba7ac46e78d15a5e1f71a95f8">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N70177955e53c484f961fb4a41a18a592">
+    <rdf:first rdf:nodeID="N8cf460b6ad5b4f698c7d89fb9c91a4c4"/>
+    <rdf:rest rdf:nodeID="N4ccef7a93bb3419986b98ad03beb496f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#alokasiAset">
+    <rdfs:range rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#AlokasiAset"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne2db543036f34ad9a5a191c2674bf11d">
+    <rdf:first rdf:nodeID="N00272d42305646b3b6f964dcc3231a2e"/>
+    <rdf:rest rdf:nodeID="N154e696806004e82b07f6854ab58a069"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a923560d5fc4a5ca9c53185f482cf8d">
+    <rdf:first rdf:nodeID="N56dbdb7f13c74353a24091a81766c553"/>
+    <rdf:rest rdf:nodeID="N1e4a76f91c1f48e1b9c93286d91452b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd821dbe97b3349dfbc0939701e1968d2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#s">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9e499200f58a407fb1afa0ea347cfefc">
+    <rdf:first rdf:nodeID="N31e3d270b5a946c5866f116b75fa39d2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N988482b81b214f0aa32523a09256ab37">
+    <rdf:first rdf:nodeID="N1d44d28c99c64bd7beda2ee25b311090"/>
+    <rdf:rest rdf:nodeID="Nbaedef75775b42dc94c2bd56135e6c7c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79097bd05c6f47aeaae595296c7e9de4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#TidakAdaAshabahTercakup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#AulLayak">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR14</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Jumlah bagian tetap lebih dari satu setelah identifikasi lengkap; aul dapat diterapkan.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9911485cbc7841fcb36b1434ce973c62">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS07">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS07</rdfs:label>
+    <swrl:body rdf:nodeID="N4a3b7b6cfd85400eacc015fc189836ef"/>
+    <swrl:head rdf:nodeID="N4047d73b48264b4ba52cfe16ada705ad"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a21c9d8f84b4ae6a5b70db5de425092">
+    <rdf:first rdf:nodeID="N20fd740f87ad43f2a05bd03295bcab9e"/>
+    <rdf:rest rdf:nodeID="N5f37c0e800af47e0a399e2a9c4587ff0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N16232213530d4ae19c899c08e03244a6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Nbb789ac09543483dabef382c7e48ca85"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbeb246b23e4444cdaa05ba8707b776be">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N47391b5b36a6465490b6ebced833d6cc">
+    <rdf:first rdf:nodeID="Nf820985e08d942d1bdac848147da9f92"/>
+    <rdf:rest rdf:nodeID="N1bc9a790edf245cc9117534d5a917113"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8becfa9f6d974a87976d7ec58cb21433">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42e1c1aaeb834ecaa879be210f4bcf4f">
+    <rdf:first rdf:resource="urn:swrl:var#s"/>
+    <rdf:rest rdf:nodeID="N4aae4160d86a4e8aa3f628bb94caef83"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahAnakPerempuan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6c915212b904bcfa9eb42b022bd94d3">
+    <rdf:first rdf:nodeID="N4d992bf4b1c14a5da5f8e0d7e9120d0f"/>
+    <rdf:rest rdf:nodeID="Nfde78d4503cc411096d44657cea5bd0e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf56015b34c8f43829ee49967d0518af7">
+    <rdf:first rdf:nodeID="N224fe86014dd4f74a7bdaf0951bb0d68"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca5214d66ef849afbee562081ab2afef">
+    <rdf:first rdf:nodeID="N1fa0b4e1649443bdbe5aad6cb1e1b461"/>
+    <rdf:rest rdf:nodeID="Nfd38fec02a9a48be9d7a12ca5463d2ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Barang">
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83e218e08c94417a85877c24192be327">
+    <rdf:first rdf:resource="urn:swrl:var#p"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_009_034">
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hai orang-orang yang beriman, sesungguhnya sebahagian besar dari orang-orang alim Yahudi dan rahib-rahib Nasrani benar-benar memakan harta orang dengan jalan batil dan mereka menghalang-halangi (manusia) dari jalan Allah. Dan orang-orang yang menyimpan emas dan perak dan tidak menafkahkannya pada jalan Allah, maka beritahukanlah kepada mereka, (bahwa mereka akan mendapat) siksa yang pedih,</kbr:terjemahanIndo>
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ كَثِيرًۭا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ ۗ وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍۢ</kbr:teksArab>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:kodeAyat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9:34</kbr:kodeAyat>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78af62c949ae4277897af357b961d1a2">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79db5295bd3d4076aa1d23956f540630">
+    <rdf:first rdf:nodeID="N0f08faa7dbb3457594fcb6d820ff6107"/>
+    <rdf:rest rdf:nodeID="N959223194716466b8149b4cb94e69811"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ebb3588ba0343f3b96857311b3cf248">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnak"/>
+    <rdf:rest rdf:nodeID="N148c10f9d1f74722ac2020109b5dfaca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan">
+    <rdfs:comment xml:lang="id">Ditetapkan aplikasi setelah validasi: hanya keluarga inti, saudara kandung hanya untuk kasus penghalang yang telah diimplementasikan (anak laki-laki), tidak ada ahli waris lain yang relevan, sengketa, penghalang personal atau wasiat belum diselesaikan. Input nol wajib eksplisit. Jika data tidak lengkap atau kasus di luar cakupan, jangan menghasilkan distribusi final.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4e2dba73389421b8e03756500b309df">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahIstri"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#i"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na69a90dd26cf448c824af0ebd89c7302">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#IbuSepertigaSisaIstri"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR11A">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR11A</rdfs:label>
+    <swrl:body rdf:nodeID="Nb43d56705c0e42a08c27f2f0718fb12d"/>
+    <swrl:head rdf:nodeID="N69acc6e5e218465e9f7036967a732018"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee7180b8d4414f318d39f95d520f39cb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#haulTerpenuhi"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#TidakAdaAshabahTercakup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR17</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Tidak ada ashabah berdasarkan fakta lengkap dan subset tertutup.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6d573f4b957f46e397675bb8114c360b">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnak"/>
+    <rdf:rest rdf:nodeID="Nbfb6778ea2694acb9b80bfe01749621c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasusZakat">
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#KasusKonsultasi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="id">Hanya kasus Muslim dengan sumber harta dan syarat lain yang telah diperiksa sesuai kebijakan fikih yang tervalidasi. Aplikasi hanya memasukkan nisab dan haul jika informasi mencukupi; ketidakhadiran fakta tidak berarti false. Nilai basis dan zakat dihitung aplikasi, bukan OWL.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#peranKeluarga">
+    <rdfs:comment xml:lang="id">Kode: istri, suami, ayah, ibu, anak_laki_laki, anak_perempuan, saudara_kandung. Peran relatif terhadap pewaris dalam satu kasus.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#AhliWaris"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d86b9e7cc5e44cb82e2efc50cc0f40e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSuami"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahSuami"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N052f2db2890e4c6fb64342e2725c16cd">
+    <rdf:first rdf:nodeID="Nce5663f2a92944abbd3409b690b1eff4"/>
+    <rdf:rest rdf:nodeID="Nd35dc42c853d4c3bb667a36c6d9e0f1c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#SaudaraKandungTerhalangOlehAnakLakiLaki">
+    <kbr:kodeAturan>WR08</kbr:kodeAturan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_176"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:ketentuan xml:lang="id">Saudara kandung terhalang ketika ada anak laki-laki. Aturan bertingkat menggunakan klasifikasi WR07.</kbr:ketentuan>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77af66679ff64b8ea4c3f59aed6e4b8c">
+    <rdf:first rdf:nodeID="N16232213530d4ae19c899c08e03244a6"/>
+    <rdf:rest rdf:nodeID="Ne0d9814c24d14ef4b34a6bb18a9d4071"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasDagang">
+    <kbr:ketentuan xml:lang="id">Kas usaha masuk basis aset lancar; tidak dihitung ulang pada zakat pribadi.</kbr:ketentuan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>AS04</kbr:kodeAturan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_002_267"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2b9f8d1bd304a6192213b45d4a00ac1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N2d0cf688a2e640439569759c13477887"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#terjemahanIndo">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#PenerimaRaddIbu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR15</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Ibu adalah penerima radd dalam subset yang memenuhi syarat.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N00272d42305646b3b6f964dcc3231a2e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N655b6626673c4dcdafa1c5d69f2a9724">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#RaddLayak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#memilikiPewaris">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://kbr.quran.expert/ontology#Pewaris"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79b3da247cfd474e86e14b43950c6390">
+    <rdf:first rdf:nodeID="N5b3d0001b00a42959fac279a4ccb97a3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#memilikiAset">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusKonsultasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ac98589e2384ae3b5b878f1b8a47a81">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#StokDagang">
+    <kbr:ketentuan xml:lang="id">Barang untuk dijual kembali masuk kandidat aset lancar perdagangan.</kbr:ketentuan>
+    <kbr:kodeAturan>AS03</kbr:kodeAturan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_002_267"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N975a32262987407084f87900ea29151f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Na7d0d36afba842b9b38ede8caae84078"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1bb37b87c0c34f2d941bfbf8859a2e81">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#IbuSepertigaSisaSuami"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na82067306c85426cad6c731c1c5bf99b">
+    <rdf:first rdf:nodeID="Nd04705ceca8b49f3bd94745298f83467"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6606dfbebde441d79ec5e08a30187488">
+    <rdf:first rdf:nodeID="Ne1040ad732c54e1b8de737ecebdf599b"/>
+    <rdf:rest rdf:nodeID="N72a93f4717614b1bb82af4388410b5f6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N14b66116af27493b90f15b8a33f77bf0">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N676f764bfb674eda8020278074143182">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSuami"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#nilaiZakat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#biayaJenazah">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f15065babe24300967b3dd3bad2310a">
+    <rdf:first rdf:resource="urn:swrl:var#r"/>
+    <rdf:rest rdf:nodeID="Ne2a6e20bec6c496eaf4d704e7cfae881"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30874006bab84534bf2d17dd81c26003">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ibuHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N323e6dd3946f47b59129468e9dec6fb4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakPerempuan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnakPerempuan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2716cbe253504a329a7525daa2e8742b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc77a0833c90148d88dfe77d45ce8e1b0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianIstriSeperdelapan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N093564e299c74431a333ccaa009d5b13">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#AsetSimpananZakat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>AS01</kbr:kodeAturan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_002_043"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_009_103"/>
+    <kbr:ketentuan xml:lang="id">Uang simpanan merupakan kandidat basis zakat uang.</kbr:ketentuan>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nde131884327341a7af2ea4fac86899ef">
+    <rdf:first rdf:resource="urn:swrl:var#q"/>
+    <rdf:rest rdf:nodeID="N2dad2168cad14d5f86535414590f0267"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a0a44c7b91247f18471fbaad03ccb45">
+    <rdf:first rdf:nodeID="Nce54fd590aa049dbae1ec3101a5a746e"/>
+    <rdf:rest rdf:nodeID="N0bf9694df4a34e96bb462acf7c5ec499"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a80027f2d0b482c86bb18e5510cea1b">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f89a8bd3d4e4c3a8aecb59fb13c8b51">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Uang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#kepemilikanPenuh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68022c4ef8964587b8717949904bb758">
+    <rdf:first rdf:nodeID="Ne6738b28f27b4e4381f986ee29d9abd4"/>
+    <rdf:rest rdf:nodeID="Nfa3b93e7401746b481707c767b98505f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61c0a68f514e4fc49c8b7ab1a8c3df86">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianIbuSeperenam"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_004_012">
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <kbr:kodeAyat>4:12</kbr:kodeAyat>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dan bagimu (suami-suami) seperdua dari harta yang ditinggalkan oleh isteri-isterimu, jika mereka tidak mempunyai anak. Jika isteri-isterimu itu mempunyai anak, maka kamu mendapat seperempat dari harta yang ditinggalkannya sesudah dipenuhi wasiat yang mereka buat atau (dan) seduah dibayar hutangnya. Para isteri memperoleh seperempat harta yang kamu tinggalkan jika kamu tidak mempunyai anak. Jika kamu mempunyai anak, maka para isteri memperoleh seperdelapan dari harta yang kamu tinggalkan sesudah dipenuhi wasiat yang kamu buat atau (dan) sesudah dibayar hutang-hutangmu. Jika seseorang mati, baik laki-laki maupun perempuan yang tidak meninggalkan ayah dan tidak meninggalkan anak, tetapi mempunyai seorang saudara laki-laki (seibu saja) atau seorang saudara perempuan (seibu saja), maka bagi masing-masing dari kedua jenis saudara itu seperenam harta. Tetapi jika saudara-saudara seibu itu lebih dari seorang, maka mereka bersekutu dalam yang sepertiga itu, sesudah dipenuhi wasiat yang dibuat olehnya atau sesudah dibayar hutangnya dengan tidak memberi mudharat (kepada ahli waris). (Allah menetapkan yang demikian itu sebagai) syari'at yang benar-benar dari Allah, dan Allah Maha Mengetahui lagi Maha Penyantun.</kbr:terjemahanIndo>
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">۞ وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَٰجُكُمْ إِن لَّمْ يَكُن لَّهُنَّ وَلَدٌۭ ۚ فَإِن كَانَ لَهُنَّ وَلَدٌۭ فَلَكُمُ ٱلرُّبُعُ مِمَّا تَرَكْنَ ۚ مِنۢ بَعْدِ وَصِيَّةٍۢ يُوصِينَ بِهَآ أَوْ دَيْنٍۢ ۚ وَلَهُنَّ ٱلرُّبُعُ مِمَّا تَرَكْتُمْ إِن لَّمْ يَكُن لَّكُمْ وَلَدٌۭ ۚ فَإِن كَانَ لَكُمْ وَلَدٌۭ فَلَهُنَّ ٱلثُّمُنُ مِمَّا تَرَكْتُم ۚ مِّنۢ بَعْدِ وَصِيَّةٍۢ تُوصُونَ بِهَآ أَوْ دَيْنٍۢ ۗ وَإِن كَانَ رَجُلٌۭ يُورَثُ كَلَٰلَةً أَوِ ٱمْرَأَةٌۭ وَلَهُۥٓ أَخٌ أَوْ أُخْتٌۭ فَلِكُلِّ وَٰحِدٍۢ مِّنْهُمَا ٱلسُّدُسُ ۚ فَإِن كَانُوٓا۟ أَكْثَرَ مِن ذَٰلِكَ فَهُمْ شُرَكَآءُ فِى ٱلثُّلُثِ ۚ مِنۢ بَعْدِ وَصِيَّةٍۢ يُوصَىٰ بِهَآ أَوْ دَيْنٍ غَيْرَ مُضَآرٍّۢ ۚ وَصِيَّةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَلِيمٌۭ</kbr:teksArab>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d968312f919412c9d9bf67452a04b07">
+    <rdf:first rdf:nodeID="N323e6dd3946f47b59129468e9dec6fb4"/>
+    <rdf:rest rdf:nodeID="Nd8251c31850244529e4be6f4a38969e6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a3b7b6cfd85400eacc015fc189836ef">
+    <rdf:first rdf:nodeID="N6b0299c947cc4948ba3ed471b4fc2f0e"/>
+    <rdf:rest rdf:nodeID="N9f276b99952c40f6a6040640f75f4459"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#tujuanKepemilikan">
+    <rdfs:comment xml:lang="id">Kode: simpanan, kas_usaha, dijual_kembali (barang), piutang_lancar (piutang dapat ditagih), pribadi (barang penggunaan pribadi), operasional (barang operasional), lain. Emas perhiasan, investasi kompleks dan piutang bermasalah di luar cakupan; jangan otomatis dianggap bebas zakat.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc02dec3607c240eba0040b9dd72f9181">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8764d429fccb49b4adadbae126649e6f">
+    <rdf:first rdf:nodeID="N2a6586b7abe84c49a2c0d288d1dca4d9"/>
+    <rdf:rest rdf:nodeID="Nda065674789d476e8b542bf6113c43b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b153258f91a4a40bde5b39e204f9483">
+    <rdf:first rdf:nodeID="N4a6cb5029a3245fd941da65b97dd06fb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#nominalUtang">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Utang"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8dedc0460cfd4bdf8acf4dac8f348909">
+    <rdf:first rdf:resource="urn:swrl:var#i"/>
+    <rdf:rest rdf:nodeID="N6786b7af268444328d11cc8dda401f4a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4047d73b48264b4ba52cfe16ada705ad">
+    <rdf:first rdf:nodeID="N6872072f317147a095c63a1fe9134215"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba4ec6c617aa401cbae356dca7d03903">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#jumlahSaudaraKandung">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#teksArab">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb7a5c2e51bc4320bba5e022c2c4c42b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#n"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4e47c5bf2a1c48cca31d97fa329a7672">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncadab433205644fca8551aa390ffa5bf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#kepemilikanPenuh"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2723672e6df3454cb9ecd4c1ce53b0e6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#Barang"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N26e58d6a332641f1bf8ceef519f35114">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+    <swrl:arguments rdf:nodeID="Nd691da4c6bc94b6187c0bcc7bc56fca1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd04705ceca8b49f3bd94745298f83467">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N90a1deaa032c4c50b3f2ed86cc60b395"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d9f4376b56e4bf687b59418f100e8d8">
+    <rdf:first rdf:resource="urn:swrl:var#u"/>
+    <rdf:rest rdf:nodeID="N4774d9ec2c194be9af004189b62c026b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N485422b0e80b4639810b11fef06674c2">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N43cfcd99f20f4014a59497c9691c719c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a9dc81912da484ea1f0d5f5fd69706b">
+    <rdf:first rdf:nodeID="N43cfcd99f20f4014a59497c9691c719c"/>
+    <rdf:rest rdf:nodeID="Ne7f962e52e424a0bb03b75d28b571565"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09f5ef84765242e2987ebcd2415d2479">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#n"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78b58f67ef2f4224b622d7e113dc0086">
+    <rdf:first rdf:nodeID="N33a62e68c3224fd7a71f18324eeba8ca"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9b32a89b33f4023ba37aefa2c5685f3">
+    <rdf:first rdf:nodeID="N30003c44b39d42ff9e116c7b464d3ea8"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N03315739f0e8428388220054d3a7479d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ibuHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianSuamiSetengah">
+    <kbr:ketentuan xml:lang="id">Bagian suami 1/2 sebelum penyesuaian.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+    <kbr:kodeAturan>WR04</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#u">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahAnak">
+    <rdfs:comment xml:lang="id">Aplikasi mengisi jumlahAnak = jumlahAnakLakiLaki + jumlahAnakPerempuan; nilai tidak diminta langsung dari pengguna.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianDasarAyahSeperenam">
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR06</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Bagian dasar ayah 1/6. Jika hanya anak perempuan, ayah mungkin juga menerima sisa; belum diselesaikan di OWL.</kbr:ketentuan>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Pewaris">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#Orang"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0a2343916e2e4cf59bd886c67a886810">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakPerempuan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnakPerempuan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N768e2b5bf64b4f1287d3d9496bbeadfc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N871bb4036a9049a585a965ff407278a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8a7db0048034e1db9c4fc442f828a7c">
+    <rdf:first rdf:nodeID="N4e61d0881fab494c952443d4fa19d389"/>
+    <rdf:rest rdf:nodeID="N1545ef1e47bf4322937c35969311121b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0520e23db95f4af28263be7cb8593fad">
+    <rdf:first rdf:nodeID="N9bbfbafe5da7422391c0881279041264"/>
+    <rdf:rest rdf:nodeID="N70177955e53c484f961fb4a41a18a592"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianIbuSeperenam">
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:ketentuan xml:lang="id">Bagian ibu 1/6 jika ada anak; kasus dua saudara tanpa anak perlu aturan tambahan.</kbr:ketentuan>
+    <kbr:kodeAturan>WR05</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1004476a85c84fa6942543b5e0da1281">
+    <rdf:first rdf:nodeID="N2e1ee81ce5a745fc9d34d1981eaede95"/>
+    <rdf:rest rdf:nodeID="Ne36570d790a44dad8452b3dfab4a17a7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92c7d3b52ba0459ca3ad114b30d9b728">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianSuamiSetengah"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N69acc6e5e218465e9f7036967a732018">
+    <rdf:first rdf:nodeID="N369927930ff3493ebf30b91b4f8dd816"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf84f97bed424f23a37c784673a239eb">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR02">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR02</rdfs:label>
+    <swrl:body rdf:nodeID="Nc760bd49d0df4a5fac38815804c3942d"/>
+    <swrl:head rdf:nodeID="Nb771a6a7c37d40a8b8cb241f9213c0e4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianAnakPerempuanDuaPertiga">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+    <kbr:kodeAturan>WR10</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Bagian awal kolektif 2/3 bagi dua anak perempuan atau lebih tanpa anak laki-laki; penyesuaian residu/aul ditangani terpisah.</kbr:ketentuan>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na695b28cdb9c455eac5d9da95f54a37c">
+    <rdf:first rdf:nodeID="Nae4a094c882544cb8d2c683bc55672c1"/>
+    <rdf:rest rdf:nodeID="N79b3da247cfd474e86e14b43950c6390"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4aae4160d86a4e8aa3f628bb94caef83">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N82e93eb45b184c289cc7c1a5ffbf6211">
+    <rdf:first rdf:nodeID="N4f8cbc8af0134a01ba124202321589e3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0a4574e6b194dd5a3f981a8ffa4e6d0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#AnakLakiLakiAshabah"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N447e18a007ed4f9dbd4c58b45b42122c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="N93ed753ca6eb4593a6f7c62c889bcb20"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea52e1869b124afdacc4114f5e238dfd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Nceb00ea559574981ab6f77a36297035d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N433aa93f72f543eaaa62ff8e62130e52">
+    <rdf:first rdf:nodeID="N9a0222a8d07f471bac8c910707c4f20b"/>
+    <rdf:rest rdf:nodeID="Neda32362e9a8412db4d9d3b0bf43ee1e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce5663f2a92944abbd3409b690b1eff4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c3a8ebc422342fd8c891c39277e4f75">
+    <rdf:first rdf:nodeID="Nb8b368a5028a45b0a56ccb4f6b660ab6"/>
+    <rdf:rest rdf:nodeID="N31f477c4ac454f9ab5d58687b99c2d30"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d992bf4b1c14a5da5f8e0d7e9120d0f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#n"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f3128baa9774db6bcdc840cbf35958b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#faktaKeluargaLengkap"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N896fbe735f964e5e82656c985f709c23">
+    <rdf:first rdf:nodeID="Na4f1ce15f7b544108701c4cb92779551"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2f8058dfeba84520b9f36c5fa1b8671d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Nc3b6a06a9a924c6699bd23fda87ba140"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Utang">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5adc0a8471ee42ba8f8628cc80127e18">
+    <rdf:first rdf:nodeID="Na73c8bcb9ec240588f300f8588234e12"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N520c8a71bf42445fab07f531a9aea1df">
+    <rdf:first rdf:nodeID="Nea52e1869b124afdacc4114f5e238dfd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naac9aefb367f47e5ba65374f150d9422">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N0f15065babe24300967b3dd3bad2310a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne52c6409aeda48eea804763084236019">
+    <rdf:first rdf:nodeID="Nafc8d780af8745d587517b15ce3a9b5e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f6fce1e14464374a5cb4450d74aa05e">
+    <rdf:first rdf:nodeID="N95d11ace12884f5d8b02a1672f2c8c3c"/>
+    <rdf:rest rdf:nodeID="N92b7e3ff09714c4d9807668cc65b161c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21ff4a8e6ead4e70840ddc4bb722b6f4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndfefdbdb32924c12accb365659be090d">
+    <rdf:first rdf:resource="urn:swrl:var#s"/>
+    <rdf:rest rdf:nodeID="N8654de31b2b249e785eb16f51330e550"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4fdb58c023f34ee4b30ca7685f5d7c4a">
+    <rdf:first rdf:resource="urn:swrl:var#l"/>
+    <rdf:rest rdf:nodeID="N9911485cbc7841fcb36b1434ce973c62"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6916505ee7c44fd182cfb18149ffec5d">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05347d605d1a4551875108b2273afe2c">
+    <rdf:first rdf:nodeID="N88809bafd3854fe39ba6f6b7d16f1d8e"/>
+    <rdf:rest rdf:nodeID="N3569632a2a8e4a8784f0924e7f775363"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasusWarisan">
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#KasusKonsultasi"/>
+    <rdfs:label xml:lang="id">Kasus warisan</rdfs:label>
+    <rdfs:comment xml:lang="id">Harta bersih = nilai bagian aset pewaris - utang - biaya jenazah - pengurang lain sah. Pecahan awal bukan hasil akhir; aul/radd, bagian ayah/ibu tanpa anak, residu dalam kasus anak perempuan tanpa anak laki-laki dan kasus lain yang belum ditangani harus dilengkapi pada Jena Rules/backend, atau kembalikan di luar cakupan. Alokasi fisik lewat CSP setelah bagian final tervalidasi. Tidak ada modul wasiat.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://literasihukum.bphn.go.id/konsultasi-hukum/30623"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_007"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7dc3e2f38c0c46f2947cb630a6dd8603">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#ZakatWajibDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne2a6e20bec6c496eaf4d704e7cfae881">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N38fb31bf7f2646829f599b355b0bd014">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N4fdb58c023f34ee4b30ca7685f5d7c4a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e4a76f91c1f48e1b9c93286d91452b3">
+    <rdf:first rdf:nodeID="N7fa425cb4f4c4a84ab4b06cc5625c90c"/>
+    <rdf:rest rdf:nodeID="N033df4b3ebc04392bb33fde7c7a86352"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc2a4536beafe4528bd3c497cc8914339">
+    <rdf:first rdf:nodeID="N6123708c7ad04f8eac6bf0748a4cc858"/>
+    <rdf:rest rdf:nodeID="N088ca81dfccb4670aa1ea0280abd2cfc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasusZakatPerdagangan">
+    <rdfs:seeAlso rdf:resource="https://www.baznas.go.id/zakatperdagangan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="id">Zakat perdagangan</rdfs:label>
+    <rdfs:comment xml:lang="id">Basis = kas usaha + stok dengan nilai penilaian + piutang lancar - kewajiban jangka pendek yang diperbolehkan (tidak negatif). Utang jatuh tempo satu tahun, tidak mengurangi seluruh saldo utang jangka panjang. Nisab 85 x harga emas per gram. Gunakan riwayat untuk haul, bukan hanya tanggal berdiri usaha.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#KasusZakat"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#nilaiAlokasi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#AlokasiAset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1d44d28c99c64bd7beda2ee25b311090">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraKandung"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahSaudaraKandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96b9008b7d3c4b8bb13516909d0631f2">
+    <rdf:first rdf:nodeID="Nb0a4574e6b194dd5a3f981a8ffa4e6d0"/>
+    <rdf:rest rdf:nodeID="N988482b81b214f0aa32523a09256ab37"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5760a6390ab4ec8a0892c03ff217a98">
+    <rdf:first rdf:nodeID="N5b82e9bff78d461fb814533c6a3e587f"/>
+    <rdf:rest rdf:nodeID="N896fbe735f964e5e82656c985f709c23"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34fa98c27e324bc4b671d04225afbad3">
+    <rdf:first rdf:resource="urn:swrl:var#p"/>
+    <rdf:rest rdf:nodeID="N4c13d59c4ae74387ba84855cb42117ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbed9938010424bbd8abc704108235dca">
+    <rdf:first rdf:nodeID="Ncb060f53104f472c9d43378024e47b22"/>
+    <rdf:rest rdf:nodeID="Nc161dfd6d141454cbd18719ac6cc6dd2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb5af37787c944e3bd0f065ff8065aa8">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na7d0d36afba842b9b38ede8caae84078">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnakPerempuan"/>
+    <rdf:rest rdf:nodeID="N78af62c949ae4277897af357b961d1a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N959223194716466b8149b4cb94e69811">
+    <rdf:first rdf:nodeID="Ne2b86d8b1d6e4ebfb91935a42c1fcf68"/>
+    <rdf:rest rdf:nodeID="N96b0ae5394a84bc6b49351eead214aeb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e04b3af1d28434d9deea0c1a3565207">
+    <rdf:first rdf:nodeID="N58734f6ce4b14a5aba42dd87ab32cf7d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat_002_267">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://kbr.quran.expert/ontology#Ayat"/>
+    <kbr:kodeAyat rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2:267</kbr:kodeAyat>
+    <kbr:teksArab rdf:datatype="http://www.w3.org/2001/XMLSchema#string">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَنفِقُوا۟ مِن طَيِّبَٰتِ مَا كَسَبْتُمْ وَمِمَّآ أَخْرَجْنَا لَكُم مِّنَ ٱلْأَرْضِ ۖ وَلَا تَيَمَّمُوا۟ ٱلْخَبِيثَ مِنْهُ تُنفِقُونَ وَلَسْتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغْمِضُوا۟ فِيهِ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ</kbr:teksArab>
+    <kbr:terjemahanIndo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hai orang-orang yang beriman, nafkahkanlah (di jalan allah) sebagian dari hasil usahamu yang baik-baik dan sebagian dari apa yang Kami keluarkan dari bumi untuk kamu. Dan janganlah kamu memilih yang buruk-buruk lalu kamu menafkahkan daripadanya, padahal kamu sendiri tidak mau mengambilnya melainkan dengan memincingkan mata terhadapnya. Dan ketahuilah, bahwa Allah Maha Kaya lagi Maha Terpuji.</kbr:terjemahanIndo>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianIbuSepertiga">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:kodeAturan>WR11</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Ibu memperoleh bagian awal sepertiga dalam kondisi tanpa anak yang tercakup.</kbr:ketentuan>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_011"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5cdf1f6617e04d6da42cb60b4d231a1b">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahIstri"/>
+    <rdf:rest rdf:nodeID="Ndb5af37787c944e3bd0f065ff8065aa8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc26bf3f1d03d4685853dc98e3ce15dd9">
+    <rdf:first rdf:nodeID="Ne6a7eadc1222469f8789d75eae17814a"/>
+    <rdf:rest rdf:nodeID="N66bcec924b244bee9261ab700ab4f1dc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8654de31b2b249e785eb16f51330e550">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Emas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR01">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR01</rdfs:label>
+    <swrl:body rdf:nodeID="N390076696a934327acd0df2d0ccb54fb"/>
+    <swrl:head rdf:nodeID="N8dbcd1e28c6e4d739eaf7fc4342b1c65"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N72a93f4717614b1bb82af4388410b5f6">
+    <rdf:first rdf:nodeID="N76d3d3de60424c2483e708dcf9e1e606"/>
+    <rdf:rest rdf:nodeID="N82e93eb45b184c289cc7c1a5ffbf6211"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BagianIstriSeperempat">
+    <kbr:kodeAturan>WR02</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Bagian kolektif istri 1/4 jika tidak ada keturunan yang relevan dalam cakupan.</kbr:ketentuan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_004_012"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncaf4bae0261d489287d893a0210c93f9">
+    <rdf:first rdf:nodeID="Nfb97c13e4c0d4ddcb84bc498c9ed1c55"/>
+    <rdf:rest rdf:nodeID="Nd9651c926fb64843a183841bedf4fba2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_AS03">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>AS03</rdfs:label>
+    <swrl:body rdf:nodeID="Nc2a4536beafe4528bd3c497cc8914339"/>
+    <swrl:head rdf:nodeID="Nb6b0dab681b04c769e544242e415a2e0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nced03f2cbd5f4ca4b2985272316cd1be">
+    <rdf:first rdf:nodeID="N09b08d6b0efb413e9f431237b7511bc2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR15E">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR15E</rdfs:label>
+    <swrl:body rdf:nodeID="N5279e494bab84f69be34314033e35879"/>
+    <swrl:head rdf:nodeID="N625ff4e6b2a94f30a9205d95a2d5b2a8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b15d2668183432792db7e13c7e81c4f">
+    <rdf:first rdf:nodeID="N5b927e695f204c7783faff253135709e"/>
+    <rdf:rest rdf:nodeID="Ne2db543036f34ad9a5a191c2674bf11d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0c38af6cfa7b4b56bd16576a5bdb60a7">
+    <rdf:first rdf:nodeID="N089d639d183040f1ab9bfbe173375021"/>
+    <rdf:rest rdf:nodeID="N106dca987921482ba3b0fc0c6d4e01f9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbb789ac09543483dabef382c7e48ca85">
+    <rdf:first rdf:resource="urn:swrl:var#n"/>
+    <rdf:rest rdf:nodeID="N6ac98589e2384ae3b5b878f1b8a47a81"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#x">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb31d037401cc4671a1e6481cd2671f57">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#jumlahAnak"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#BarangOperasionalNonZakat">
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_002_267"/>
+    <kbr:ketentuan xml:lang="id">Barang operasional yang tidak dijual bukan aset lancar dagang.</kbr:ketentuan>
+    <kbr:kodeAturan>AS07</kbr:kodeAturan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6a1e5ce4edb4c70a5af28abb69e178c">
+    <rdf:first rdf:nodeID="N7d44cb2844ae40768378a32f4a6d1935"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N11aeb81790e2461f956ed65593494f20">
+    <rdf:first rdf:nodeID="N7e934ef431de43ccaa96f1e9b8d8a54b"/>
+    <rdf:rest rdf:nodeID="N9b153258f91a4a40bde5b39e204f9483"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6872072f317147a095c63a1fe9134215">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BarangOperasionalNonZakat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR14">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR14</rdfs:label>
+    <swrl:body rdf:nodeID="N5f6fce1e14464374a5cb4450d74aa05e"/>
+    <swrl:head rdf:nodeID="N56a32c519cd648c6b10c3aee327f6e1c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb80a18c362fa4eb489b705e0e212d348">
+    <rdf:first rdf:nodeID="Nd6c4064735ae447eb3c62ecf9c64fe71"/>
+    <rdf:rest rdf:nodeID="N2062fb2a7d564763a27488b66e13d08c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f528fa09bf74c8a84e539417b1a2fb1">
+    <rdf:first rdf:nodeID="N5635af8ee7e04766991344d448b45072"/>
+    <rdf:rest rdf:nodeID="N070cdd38f00d4fa4ac18eed539857216"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N07ab4cc261214aed90e805d1cd3d81d9">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnakLakiLaki"/>
+    <rdf:rest rdf:nodeID="N8becfa9f6d974a87976d7ec58cb21433"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4774d9ec2c194be9af004189b62c026b">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31f477c4ac454f9ab5d58687b99c2d30">
+    <rdf:first rdf:nodeID="N09f5ef84765242e2987ebcd2415d2479"/>
+    <rdf:rest rdf:nodeID="N153b75d49b63459cb27a28243f60202a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#jumlahAnakLakiLaki">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0bf9694df4a34e96bb462acf7c5ec499">
+    <rdf:first rdf:nodeID="Nd5edea50e6274ddea0d56d70ace9aa3e"/>
+    <rdf:rest rdf:nodeID="Nd5760a6390ab4ec8a0892c03ff217a98"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7c98a59856a643959ecd4ea76dc7b720">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7c0f6a9464014aacb5d68b0531718ad0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR16B">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR16B</rdfs:label>
+    <swrl:body rdf:nodeID="N84ce542cf5884b64afa5fec5e0209a2c"/>
+    <swrl:head rdf:nodeID="Nef5c36dfd8f943189ff9ead246433153"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N803d8a3fbf504c20add9b87dfaedb653">
+    <rdf:first rdf:nodeID="N00d1350cd4cd406ba4a8709448a94713"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne7f962e52e424a0bb03b75d28b571565">
+    <rdf:first rdf:nodeID="N0d86b9e7cc5e44cb82e2efc50cc0f40e"/>
+    <rdf:rest rdf:nodeID="N4e6a3221189544c1a7886ba68bd116f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N924d0031334b47cb9ed2c419b58a7686">
+    <rdf:first rdf:nodeID="N27367af9de094efea67fb10c4379abaa"/>
+    <rdf:rest rdf:nodeID="N40c7f2ca4ce443f98bab44e7f6b9aac2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b3aea1c14194a6f9a74c2cc6e185666">
+    <rdf:first rdf:nodeID="Nbeb246b23e4444cdaa05ba8707b776be"/>
+    <rdf:rest rdf:nodeID="Nbdf0c232580947a2a4ca272bd39b4938"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfd6a223889ec47d285fab95f4843f923">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#TidakAdaAshabahTercakup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N33a62e68c3224fd7a71f18324eeba8ca">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#RaddLayak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09da94c7548e43d6ad79397355f8ce58">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahSaudaraRelevanIbu"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#r"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N29760b7e1deb4082a48cd5a42f294ea5">
+    <rdf:first rdf:nodeID="N3ab1a9dc4f0446fd9ac08659ac6647c8"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5af99fc68810486cb207ef13feb57b97">
+    <rdf:first rdf:nodeID="Nf8fc339e67f9476eb0e37e1f3df18e77"/>
+    <rdf:rest rdf:nodeID="N25367d25188043b689b66427a7b3f8e9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9aa688b554b4c30b189c5f0018b0aca">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N84d772c6a37440609f1dd9512ab8e481">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naaf850a6b6544d58b41ee5219d882757">
+    <rdf:first rdf:nodeID="Nbea5edaf2ad44a84b89193c618ad33ef"/>
+    <rdf:rest rdf:nodeID="Nf67855c508e448c4bae9e944b6331c7b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1fa0b4e1649443bdbe5aad6cb1e1b461">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#KasusKonsultasi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N00a43a1dae1447b3a5a746b910be048b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#PenerimaRaddAnakPerempuan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbaa17b8973534422a7814e63e5486fda">
+    <rdf:first rdf:nodeID="N1f89a8bd3d4e4c3a8aecb59fb13c8b51"/>
+    <rdf:rest rdf:nodeID="N25470aaaee0945ebba2d6390a54645ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb7c2328326f4fdb8f480bfac8f8f87a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf14023eb8294441eb725853f3831e97b">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na04a103062954d0cbcd8f8aab8b53945">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4e44922bdf4841068002b2425423ae96">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#ayahHidup"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66b612ad3e1a401e954ce65335b3d494">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1779f130c86541e790cbfaa01d7a5fe9">
+    <rdf:first rdf:nodeID="N7891035fe3f945c79775b739b38ee349"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0c1f52ab99494dad85314aaba46715a9">
+    <rdf:first rdf:nodeID="Neb7a5c2e51bc4320bba5e022c2c4c42b"/>
+    <rdf:rest rdf:nodeID="N77af66679ff64b8ea4c3f59aed6e4b8c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N857081b20223458ba4d1337f0f5ea42c">
+    <rdf:first rdf:resource="urn:swrl:var#q"/>
+    <rdf:rest rdf:nodeID="N4e47c5bf2a1c48cca31d97fa329a7672"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jumlahSaudaraRelevanIbu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#KasusWarisan"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3eb284af2014ebeae1fc15dc2ad5491">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fdb7f00345e42c48cecd66eb4d95bce">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#jumlahAnakLakiLaki"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#l"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#PiutangDagangLancar">
+    <kbr:didukungOleh rdf:resource="http://kbr.quran.expert/ontology#Ayat_002_267"/>
+    <kbr:kodeAturan>AS05</kbr:kodeAturan>
+    <kbr:ketentuan xml:lang="id">Piutang dagang yang dapat ditagih merupakan kandidat aset lancar.</kbr:ketentuan>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c8c753d57634792802b0d88638f5761">
+    <rdf:first rdf:nodeID="N7c411a4e91c34629b1d0a7c7a1ed1182"/>
+    <rdf:rest rdf:nodeID="Nee68ffed7eee4314abb8a9b058acf8ec"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda2c5889e8bc42f5910802e202d895b6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://kbr.quran.expert/ontology#bagianTetapSelesai"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+    <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N52bb5c63824b4c0b9e9b6b0166245cba">
+    <rdf:first rdf:nodeID="Nee7180b8d4414f318d39f95d520f39cb"/>
+    <rdf:rest rdf:nodeID="Ne9deead2d23c4c2fb9940a7fdcfa0dcf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf4f7ec38e6ff426d95b0aec39db2aeac">
+    <rdf:first rdf:nodeID="N2cbe4f990d43405abe854df29d6ec3d6"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c13d59c4ae74387ba84855cb42117ab">
+    <rdf:first rdf:resource="urn:swrl:var#q"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd2c40c95cfd24a2a909537426ae3ff9d">
+    <rdf:first rdf:nodeID="N298b7a6a521240f0902f299c0b258f0a"/>
+    <rdf:rest rdf:nodeID="N0520e23db95f4af28263be7cb8593fad"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nec6734696af5447d80db42b502f117f1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N42e1c1aaeb834ecaa879be210f4bcf4f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5d8860d4b2e54b31bc35b2bf2c79e7f4">
+    <rdf:first rdf:nodeID="N13f326a5f36b4feab4847a3f2e11426f"/>
+    <rdf:rest rdf:nodeID="Nced03f2cbd5f4ca4b2985272316cd1be"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7c94d7608f79445e87f1c7e80c34ff80">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N85631debe0f74b758abfdcbd7a2675b8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N27579701b36b4076858bea16c8f461ca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#tanggalMulaiMilik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Aset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a80fd6be0564d099ae86eb17392d339">
+    <rdf:first rdf:nodeID="Nd3eb0fe91eae4b68969733d843c8a027"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7e2626cec8d492598586258db7248f1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Nf51ce29124a94249a92f410b3cb4bc99"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d16088cdfe1495cbb1ea19d4b713d79">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#AulLayak"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N298b7a6a521240f0902f299c0b258f0a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N070cdd38f00d4fa4ac18eed539857216">
+    <rdf:first rdf:nodeID="N30caee2033944d81ad02ac9ca3e20aba"/>
+    <rdf:rest rdf:nodeID="N6f94ae61f9e542708b351a34fd39cd16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd935e88ab10942c586b1991592c357a5">
+    <rdf:first rdf:nodeID="Nb31d037401cc4671a1e6481cd2671f57"/>
+    <rdf:rest rdf:nodeID="N803d8a3fbf504c20add9b87dfaedb653"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5cec1137be5e4f5db1cb0e383d4aed06">
+    <rdf:first rdf:nodeID="Nd821dbe97b3349dfbc0939701e1968d2"/>
+    <rdf:rest rdf:nodeID="N6b3aea1c14194a6f9a74c2cc6e185666"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N047075b06dbc4b41a44af79a18810022">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N952b0813dbad419d900893ef04b70ad0">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahSuami"/>
+    <rdf:rest rdf:nodeID="N6a80027f2d0b482c86bb18e5510cea1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd35dc42c853d4c3bb667a36c6d9e0f1c">
+    <rdf:first rdf:nodeID="N038e92c1c48942faa2192f0bd597a4bb"/>
+    <rdf:rest rdf:nodeID="N013159e9ed8d4a9a9eb3bb1e4c88eb44"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4e16a5c13d024bafbc5b589c3124c674">
+    <rdf:first rdf:nodeID="N1b80717acc594742b980281b10365ca4"/>
+    <rdf:rest rdf:nodeID="N4a0a44c7b91247f18471fbaad03ccb45"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#jumlahAnakPerempuan">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5fdc03ce374b457e82545cb4de94f953">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Ndfefdbdb32924c12accb365659be090d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6386ac9597154ea89e205c5ac582ed89">
+    <rdf:first rdf:resource="urn:swrl:var#n"/>
+    <rdf:rest rdf:nodeID="N84d772c6a37440609f1dd9512ab8e481"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#AhliWaris">
+    <rdfs:subClassOf rdf:resource="http://kbr.quran.expert/ontology#Orang"/>
+    <rdfs:comment xml:lang="id">Kandidat anggota keluarga; bukan jaminan berhak. Individu per orang untuk CSP. Jumlah per peran dihitung dari data keluarga oleh aplikasi; jangan memasukkan dua kali.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#r">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc20367fbf87445ab98e029ed9f51a77">
+    <rdf:first rdf:resource="urn:swrl:var#i"/>
+    <rdf:rest rdf:nodeID="Na9aa688b554b4c30b189c5f0018b0aca"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nceb00ea559574981ab6f77a36297035d">
+    <rdf:first rdf:resource="urn:swrl:var#q"/>
+    <rdf:rest rdf:nodeID="N83e218e08c94417a85877c24192be327"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Rule_WR13">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label>WR13</rdfs:label>
+    <swrl:body rdf:nodeID="N980175b863dc4281adb24bac98110139"/>
+    <swrl:head rdf:nodeID="N583750148fbd4513b0ece6a2391bffe2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc161dfd6d141454cbd18719ac6cc6dd2">
+    <rdf:first rdf:nodeID="Nb2d0b2e02e644870a63c668fd6fd65da"/>
+    <rdf:rest rdf:nodeID="N94037b1ac2564ea38a2acee6bacd9a61"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#kodeAturan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd645e0472c984d00ace6fade7291602b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="N6386ac9597154ea89e205c5ac582ed89"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31e3d270b5a946c5866f116b75fa39d2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#BagianSuamiSeperempat"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#n">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N625ff4e6b2a94f30a9205d95a2d5b2a8">
+    <rdf:first rdf:nodeID="Nb7f6613fe1464ec590288322bf1233a1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e136b29e2594922aecf7f8feffbba86">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N054d9d5a46b646fc8d176d942711d4c5">
+    <rdf:first rdf:nodeID="Nda2c5889e8bc42f5910802e202d895b6"/>
+    <rdf:rest rdf:nodeID="Ne6c338d070034a7996647ca4a0042940"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25470aaaee0945ebba2d6390a54645ef">
+    <rdf:first rdf:nodeID="Necd3b5f3101c4fd4864435b509e5beb5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N27e79ccbe8134153a11c668efa92e62f">
+    <rdf:first rdf:nodeID="N4e44922bdf4841068002b2425423ae96"/>
+    <rdf:rest rdf:nodeID="N54243be24eeb44b3a210b99716e61e2c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8dbcd1e28c6e4d739eaf7fc4342b1c65">
+    <rdf:first rdf:nodeID="Nc77a0833c90148d88dfe77d45ce8e1b0"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N27579701b36b4076858bea16c8f461ca">
+    <rdf:first rdf:resource="urn:swrl:var#l"/>
+    <rdf:rest rdf:nodeID="Nd3f16d9488c04a98bb0635cb0273faa1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6cd4664d44834a0a9fbc902e05775148">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnak"/>
+    <rdf:rest rdf:nodeID="N1ce0113bde8e4b7782423d603b29a0dc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N309f46ac80064aefbc2dd0904822c15c">
+    <rdf:first rdf:nodeID="Nec6734696af5447d80db42b502f117f1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Orang">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56a32c519cd648c6b10c3aee327f6e1c">
+    <rdf:first rdf:nodeID="N9d16088cdfe1495cbb1ea19d4b713d79"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0dd2c949eb484471ab13b9f35efbf19d">
+    <rdf:first rdf:nodeID="Na9d2d3fe9fdf42f0a93c2cab79318b4f"/>
+    <rdf:rest rdf:nodeID="N79db5295bd3d4076aa1d23956f540630"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6a7eadc1222469f8789d75eae17814a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#equal"/>
+    <swrl:arguments rdf:nodeID="Nae01f6c4480a459f80b08a24d0c697c3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1265e01b6d2f4717b8597fe18a2ff957">
+    <rdf:first rdf:nodeID="N92c7d3b52ba0459ca3ad114b30d9b728"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb43d56705c0e42a08c27f2f0718fb12d">
+    <rdf:first rdf:nodeID="N7c0f6a9464014aacb5d68b0531718ad0"/>
+    <rdf:rest rdf:nodeID="N8a21c9d8f84b4ae6a5b70db5de425092"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N154e696806004e82b07f6854ab58a069">
+    <rdf:first rdf:nodeID="Nf5e1229da0454471bac3126e62006801"/>
+    <rdf:rest rdf:nodeID="N503bc4582c3d4a7d995845863d06827f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ff3005bad0047398a0d7f194341348f">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25367d25188043b689b66427a7b3f8e9">
+    <rdf:first rdf:nodeID="N4c2f9fb61f28425583a489699f620f5f"/>
+    <rdf:rest rdf:nodeID="Nc26bf3f1d03d4685853dc98e3ce15dd9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbd1cf11cd53f4cb1992517253fba5eb9">
+    <rdf:first rdf:nodeID="N975a32262987407084f87900ea29151f"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N033df4b3ebc04392bb33fde7c7a86352">
+    <rdf:first rdf:nodeID="N38fb31bf7f2646829f599b355b0bd014"/>
+    <rdf:rest rdf:nodeID="N2a33cf6e15e741639d54ee48926e2512"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#i">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae01f6c4480a459f80b08a24d0c697c3">
+    <rdf:first rdf:resource="urn:swrl:var#i"/>
+    <rdf:rest rdf:nodeID="Ndf84f97bed424f23a37c784673a239eb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b927e695f204c7783faff253135709e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://kbr.quran.expert/ontology#KasusWarisDalamCakupan"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#x"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N871bb4036a9049a585a965ff407278a3">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahSuami"/>
+    <rdf:rest rdf:nodeID="N9b29858fc314406e836ebffff715253a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#ketentuan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#jumlahAnak">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#jenisKelaminPewaris">
+    <rdfs:domain rdf:resource="http://kbr.quran.expert/ontology#Pewaris"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3b6a06a9a924c6699bd23fda87ba140">
+    <rdf:first rdf:resource="urn:swrl:var#jumlahAnakLakiLaki"/>
+    <rdf:rest rdf:nodeID="N66b612ad3e1a401e954ce65335b3d494"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb6b0dab681b04c769e544242e415a2e0">
+    <rdf:first rdf:nodeID="N14498e9495f2418fa0647592aa6b6449"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#didukungOleh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N108a0f2fceac4fc9ba921c05ecabe7f1">
+    <rdf:first rdf:nodeID="N354e916eb7df4d1abc26f47c61744d06"/>
+    <rdf:rest rdf:nodeID="Nbc06d970d06743c79f78f5a4e36db094"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1545ef1e47bf4322937c35969311121b">
+    <rdf:first rdf:nodeID="N1ba812e0e59840e2b44c320741d38c25"/>
+    <rdf:rest rdf:nodeID="N37c38e204cbf4de4a5b826d54bf690d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95b4a2f1b15f4c70ad241e628938136f">
+    <rdf:first rdf:nodeID="N44f4f562f3b541a88b22e19887e2c0eb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7a6bd8310ed44623989ebc63877197bc">
+    <rdf:first rdf:nodeID="Nb7e2626cec8d492598586258db7248f1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N148c10f9d1f74722ac2020109b5dfaca">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#jumlahIstri">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59e88cb149d94ff9b04a71db196f1b1b">
+    <rdf:first rdf:nodeID="Ndf597090bdb043148e27499c37d5dfed"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne40c20f3c54c4fd6b2f7c5f3f6ed9560">
+    <rdf:first rdf:nodeID="Nb4475d7296ae44c7b7477378a631d9ab"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d0cf688a2e640439569759c13477887">
+    <rdf:first rdf:resource="urn:swrl:var#u"/>
+    <rdf:rest rdf:nodeID="Nb68bd07621a641158788745af88ae9a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4536aea11a674d218ac5b8643ea4763a">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N354734a65d2743b489aa2c0089ae6f1c">
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rdf:first>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfd38fec02a9a48be9d7a12ca5463d2ab">
+    <rdf:first rdf:nodeID="N093564e299c74431a333ccaa009d5b13"/>
+    <rdf:rest rdf:nodeID="Nb5f635a97bb049e6893c2e12d542e48d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f276b99952c40f6a6040640f75f4459">
+    <rdf:first rdf:nodeID="Nbf43a4063b2849778ffff5c4f6c2cccd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N54243be24eeb44b3a210b99716e61e2c">
+    <rdf:first rdf:nodeID="N3fdb7f00345e42c48cecd66eb4d95bce"/>
+    <rdf:rest rdf:nodeID="Nb420d47395c04558bcdbcbe2a0a77c10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#l">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://kbr.quran.expert/ontology#Ayat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N503bc4582c3d4a7d995845863d06827f">
+    <rdf:first rdf:nodeID="N1deed07f270743d9a01077042d2bd69c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+</rdf:RDF>

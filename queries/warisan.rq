@@ -1,0 +1,9 @@
+PREFIX kbr: <http://kbr.quran.expert/ontology#>
+SELECT DISTINCT ?kasus ?inferensi ?aturan ?ketentuan ?kodeAyat ?teksArab ?terjemahan WHERE {
+  # Ganti URI dengan kasus yang telah divalidasi.
+  VALUES ?kasus { kbr:Kasus001 }
+  ?kasus a ?inferensi .
+  ?inferensi kbr:kodeAturan ?aturan ; kbr:ketentuan ?ketentuan ; kbr:didukungOleh ?dalil .
+  ?dalil kbr:kodeAyat ?kodeAyat ; kbr:teksArab ?teksArab ; kbr:terjemahanIndo ?terjemahan .
+}
+ORDER BY ?aturan ?kodeAyat

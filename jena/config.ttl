@@ -1,0 +1,21 @@
+@prefix fuseki: <http://jena.apache.org/fuseki#> .
+@prefix ja: <http://jena.hpl.hp.com/2005/11/Assembler#> .
+@prefix rr: <http://jena.hpl.hp.com/2003/RuleReasoner#> .
+@prefix : <#> .
+
+:service a fuseki:Service ;
+    fuseki:name "hikmah" ;
+    fuseki:endpoint [ fuseki:operation fuseki:query ; fuseki:name "query" ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:update ; fuseki:name "update" ] ;
+    fuseki:dataset :dataset .
+
+:dataset a ja:RDFDataset ; ja:defaultGraph :inference .
+:inference a ja:InfModel ;
+    ja:baseModel :base ;
+    ja:reasoner [
+        ja:reasonerURL <http://jena.hpl.hp.com/2003/GenericRuleReasoner> ;
+        rr:ruleMode "forwardRETE" ;
+        ja:rulesFrom <file:/hikmah/reasoning.rules>, <file:/hikmah/hierarchy.rules>
+    ] .
+:base a ja:MemoryModel ;
+    ja:content [ ja:externalContent <file:/hikmah/ontology.owl> ] .
