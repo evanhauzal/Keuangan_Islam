@@ -1,0 +1,13 @@
+# Validasi ontologi Tahap 3C — 2 Desember 2026
+
+Sumber aktif `HIKMAH_SROIQD_Warisan_Tahap2.owl` (nama historis), setelah backup `audit/backups/HIKMAH_SROIQD_Warisan_Tahap3-pre3C.owl` dan `audit/backups/HIKMAH_SROIQD_Warisan_Tahap3C-before-lineage.owl`. SROIQ(D) lama tidak dibuang. Saat ini **5.551 RDF triples** ter-parse (`rdflib`, log translator), **80 SWRL** termasuk 7 aturan zakat/AS, **80 diterjemahkan, 0 gagal**. WR49A/B dan WR50 menambah marker kebijakan KHI; WR39–43 diberi premis relasi ayah dan generasi; WR51A/B kandidat kolektif nenek. Premis boolean/count tetap literal bertipe, tidak menjadikan ketiadaan triple sebagai false. `jena/reasoning.rules` harus diregenerasi saat OWL diubah dan Fuseki di-*recreate*.
+
+| Pemeriksaan aktual | Hasil dan batas |
+|---|---|
+| RDF/XML parse `rdflib.Graph().parse` via `python scripts/swrl_to_jena.py` | PASS, 5.551 triples dan 80 SWRL. |
+| `java -jar %LOCALAPPDATA%/Temp/opencode/robot-1.9.8.jar validate-profile --input HIKMAH_SROIQD_Warisan_Tahap2.owl --profile DL --output audit/TAHAP3C_FULL_PROFILE.txt` | PASS; laporan: `Ontology and imports closure in profile`. Profil DL bukan konsistensi penuh. |
+| `java --class-path %LOCALAPPDATA%/Temp/opencode/robot-1.9.8.jar audit/Tahap3COwlOnlyCheck.java HIKMAH_SROIQD_Warisan_Tahap2.owl` | HermiT (OWLAPI), **80 aturan SWRL dikeluarkan di memori**; `isConsistent() = true` dan pemeriksaan eksplisit `getUnsatisfiableClasses().getEntitiesMinusBottom().size() = 0`. Output `audit/TAHAP3C_OWL_ONLY_CHECK.txt`. Java hanya mencetak peringatan deprecated API. |
+| Konsistensi **OWL + SWRL built-ins** dengan HermiT | **TIDAK TERBUKTI**; HermiT menolak built-in SWRL seperti dilaporkan Tahap 3. Hasil OWL-only **tidak** dipakai untuk mengklaim ini. Jena Generic Rule Reasoner juga bukan reasoner OWL 2 DL penuh. |
+| Konflik inferensi Jena sintetis | Uji `tests.test_warisan.IntegrationLanjutan.test_conflicting_adjustments_and_cleanup` membuat `AulLayak`+`RaddLayak` dan memverifikasi `INFERENCE_CONFLICT`/cleanup; `test_snapshot_changed_and_cleanup` memodifikasi fakta di tengah dua tahap; `tests.test_tahap3c` menghilangkan metadata marker dan memalsukan count. Ini uji *runtime fail-closed*, bukan bukti konsistensi global. |
+
+**Batas yang belum tertutup:** SWRL safety keseluruhan dan interaksi semua kombinasi keluarga/asal tidak dibuktikan dengan reasoner SWRL lengkap; prioritas antar kerabat besar dan kelas kandidat vs final tetap memerlukan audit ahli. Tidak ada klaim unsatisfiable kelas dalam graf OWL+SWRL. Cadangan asli jangan ditimpa; `audit/add_collective_grandmothers_tahap3c.py` dan `audit/strengthen_lineage_rules_tahap3c.py` idempoten pada OWL aktif.

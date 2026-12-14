@@ -3,10 +3,12 @@
 Tidak menjalankan SWRL; atom atau built-in yang tidak didukung adalah error.
 """
 from pathlib import Path
+import argparse
+import json
 import re
 import sys
 
-from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef
+from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, OWL
 from rdflib.collection import Collection
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -44,6 +46,9 @@ def convert(g, rule):
         raise TranslationError(f"{rule}: rule must have one safe rdfs:label")
     name = str(names[0])
     varnames = {}
+    classes = set(g.subjects(RDF.type, OWL.Class))
+    object_properties = set(g.subjects(RDF.type, OWL.ObjectProperty))
+    data_properties = set(g.subjects(RDF.type, OWL.DatatypeProperty))
 
     def term(node):
         if (node, RDF.type, SWRL.Variable) in g:
@@ -82,9 +87,13 @@ def convert(g, rule):
             return f"{BUILTINS[op]}({', '.join(x[0] for x in rendered)})", set().union(*(x[1] for x in rendered)), True
         if kind == SWRL.ClassAtom:
             predicate, args = RDF.type, [one(g, node, SWRL.argument1), one(g, node, SWRL.classPredicate)]
+            if args[1] not in classes:
+                raise TranslationError(f"{name}: undeclared class {args[1]}")
         elif kind in (SWRL.DatavaluedPropertyAtom, SWRL.IndividualPropertyAtom):
             predicate = one(g, node, SWRL.propertyPredicate)
             args = [one(g, node, SWRL.argument1), one(g, node, SWRL.argument2)]
+            if predicate not in (data_properties if kind == SWRL.DatavaluedPropertyAtom else object_properties):
+                raise TranslationError(f"{name}: undeclared or wrongly typed property {predicate}")
         else:
             raise TranslationError(f"Unsupported atom type {kind}")
         if not isinstance(predicate, URIRef):
@@ -96,6 +105,8 @@ def convert(g, rule):
     head = [atom(a) for a in rdf_list(g, one(g, rule, SWRL.head))]
     if not body or not head:
         raise TranslationError(f"{name}: empty body or head")
+    if any(x[2] for x in head):
+        raise TranslationError(f"{name}: builtin in head is unsupported")
     triples = [a for a in body if not a[2]]
     tests = [a for a in body if a[2]]
     bound = set().union(*(a[1] for a in triples))
@@ -108,9 +119,7 @@ def convert(g, rule):
     return name, "\n".join(lines)
 
 
-def main():
-    source = ROOT / "quran_kbr_keuangan_islam_swrl.owl"
-    output = ROOT / "jena" / "reasoning.rules"
+def translate(source, output):
     print("[INFO] Loading OWL...")
     g = Graph().parse(source)
     print(f"[INFO] RDF triples: {len(g)}")
@@ -118,7 +127,16 @@ def main():
     print(f"[INFO] SWRL rules found: {len(rules)}")
     if not rules:
         raise TranslationError("No SWRL rules found")
-    translated = sorted(convert(g, rule) for rule in rules)
+    translated, failures = [], []
+    for rule in rules:
+        try:
+            translated.append(convert(g, rule))
+        except TranslationError as exc:
+            failures.append({'rule': str(rule), 'label': str(g.value(rule, RDFS.label)), 'error': str(exc)})
+    report = {'source': str(source), 'source_rules': len(rules), 'translated': len(translated), 'failures': failures}
+    if failures:
+        raise TranslationError(json.dumps(report, ensure_ascii=False, indent=2))
+    translated.sort()
     if len({name for name, _ in translated}) != len(translated):
         raise TranslationError("Duplicate rule labels")
     # Write only after all rules pass validation.
@@ -127,7 +145,16 @@ def main():
     for name, _ in translated:
         print(f"[OK] Translating {name}")
     print(f"[OK] {len(translated)} SWRL rules successfully translated.")
-    print(f"[OK] Output: {output.relative_to(ROOT)}")
+    print(f"[OK] Output: {output}")
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source', type=Path, default=ROOT / 'HIKMAH_SROIQD_Warisan_Tahap2.owl')
+    parser.add_argument('--output', type=Path, default=ROOT / 'jena' / 'reasoning.rules')
+    args = parser.parse_args()
+    translate(args.source.resolve(), args.output.resolve())
 
 
 if __name__ == "__main__":

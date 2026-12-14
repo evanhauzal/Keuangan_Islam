@@ -1,0 +1,86 @@
+{
+  "backend/main.py": {
+    "mtime": 1795097227.9727926,
+    "seen": 1795110866.4237807,
+    "ast_hash": "27368983112901e15fbe82308cc43f55",
+    "semantic_hash": "27368983112901e15fbe82308cc43f55"
+  },
+  "docker-compose.yml": {
+    "mtime": 1795092814.8689418,
+    "seen": 1795110866.4237807,
+    "ast_hash": "50f73b87eb8944298141688f676ea0fe",
+    "semantic_hash": "50f73b87eb8944298141688f676ea0fe"
+  },
+  "engine/__init__.py": {
+    "mtime": 1795093648.3819454,
+    "seen": 1795110866.4237807,
+    "ast_hash": "239bb78dba35afd3a73595dd1475113c",
+    "semantic_hash": "239bb78dba35afd3a73595dd1475113c"
+  },
+  "engine/csp_solver.py": {
+    "mtime": 1795096939.743087,
+    "seen": 1795110866.4237807,
+    "ast_hash": "ccc55081a9980ff6cd9148b2ff5dba3e",
+    "semantic_hash": "ccc55081a9980ff6cd9148b2ff5dba3e"
+  },
+  "engine/jena_service.py": {
+    "mtime": 1795093734.93033,
+    "seen": 1795110866.4237807,
+    "ast_hash": "b957ca57e1f9f335228c6a3aab90d8fd",
+    "semantic_hash": "b957ca57e1f9f335228c6a3aab90d8fd"
+  },
+  "engine/warisan.py": {
+    "mtime": 1795095726.6187682,
+    "seen": 1795110866.4237807,
+    "ast_hash": "736252d32c0e2a4294d5170773375821",
+    "semantic_hash": "736252d32c0e2a4294d5170773375821"
+  },
+  "engine/zakat.py": {
+    "mtime": 1795096666.4063869,
+    "seen": 1795110866.4237807,
+    "ast_hash": "c1fb9015bbee1f85c2b368beae1f27b3",
+    "semantic_hash": "c1fb9015bbee1f85c2b368beae1f27b3"
+  },
+  "frontend/script.js": {
+    "mtime": 1795097146.9252825,
+    "seen": 1795110866.4237807,
+    "ast_hash": "5af04890b40f20155dc4a2c1c314e41d",
+    "semantic_hash": "5af04890b40f20155dc4a2c1c314e41d"
+  },
+  "scripts/swrl_to_jena.py": {
+    "mtime": 1795091857.905671,
+    "seen": 1795110866.4237807,
+    "ast_hash": "0ccaa1e947af4380d60f266e5cc311c4",
+    "semantic_hash": "0ccaa1e947af4380d60f266e5cc311c4"
+  },
+  "tests/test_api.py": {
+    "mtime": 1795097089.769688,
+    "seen": 1795110866.4237807,
+    "ast_hash": "c96fbda6fb9d4b8b41589d050a2f1e9d",
+    "semantic_hash": "c96fbda6fb9d4b8b41589d050a2f1e9d"
+  },
+  "tests/test_csp.py": {
+    "mtime": 1795097056.4978974,
+    "seen": 1795110866.4237807,
+    "ast_hash": "2418adc7ee97259f51e626a39fd2a8c8",
+    "semantic_hash": "2418adc7ee97259f51e626a39fd2a8c8"
+  },
+  "tests/test_reasoning.py": {
+    "mtime": 1795093234.254223,
+    "seen": 1795110866.4237807,
+    "ast_hash": "b592f435af06821a698481e7c60a6470",
+    "semantic_hash": "b592f435af06821a698481e7c60a6470"
+  },
+  "tests/test_warisan.py": {
+    "mtime": 1795095647.3385239,
+    "seen": 1795110866.4237807,
+    "ast_hash": "505e0b338790f22d7a7f2d1308b3a450",
+    "semantic_hash": "505e0b338790f22d7a7f2d1308b3a450"
+  },
+  "tests/test_zakat.py": {
+    "mtime": 1795096610.3547308,
+    "seen": 1795110866.4237807,
+    "ast_hash": "d4a28a77fa62610a21259455fd1459a9",
+    "semantic_hash": "d4a28a77fa62610a21259455fd1459a9"
+  }
+}

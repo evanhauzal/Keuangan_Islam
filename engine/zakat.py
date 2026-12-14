@@ -204,6 +204,28 @@ def calculate_haul(history, calculation_date, basis, gold_price):
             'jumlah_hari_tercatat': len(ordered), 'metode': 'Umm al-Qura; minimum basis dan maksimum harga terverifikasi setiap hari'}
 
 
+def validate_mal_history_ownership(data, classified, history):
+    """A combined daily minimum cannot prove the contribution of a later asset.
+
+    Deposits into an *existing* savings asset are already represented by its
+    daily minimum; they do not restart haul. Separate assets first owned after
+    the combined history starts require attributable evidence, not an assumed
+    ownership date or an automatic reset of the older asset's haul.
+    """
+    first_day = day(history['catatan'][0]['tanggal'], 'tanggal riwayat')
+    for asset, decision in zip(data['aset'], classified):
+        if decision['kelompok'] not in ('uang', 'emas'):
+            continue
+        owned_since = day(asset['tanggal_mulai_milik'], 'tanggal_mulai_milik')
+        if owned_since > first_day:
+            raise ZakatError('INCOMPLETE_DATA',
+                             f'Aset {asset["id"]} baru dimiliki {owned_since.isoformat()}, setelah awal '
+                             f'riwayat gabungan {first_day.isoformat()}. Riwayat minimum gabungan tidak '
+                             'membuktikan kontribusi aset tersebut sebelum dimiliki. Aplikasi belum '
+                             'menerima rincian harian per aset; minta pemeriksaan ahli, jangan '
+                             'mengulang haul simpanan lama secara otomatis.')
+
+
 @exact_decimal_context
 def deductible_debts(data):
     today = day(data['tanggal_perhitungan'], 'tanggal_perhitungan')
@@ -228,7 +250,10 @@ def build_zakat_rdf(data, case_uri):
     validate_zakat_input(data)
     g = Graph(); case = URIRef(case_uri)
     g.add((case, RDF.type, K.KasusZakatPribadi if data['jenis_konsultasi'] == 'zakat_mal' else K.KasusZakatPerdagangan))
-    g.add((case, K.tanggalPerhitungan, Literal(data['tanggal_perhitungan'], datatype=XSD.date)))
+    # OWL 2's datatype map does not include xsd:date. Calendar semantics are
+    # preserved by strict ISO validation above and Python datetime.date; RDF
+    # stores the validated day-only lexical form as xsd:string.
+    g.add((case, K.tanggalPerhitungan, Literal(data['tanggal_perhitungan'], datatype=XSD.string)))
     g.add((case, K.hargaEmasPerGram, Literal(format(number(data['harga_emas_per_gram'], 'harga'), 'f'), datatype=XSD.decimal)))
     types = {'uang': K.Uang, 'emas': K.Emas, 'barang': K.Barang, 'piutang': K.Piutang}
     for i, asset in enumerate(data['aset']):
@@ -241,7 +266,7 @@ def build_zakat_rdf(data, case_uri):
         else:
             g.add((node, K.nilaiRupiah, Literal(format(number(asset['nilai_rupiah'], 'nilai'), 'f'), datatype=XSD.decimal)))
         if asset.get('tanggal_mulai_milik'):
-            g.add((node, K.tanggalMulaiMilik, Literal(asset['tanggal_mulai_milik'], datatype=XSD.date)))
+            g.add((node, K.tanggalMulaiMilik, Literal(asset['tanggal_mulai_milik'], datatype=XSD.string)))
     for i, debt in enumerate(data.get('utang', [])):
         node = URIRef(f'{case_uri}:utang:{i}')
         g.add((case, K.memilikiUtang, node)); g.add((node, RDF.type, K.Utang))
@@ -345,6 +370,8 @@ def calculate_zakat(data, jena_service=None):
             if day(data['tanggal_mulai_usaha'], 'tanggal_mulai_usaha') > day(need(records[0], 'tanggal'), 'tanggal riwayat'):
                 raise ZakatError('INCOMPLETE_DATA', 'Riwayat usaha tidak boleh mendahului tanggal usaha.')
         haul = calculate_haul(history, day(data['tanggal_perhitungan'], 'tanggal_perhitungan'), basis_for_history, price)
+        if kind == 'zakat_mal':
+            validate_mal_history_ownership(data, classified, history)
         met = gold >= 85 if group == 'emas' else basis >= nisab
         verify_snapshot(service, graph)
         second = Graph(); uri=URIRef(case)

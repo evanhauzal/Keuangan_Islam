@@ -1,0 +1,7 @@
+# TEMPLATE, bukan bukti hasil eksekusi. Ganti URI hanya dengan UUID kasus yang valid.
+PREFIX k: <http://kbr.quran.expert/ontology#>
+SELECT DISTINCT ?relative ?class WHERE {
+  <urn:hikmah:case:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa> k:memilikiKerabatKandidat ?relative .
+  ?relative a ?class .
+}
+ORDER BY ?relative ?class

@@ -1,0 +1,2376 @@
+[
+  {
+    "name": "WR18_CucuLakiLakiDariAnakLakiLaki",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AnakLakiLakiPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "CucuLakiLakiDariAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR18_CucuPerempuanDariAnakLakiLaki",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AnakLakiLakiPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "CucuPerempuanDariAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR18_SaudaraKandungPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AnakLakiLakiPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraKandungPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR18_SaudaraSeayahPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AnakLakiLakiPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeayahPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR18_SaudaraSeibuPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AnakLakiLakiPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAnakLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR19_KakekDariAyah",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AyahPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "KakekDariAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR19_SaudaraKandungPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AyahPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraKandungPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR19_SaudaraSeayahPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AyahPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeayahPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR19_SaudaraSeibuPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AyahPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR20_SaudaraSeibuPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AnakPerempuanPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehAnakPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR21_SaudaraKandungPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "CucuLakiLakiDariAnakLakiLaki",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraKandungPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehCucuLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR21_SaudaraSeayahPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "CucuLakiLakiDariAnakLakiLaki",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeayahPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehCucuLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR21_SaudaraSeibuPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "CucuLakiLakiDariAnakLakiLaki",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehCucuLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR22_SaudaraSeibuPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "CucuPerempuanDariAnakLakiLaki",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehCucuPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR23_NenekDariAyah",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "IbuPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "NenekDariAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehIbu",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR23_NenekDariIbu",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "IbuPewaris",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "NenekDariIbu",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehIbu",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR24_SaudaraSeibuPewaris",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "KakekDariAyah",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehKakek",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR25_SaudaraSeayahLakiLaki",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR25_SaudaraSeayahPerempuan",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "SaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR26_AhliWarisPenggantiPerluValidasi",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "AhliWarisPenggantiKHI",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "PerluValidasiAhliWarisPengganti",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR27_SaudaraSeibuTunggal",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeibuTotal",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#count"
+      },
+      {
+        "predicate": "equal",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#count,1"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraSeibuTunggal",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR28_SaudaraSeibuBersama",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeibuPewaris",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeibuTotal",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#count"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#count,2"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraSeibuSepertigaKolektif",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR29_SaudaraKandungPerempuanTunggal",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#count"
+      },
+      {
+        "predicate": "equal",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#count,1"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraKandungPerempuanSetengah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR30_SaudaraKandungPerempuanBersama",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#count"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#count,2"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraKandungPerempuanDuaPertigaKolektif",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR31_SaudaraKandungLakiLakiAshabah",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#count"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#count,1"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "SaudaraKandungLakiLakiAshabahBinafsihi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR32_SeayahPerempuanTunggal",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "1"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraSeayahPerempuanSetengah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR33_SeayahPerempuanKolektif",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#n_jumlahSaudaraSeayahPerempuan"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#n_jumlahSaudaraSeayahPerempuan,2"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraSeayahPerempuanDuaPertigaKolektif",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR34_SeayahPerempuanPelengkap",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuPerempuanGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "1"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "kebijakanFikihSunniKlasik",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianSaudaraSeayahPerempuanSeperenamPelengkap",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR35_SeayahLakiLakiAshabah",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnakLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#n_jumlahSaudaraSeayahLakiLaki"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#n_jumlahSaudaraSeayahLakiLaki,1"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "SaudaraSeayahLakiLakiAshabahBinafsihi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR36_KandungPerempuanMaalGhair",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnakLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahAnakPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#n_jumlahAnakPerempuan"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#n_jumlahAnakPerempuan,1"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "SaudaraKandungPerempuanAshabahMaalGhair",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR37_SeayahPerempuanMaalGhair",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ayahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "kakekDariAyahHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahAnakLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahCucuLakiLakiGarisPutra",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahAnakPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#n_jumlahAnakPerempuan"
+      },
+      {
+        "predicate": "greaterThanOrEqual",
+        "arg1": "None",
+        "arg2": "urn:swrl:var#n_jumlahAnakPerempuan,1"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraKandungPerempuan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      },
+      {
+        "predicate": "jumlahSaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "0"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "SaudaraSeayahPerempuanAshabahMaalGhair",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR38_TerhalangOlehSaudariKandungAshabah_SaudaraSeayahLakiLaki",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahLakiLaki",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "SaudaraKandungPerempuanAshabahMaalGhair",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehSaudaraKandungPerempuanAshabah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR38_TerhalangOlehSaudariKandungAshabah_SaudaraSeayahPerempuan",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "SaudaraSeayahPerempuan",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#blocker"
+      },
+      {
+        "predicate": "SaudaraKandungPerempuanAshabahMaalGhair",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#blocker",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "TerhalangOlehSaudaraKandungPerempuanAshabah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR44_NenekSeperenam_NenekDariAyah",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "NenekDariAyah",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ibuHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahNenekPenerimaLayak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "1"
+      },
+      {
+        "predicate": "kondisiNenekSudahDiverifikasi",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianNenekSeperenamKandidat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR44_NenekSeperenam_NenekDariIbu",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "urn:swrl:var#target"
+      },
+      {
+        "predicate": "NenekDariIbu",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ibuHidup",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahNenekPenerimaLayak",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "1"
+      },
+      {
+        "predicate": "kondisiNenekSudahDiverifikasi",
+        "arg1": "urn:swrl:var#case",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianNenekSeperenamKandidat",
+        "arg1": "urn:swrl:var#target",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR51A_NenekIbuKolektifKandidat",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "urn:swrl:var#t3c_grandmother"
+      },
+      {
+        "predicate": "NenekDariIbu",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ibuHidup",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahNenekPenerimaLayak",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "2"
+      },
+      {
+        "predicate": "kondisiNenekSudahDiverifikasi",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianNenekSeperenamKolektifKandidat",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "None"
+      }
+    ]
+  },
+  {
+    "name": "WR51B_NenekAyahKolektifKandidat",
+    "body": [
+      {
+        "predicate": "KasusWarisan",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "None"
+      },
+      {
+        "predicate": "memilikiKerabatKandidat",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "urn:swrl:var#t3c_grandmother"
+      },
+      {
+        "predicate": "NenekDariAyah",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "None"
+      },
+      {
+        "predicate": "hidupSaatPewarisWafat",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "true"
+      },
+      {
+        "predicate": "hubunganKeluargaTerverifikasi",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "true"
+      },
+      {
+        "predicate": "faktaSilsilahLengkap",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "true"
+      },
+      {
+        "predicate": "ibuHidup",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "false"
+      },
+      {
+        "predicate": "jumlahNenekPenerimaLayak",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "2"
+      },
+      {
+        "predicate": "kondisiNenekSudahDiverifikasi",
+        "arg1": "urn:swrl:var#t3c_case",
+        "arg2": "true"
+      }
+    ],
+    "head": [
+      {
+        "predicate": "BagianNenekSeperenamKolektifKandidat",
+        "arg1": "urn:swrl:var#t3c_grandmother",
+        "arg2": "None"
+      }
+    ]
+  }
+]

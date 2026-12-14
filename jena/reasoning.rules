@@ -308,6 +308,1097 @@
     (?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TidakAdaAshabahTercakup>)
 ]
 
+[WR18_CucuLakiLakiDariAnakLakiLaki:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuLakiLakiDariAnakLakiLaki>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAnakLakiLaki>)
+]
+
+[WR18_CucuPerempuanDariAnakLakiLaki:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuPerempuanDariAnakLakiLaki>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAnakLakiLaki>)
+]
+
+[WR18_SaudaraKandungPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAnakLakiLaki>)
+]
+
+[WR18_SaudaraSeayahPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAnakLakiLaki>)
+]
+
+[WR18_SaudaraSeibuPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAnakLakiLaki>)
+]
+
+[WR19_KakekDariAyah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AyahPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KakekDariAyah>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAyah>)
+]
+
+[WR19_SaudaraKandungPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AyahPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAyah>)
+]
+
+[WR19_SaudaraSeayahPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AyahPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAyah>)
+]
+
+[WR19_SaudaraSeibuPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AyahPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAyah>)
+]
+
+[WR20_SaudaraSeibuPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakPerempuanPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehAnakPerempuan>)
+]
+
+[WR21_SaudaraKandungPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuLakiLakiDariAnakLakiLaki>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehCucuLakiLaki>)
+]
+
+[WR21_SaudaraSeayahPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuLakiLakiDariAnakLakiLaki>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehCucuLakiLaki>)
+]
+
+[WR21_SaudaraSeibuPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuLakiLakiDariAnakLakiLaki>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehCucuLakiLaki>)
+]
+
+[WR22_SaudaraSeibuPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuPerempuanDariAnakLakiLaki>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehCucuPerempuan>)
+]
+
+[WR23_NenekDariAyah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#IbuPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariAyah>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehIbu>)
+]
+
+[WR23_NenekDariIbu:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#IbuPewaris>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariIbu>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehIbu>)
+]
+
+[WR24_SaudaraSeibuPewaris:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KakekDariAyah>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehKakek>)
+]
+
+[WR25_SaudaraSeayahLakiLaki:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungLakiLaki>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahLakiLaki>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehSaudaraKandungLakiLaki>)
+]
+
+[WR25_SaudaraSeayahPerempuan:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungLakiLaki>)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehSaudaraKandungLakiLaki>)
+]
+
+[WR26_AhliWarisPenggantiPerluValidasi:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AhliWarisPenggantiKHI>)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#PerluValidasiAhliWarisPengganti>)
+]
+
+[WR27_SaudaraSeibuTunggal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> ?count)
+    equal(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraSeibuTunggal>)
+]
+
+[WR28_SaudaraSeibuBersama:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeibuPewaris>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> ?count)
+    ge(?count, "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraSeibuSepertigaKolektif>)
+]
+
+[WR29_SaudaraKandungPerempuanTunggal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> ?count)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    equal(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraKandungPerempuanSetengah>)
+]
+
+[WR30_SaudaraKandungPerempuanBersama:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> ?count)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?count, "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraKandungPerempuanDuaPertigaKolektif>)
+]
+
+[WR31_SaudaraKandungLakiLakiAshabah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> ?count)
+    ge(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungLakiLakiAshabahBinafsihi>)
+]
+
+[WR32_SeayahPerempuanTunggal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraSeayahPerempuanSetengah>)
+]
+
+[WR33_SeayahPerempuanKolektif:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> ?n_jumlahSaudaraSeayahPerempuan)
+    ge(?n_jumlahSaudaraSeayahPerempuan, "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraSeayahPerempuanDuaPertigaKolektif>)
+]
+
+[WR34_SeayahPerempuanPelengkap:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#kebijakanFikihSunniKlasik> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraSeayahPerempuanSeperenamPelengkap>)
+]
+
+[WR35_SeayahLakiLakiAshabah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> ?n_jumlahSaudaraSeayahLakiLaki)
+    ge(?n_jumlahSaudaraSeayahLakiLaki, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahLakiLakiAshabahBinafsihi>)
+]
+
+[WR36_KandungPerempuanMaalGhair:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> ?n_jumlahAnakPerempuan)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n_jumlahAnakPerempuan, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuanAshabahMaalGhair>)
+]
+
+[WR37_SeayahPerempuanMaalGhair:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> ?n_jumlahAnakPerempuan)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n_jumlahAnakPerempuan, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuanAshabahMaalGhair>)
+]
+
+[WR38_TerhalangOlehSaudariKandungAshabah_SaudaraSeayahLakiLaki:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuanAshabahMaalGhair>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehSaudaraKandungPerempuanAshabah>)
+]
+
+[WR38_TerhalangOlehSaudariKandungAshabah_SaudaraSeayahPerempuan:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?blocker)
+    (?blocker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuanAshabahMaalGhair>)
+    (?blocker <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?blocker <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehSaudaraKandungPerempuanAshabah>)
+]
+
+[WR39_CucuLakiLakiGarisPutraAshabah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuLakiLakiDariAnakLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> ?n_jumlahCucuLakiLakiGarisPutra)
+    (?case <http://kbr.quran.expert/ontology#kondisiGenerasiCucuTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#melaluiAnakTercatat> ?t3c_parent)
+    (?t3c_parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?t3c_parent <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#generasiKeturunan> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n_jumlahCucuLakiLakiGarisPutra, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuLakiLakiGarisPutraAshabah>)
+]
+
+[WR40_CucuPerempuanSetengah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuPerempuanDariAnakLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#kondisiGenerasiCucuTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?target <http://kbr.quran.expert/ontology#melaluiAnakTercatat> ?t3c_parent)
+    (?t3c_parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?t3c_parent <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#generasiKeturunan> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianCucuPerempuanGarisPutraSetengah>)
+]
+
+[WR41_CucuPerempuanDuaPertiga:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuPerempuanDariAnakLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#kondisiGenerasiCucuTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> ?n_jumlahCucuPerempuanGarisPutra)
+    (?target <http://kbr.quran.expert/ontology#melaluiAnakTercatat> ?t3c_parent)
+    (?t3c_parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?t3c_parent <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#generasiKeturunan> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n_jumlahCucuPerempuanGarisPutra, "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianCucuPerempuanGarisPutraDuaPertigaKolektif>)
+]
+
+[WR42_CucuPerempuanPelengkap:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuPerempuanDariAnakLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> ?n_jumlahCucuPerempuanGarisPutra)
+    (?case <http://kbr.quran.expert/ontology#kondisiGenerasiCucuTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#melaluiAnakTercatat> ?t3c_parent)
+    (?t3c_parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?t3c_parent <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#generasiKeturunan> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n_jumlahCucuPerempuanGarisPutra, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianCucuPerempuanGarisPutraSeperenamPelengkap>)
+]
+
+[WR43_CucuPerempuanDihijabDuaPutri:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuPerempuanDariAnakLakiLaki>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> ?n_jumlahAnakPerempuan)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#kondisiGenerasiCucuTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#melaluiAnakTercatat> ?t3c_parent)
+    (?t3c_parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiPewaris>)
+    (?t3c_parent <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#generasiKeturunan> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n_jumlahAnakPerempuan, "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TerhalangOlehDuaAnakPerempuan>)
+]
+
+[WR44_NenekSeperenam_NenekDariAyah:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariAyah>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKandidat>)
+]
+
+[WR44_NenekSeperenam_NenekDariIbu:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariIbu>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKandidat>)
+]
+
+[WR45_KakekSeperenamDenganPutra:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KakekDariAyah>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> ?n_jumlahAnakLakiLaki)
+    (?case <http://kbr.quran.expert/ontology#kondisiKakekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ge(?n_jumlahAnakLakiLaki, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianKakekSeperenamKandidat>)
+]
+
+[WR46_PenandaHartaBersama:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#adaHartaBersama> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisAdaKondisiHartaBersama>)
+]
+
+[WR47_PenandaWasiat:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisAdaWasiat>)
+]
+
+[WR48_PenandaPenggantiKHI:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?target)
+    (?target <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AhliWarisPenggantiKHI>)
+    (?target <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?target <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisMembutuhkanKebijakanPengganti>)
+]
+
+[WR49A_UmariyatainSuamiKHI:
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#IbuSepertigaSisaSuami>)
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AyahPenerimaSisa>)
+    ->
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusUmariyatainKHI>)
+]
+
+[WR49B_UmariyatainIstriKHI:
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#IbuSepertigaSisaIstri>)
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AyahPenerimaSisa>)
+    (?t3c <http://kbr.quran.expert/ontology#jumlahIstri> "1"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    ->
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusUmariyatainKHI>)
+]
+
+[WR50_RaddKHI193TanpaPasangan:
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#RaddLayak>)
+    (?t3c <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?t3c <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    ->
+    (?t3c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#RaddKHI193TanpaPasangan>)
+]
+
+[WR51A_NenekIbuKolektifKandidat:
+    (?t3c_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?t3c_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?t3c_grandmother)
+    (?t3c_grandmother <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariIbu>)
+    (?t3c_grandmother <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_grandmother <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?t3c_case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?t3c_grandmother <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKolektifKandidat>)
+]
+
+[WR51B_NenekAyahKolektifKandidat:
+    (?t3c_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?t3c_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?t3c_grandmother)
+    (?t3c_grandmother <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariAyah>)
+    (?t3c_grandmother <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_grandmother <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?t3c_case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?t3c_case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?t3c_grandmother <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKolektifKandidat>)
+]
+
+[WR52_PenggantiGarisPutriKHI185Review:
+    (?d_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?d_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?d_grandchild)
+    (?d_grandchild <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#CucuDariAnakPerempuan>)
+    (?d_grandchild <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?d_grandchild <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?d_grandchild <http://kbr.quran.expert/ontology#melaluiAnakTercatat> ?d_parent)
+    (?d_parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakPerempuanPewaris>)
+    (?d_parent <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?d_grandchild <http://kbr.quran.expert/ontology#generasiKeturunan> "2"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?d_case <http://kbr.quran.expert/ontology#kebijakanPasal185Dipilih> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?d_parent <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    ->
+    (?d_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusPenggantiKHI185PerluReview>)
+]
+
+[WR53_FinalDuaNenek:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?e_case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "1"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "2"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "2"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_maternal)
+    (?e_maternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariIbu>)
+    (?e_maternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKolektifKandidat>)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_paternal)
+    (?e_paternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariAyah>)
+    (?e_paternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKolektifKandidat>)
+    ->
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+]
+
+[WR53_FinalSatuNenekAyah:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?e_case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "1"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "2"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "1"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_maternal)
+    (?e_maternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariAyah>)
+    (?e_maternal <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_maternal <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_maternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKandidat>)
+    ->
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+]
+
+[WR53_FinalSatuNenekIbu:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?e_case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "1"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "2"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "1"^^http://www.w3.org/2001/XMLSchema#nonNegativeInteger)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_maternal)
+    (?e_maternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#NenekDariIbu>)
+    (?e_maternal <http://kbr.quran.expert/ontology#hidupSaatPewarisWafat> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_maternal <http://kbr.quran.expert/ontology#hubunganKeluargaTerverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?e_maternal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKandidat>)
+    ->
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+]
+
+[WR54_FinalSeibu:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_person)
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraSeibuSepertigaKolektif>)
+    ->
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E>)
+]
+
+[WR55_FinalKandung:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_person)
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSaudaraKandungPerempuanSetengah>)
+    ->
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalSaudariKandung3E>)
+]
+
+[WR56_FinalNenekBersama:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_person)
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKolektifKandidat>)
+    ->
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E>)
+]
+
+[WR56_FinalNenekTunggal:
+    (?e_case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal>)
+    (?e_case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?e_person)
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianNenekSeperenamKandidat>)
+    ->
+    (?e_person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E>)
+]
+
+[WR57A_FinalResiduAnakLakiLaki:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisDalamCakupan>)
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiAshabah>)
+    (?case <http://kbr.quran.expert/ontology#faktaKeluargaLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> ?count)
+    ge(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalResiduAnakLakiLaki4>)
+]
+
+[WR57B_FinalResiduAnakPerempuan:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisDalamCakupan>)
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#AnakLakiLakiAshabah>)
+    (?case <http://kbr.quran.expert/ontology#faktaKeluargaLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> ?count)
+    ge(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalResiduAnakPerempuan4>)
+]
+
+[WR58_FinalResiduAyahUmariyatain:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusUmariyatainKHI>)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalResiduAyahUmariyatain4>)
+]
+
+[WR59A_KasusSaudaraKandungAshabahFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#rosterKandidatSinkron> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> ?count)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> ?femaleCount)
+    ge(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?femaleCount, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraKandungAshabahFinal4>)
+]
+
+[WR59B_KelayakanBilGhair:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraKandungAshabahFinal4>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?person)
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuan>)
+    ->
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuanAshabahBilGhair4>)
+]
+
+[WR59C_HakFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraKandungAshabahFinal4>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?person)
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungLakiLakiAshabahBinafsihi>)
+    ->
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalSaudaraKandungLakiLaki4>)
+]
+
+[WR59D_HakFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraKandungAshabahFinal4>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?person)
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraKandungPerempuanAshabahBilGhair4>)
+    ->
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalSaudaraKandungPerempuan4>)
+]
+
+[WR60A_KasusSaudaraSeayahAshabahFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisan>)
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#rosterKandidatSinkron> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#ibuHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> ?count)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> ?femaleCount)
+    ge(?count, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?femaleCount, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraSeayahAshabahFinal4>)
+]
+
+[WR60B_KelayakanBilGhair:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraSeayahAshabahFinal4>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?person)
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuan>)
+    ->
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuanAshabahBilGhair4>)
+]
+
+[WR60C_HakFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraSeayahAshabahFinal4>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?person)
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahLakiLakiAshabahBinafsihi>)
+    ->
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalSaudaraSeayahLakiLaki4>)
+]
+
+[WR60D_HakFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusSaudaraSeayahAshabahFinal4>)
+    (?case <http://kbr.quran.expert/ontology#memilikiKerabatKandidat> ?person)
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#SaudaraSeayahPerempuanAshabahBilGhair4>)
+    ->
+    (?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#HakFinalSaudaraSeayahPerempuan4>)
+]
+
+[WR61A_IstriProfilTertutup:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisDalamCakupan>)
+    (?case <http://kbr.quran.expert/ontology#kebijakanRadd> "SUNNI_JUMHUR_RADD")
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#rosterKandidatSinkron> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaKeluargaLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> ?n)
+    (?case <http://kbr.quran.expert/ontology#jumlahIstri> ?spouse)
+    (?case <http://kbr.quran.expert/ontology#jumlahSuami> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?spouse, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusRaddJumhurTertutup5C>)
+]
+
+[WR61A_SuamiProfilTertutup:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusWarisDalamCakupan>)
+    (?case <http://kbr.quran.expert/ontology#kebijakanRadd> "SUNNI_JUMHUR_RADD")
+    (?case <http://kbr.quran.expert/ontology#faktaSilsilahLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#rosterKandidatSinkron> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#faktaKeluargaLengkap> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kondisiNenekSudahDiverifikasi> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahNenekPenerimaLayak> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#ayahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#kakekDariAyahHidup> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaHartaBersama> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#adaWasiatTerverifikasi> "false"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuLakiLakiGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahCucuPerempuanGarisPutra> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraKandungPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahLakiLaki> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeayahPerempuan> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahSaudaraSeibuTotal> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    (?case <http://kbr.quran.expert/ontology#jumlahAnakPerempuan> ?n)
+    (?case <http://kbr.quran.expert/ontology#jumlahSuami> ?spouse)
+    (?case <http://kbr.quran.expert/ontology#jumlahIstri> "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?n, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ge(?spouse, "1"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusRaddJumhurTertutup5C>)
+]
+
+[WR61B_RaddFinal:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusRaddJumhurTertutup5C>)
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#RaddLayak>)
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#TidakAdaAshabahTercakup>)
+    (?case <http://kbr.quran.expert/ontology#bagianTetapSelesai> "true"^^http://www.w3.org/2001/XMLSchema#boolean)
+    (?case <http://kbr.quran.expert/ontology#pembilangBagianTetap> ?p)
+    (?case <http://kbr.quran.expert/ontology#penyebutBagianTetap> ?q)
+    greaterThan(?q, ?p)
+    greaterThan(?p, "0"^^http://www.w3.org/2001/XMLSchema#integer)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#RaddJumhurFinal5C>)
+]
+
+[WR61C_IstriDikecualikan:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#RaddJumhurFinal5C>)
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianIstriSeperdelapan>)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#PasanganIstriTidakMenerimaRadd5C>)
+]
+
+[WR61C_SuamiDikecualikan:
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#RaddJumhurFinal5C>)
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#BagianSuamiSeperempat>)
+    ->
+    (?case <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#PasanganSuamiTidakMenerimaRadd5C>)
+]
+
 [ZK01:
     (?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://kbr.quran.expert/ontology#KasusZakat>)
     (?x <http://kbr.quran.expert/ontology#kepemilikanPenuh> "true"^^http://www.w3.org/2001/XMLSchema#boolean)

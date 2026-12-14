@@ -1,0 +1,3 @@
+# Dependensi QA terpisah dari runtime FastAPI.
+playwright==1.65.2
+pytest==9.0.1

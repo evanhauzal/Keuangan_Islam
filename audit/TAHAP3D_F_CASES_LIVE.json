@@ -1,0 +1,82 @@
+[
+  {
+    "case": 1,
+    "facts": {
+      "jumlah_istri": 0,
+      "jumlah_suami": 0,
+      "jumlah_anak_laki_laki": 0,
+      "jumlah_anak_perempuan": 0,
+      "ayah_hidup": true,
+      "ibu_hidup": true,
+      "jumlah_saudara_kandung": 0,
+      "jumlah_saudara_seayah": 0,
+      "jumlah_saudara_seibu": 0
+    },
+    "fixed_diagnostic": "1/3",
+    "stage1": [
+      "WR11:BagianIbuSepertiga",
+      "WR12:AyahPenerimaSisa"
+    ],
+    "stage2_new": [],
+    "final_status": "NEEDS_EXPERT_REVIEW",
+    "final_reason": [
+      "Prioritas bagian ayah tanpa keturunan menurut KHI belum divalidasi."
+    ],
+    "has_nominal": false
+  },
+  {
+    "case": 4,
+    "facts": {
+      "jumlah_istri": 0,
+      "jumlah_suami": 0,
+      "jumlah_anak_laki_laki": 0,
+      "jumlah_anak_perempuan": 1,
+      "ayah_hidup": true,
+      "ibu_hidup": false,
+      "jumlah_saudara_kandung": 0,
+      "jumlah_saudara_seayah": 0,
+      "jumlah_saudara_seibu": 0
+    },
+    "fixed_diagnostic": "2/3",
+    "stage1": [
+      "WR06:BagianDasarAyahSeperenam",
+      "WR09:BagianAnakPerempuanTunggal",
+      "WR12:AyahPenerimaSisa"
+    ],
+    "stage2_new": [],
+    "final_status": "NEEDS_EXPERT_REVIEW",
+    "final_reason": [
+      "Ayah bersama putri tanpa ashabah lain: prioritas sisa menurut KHI perlu validasi ahli."
+    ],
+    "has_nominal": false
+  },
+  {
+    "case": 5,
+    "facts": {
+      "jumlah_istri": 1,
+      "jumlah_suami": 0,
+      "jumlah_anak_laki_laki": 0,
+      "jumlah_anak_perempuan": 1,
+      "ayah_hidup": false,
+      "ibu_hidup": false,
+      "jumlah_saudara_kandung": 0,
+      "jumlah_saudara_seayah": 0,
+      "jumlah_saudara_seibu": 0
+    },
+    "fixed_diagnostic": "5/8",
+    "stage1": [
+      "WR01:BagianIstriSeperdelapan",
+      "WR09:BagianAnakPerempuanTunggal",
+      "WR17:TidakAdaAshabahTercakup"
+    ],
+    "stage2_new": [
+      "WR15:PenerimaRaddAnakPerempuan",
+      "WR15:RaddLayak"
+    ],
+    "final_status": "NEEDS_EXPERT_REVIEW",
+    "final_reason": [
+      "Kebijakan radd untuk kombinasi ini belum disimpulkan KB."
+    ],
+    "has_nominal": false
+  }
+]

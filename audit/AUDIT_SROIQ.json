@@ -1,0 +1,853 @@
+{
+  "generated_at": "2026-11-21T12:50:11.474908+00:00",
+  "identity": {
+    "requested": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\quran_kbr_keuangan_islam_swrl.owl",
+    "used_fallback": false,
+    "audited_path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\quran_kbr_keuangan_islam_swrl.owl",
+    "sha256": "63DB759BCF48006B8D436BB7042C8AC09C77472720D4D8D9BA812BAC70027DB7",
+    "baseline_sha256": "63DB759BCF48006B8D436BB7042C8AC09C77472720D4D8D9BA812BAC70027DB7",
+    "sha256_matches_baseline": true,
+    "bytes": 190891,
+    "lines": 2933
+  },
+  "static": {
+    "rdf_triples": 1696,
+    "classes": [
+      "kbr:AhliWaris",
+      "kbr:AlokasiAset",
+      "kbr:AnakLakiLakiAshabah",
+      "kbr:Aset",
+      "kbr:AsetSimpananZakat",
+      "kbr:AulLayak",
+      "kbr:AyahPenerimaSisa",
+      "kbr:Ayat",
+      "kbr:BagianAnakPerempuanDuaPertiga",
+      "kbr:BagianAnakPerempuanTunggal",
+      "kbr:BagianDasarAyahSeperenam",
+      "kbr:BagianIbuSeperenam",
+      "kbr:BagianIbuSepertiga",
+      "kbr:BagianIstriSeperdelapan",
+      "kbr:BagianIstriSeperempat",
+      "kbr:BagianSuamiSeperempat",
+      "kbr:BagianSuamiSetengah",
+      "kbr:Barang",
+      "kbr:BarangOperasionalNonZakat",
+      "kbr:BarangPribadiNonZakat",
+      "kbr:Emas",
+      "kbr:EmasSimpananZakat",
+      "kbr:IbuSepertigaSisaIstri",
+      "kbr:IbuSepertigaSisaSuami",
+      "kbr:KasDagang",
+      "kbr:KasusKonsultasi",
+      "kbr:KasusWarisDalamCakupan",
+      "kbr:KasusWarisan",
+      "kbr:KasusZakat",
+      "kbr:KasusZakatPerdagangan",
+      "kbr:KasusZakatPribadi",
+      "kbr:Orang",
+      "kbr:PenerimaRaddAnakPerempuan",
+      "kbr:PenerimaRaddIbu",
+      "kbr:Pewaris",
+      "kbr:Piutang",
+      "kbr:PiutangDagangLancar",
+      "kbr:RaddLayak",
+      "kbr:SaudaraKandungTerhalangOlehAnakLakiLaki",
+      "kbr:SaudaraKandungTerhalangOlehAyah",
+      "kbr:StokDagang",
+      "kbr:TidakAdaAshabahTercakup",
+      "kbr:Uang",
+      "kbr:Utang",
+      "kbr:ZakatWajibDalamCakupan"
+    ],
+    "class_count": 45,
+    "object_properties": [
+      "kbr:alokasiAset",
+      "kbr:alokasiKepada",
+      "kbr:memilikiAset",
+      "kbr:memilikiCalonAhliWaris",
+      "kbr:memilikiPewaris",
+      "kbr:memilikiUtang"
+    ],
+    "object_property_count": 6,
+    "data_properties": [
+      "kbr:ayahHidup",
+      "kbr:bagianTetapSelesai",
+      "kbr:beratEmasGram",
+      "kbr:biayaJenazah",
+      "kbr:faktaKeluargaLengkap",
+      "kbr:hargaEmasPerGram",
+      "kbr:haulTerpenuhi",
+      "kbr:ibuHidup",
+      "kbr:jenisKelaminPewaris",
+      "kbr:jumlahAnak",
+      "kbr:jumlahAnakLakiLaki",
+      "kbr:jumlahAnakPerempuan",
+      "kbr:jumlahIstri",
+      "kbr:jumlahSaudaraKandung",
+      "kbr:jumlahSaudaraRelevanIbu",
+      "kbr:jumlahSuami",
+      "kbr:kategoriBasisZakat",
+      "kbr:kepemilikanPenuh",
+      "kbr:kodeAyat",
+      "kbr:namaAset",
+      "kbr:nilaiAlokasi",
+      "kbr:nilaiBasisZakat",
+      "kbr:nilaiRupiah",
+      "kbr:nilaiZakat",
+      "kbr:nisabTerpenuhi",
+      "kbr:nominalUtang",
+      "kbr:pembilangBagianTetap",
+      "kbr:pengurangLainSah",
+      "kbr:penyebutBagianTetap",
+      "kbr:peranKeluarga",
+      "kbr:tanggalJatuhTempo",
+      "kbr:tanggalMulaiMilik",
+      "kbr:tanggalPerhitungan",
+      "kbr:teksArab",
+      "kbr:terjemahanIndo",
+      "kbr:tujuanKepemilikan"
+    ],
+    "data_property_count": 36,
+    "annotation_properties": [
+      "kbr:didukungOleh",
+      "kbr:ketentuan",
+      "kbr:kodeAturan"
+    ],
+    "named_individuals": [
+      "kbr:Ayat_002_043",
+      "kbr:Ayat_002_267",
+      "kbr:Ayat_004_007",
+      "kbr:Ayat_004_011",
+      "kbr:Ayat_004_012",
+      "kbr:Ayat_004_176",
+      "kbr:Ayat_009_034",
+      "kbr:Ayat_009_035",
+      "kbr:Ayat_009_103"
+    ],
+    "swrl_rule_types": [
+      "kbr:Rule_AS01",
+      "kbr:Rule_AS02",
+      "kbr:Rule_AS03",
+      "kbr:Rule_AS04",
+      "kbr:Rule_AS05",
+      "kbr:Rule_AS06",
+      "kbr:Rule_AS07",
+      "kbr:Rule_WR01",
+      "kbr:Rule_WR02",
+      "kbr:Rule_WR03",
+      "kbr:Rule_WR04",
+      "kbr:Rule_WR05",
+      "kbr:Rule_WR06",
+      "kbr:Rule_WR07",
+      "kbr:Rule_WR08",
+      "kbr:Rule_WR09",
+      "kbr:Rule_WR10",
+      "kbr:Rule_WR11A",
+      "kbr:Rule_WR11B",
+      "kbr:Rule_WR12",
+      "kbr:Rule_WR13",
+      "kbr:Rule_WR14",
+      "kbr:Rule_WR15A",
+      "kbr:Rule_WR15B",
+      "kbr:Rule_WR15C",
+      "kbr:Rule_WR15D",
+      "kbr:Rule_WR15E",
+      "kbr:Rule_WR16A",
+      "kbr:Rule_WR16B",
+      "kbr:Rule_WR17",
+      "kbr:Rule_ZK01"
+    ],
+    "s": {
+      "status": "BELUM ADA",
+      "rows": []
+    },
+    "r": {
+      "status": "BELUM ADA",
+      "hierarchy": [],
+      "chains": []
+    },
+    "o": {
+      "status": "BELUM ADA",
+      "one_of": [],
+      "object_has_value": [],
+      "data_has_value": [],
+      "named_individuals": [
+        "http://kbr.quran.expert/ontology#Ayat_002_043",
+        "http://kbr.quran.expert/ontology#Ayat_002_267",
+        "http://kbr.quran.expert/ontology#Ayat_004_007",
+        "http://kbr.quran.expert/ontology#Ayat_004_011",
+        "http://kbr.quran.expert/ontology#Ayat_004_012",
+        "http://kbr.quran.expert/ontology#Ayat_004_176",
+        "http://kbr.quran.expert/ontology#Ayat_009_034",
+        "http://kbr.quran.expert/ontology#Ayat_009_035",
+        "http://kbr.quran.expert/ontology#Ayat_009_103"
+      ]
+    },
+    "i": {
+      "status": "BELUM ADA",
+      "rows": [],
+      "class_expression_rows": []
+    },
+    "q": {
+      "status": "BELUM ADA",
+      "qualified_rows": [],
+      "on_class": [],
+      "ordinary_cardinality": []
+    },
+    "d": {
+      "status": "ADA SEBAGIAN",
+      "ranges": [
+        {
+          "property": "kbr:tanggalPerhitungan",
+          "datatype": "xsd:date",
+          "axiom": "kbr:tanggalPerhitungan rdfs:range xsd:date"
+        },
+        {
+          "property": "kbr:tanggalJatuhTempo",
+          "datatype": "xsd:date",
+          "axiom": "kbr:tanggalJatuhTempo rdfs:range xsd:date"
+        },
+        {
+          "property": "kbr:tanggalMulaiMilik",
+          "datatype": "xsd:date",
+          "axiom": "kbr:tanggalMulaiMilik rdfs:range xsd:date"
+        },
+        {
+          "property": "kbr:ayahHidup",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:ayahHidup rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:ibuHidup",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:ibuHidup rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:haulTerpenuhi",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:haulTerpenuhi rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:faktaKeluargaLengkap",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:faktaKeluargaLengkap rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:nisabTerpenuhi",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:nisabTerpenuhi rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:bagianTetapSelesai",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:bagianTetapSelesai rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:kepemilikanPenuh",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:kepemilikanPenuh rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:kodeAyat",
+          "datatype": "xsd:string",
+          "axiom": "kbr:kodeAyat rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:namaAset",
+          "datatype": "xsd:string",
+          "axiom": "kbr:namaAset rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:kategoriBasisZakat",
+          "datatype": "xsd:string",
+          "axiom": "kbr:kategoriBasisZakat rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:peranKeluarga",
+          "datatype": "xsd:string",
+          "axiom": "kbr:peranKeluarga rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:terjemahanIndo",
+          "datatype": "xsd:string",
+          "axiom": "kbr:terjemahanIndo rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:tujuanKepemilikan",
+          "datatype": "xsd:string",
+          "axiom": "kbr:tujuanKepemilikan rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:teksArab",
+          "datatype": "xsd:string",
+          "axiom": "kbr:teksArab rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:jenisKelaminPewaris",
+          "datatype": "xsd:string",
+          "axiom": "kbr:jenisKelaminPewaris rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:beratEmasGram",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:beratEmasGram rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiBasisZakat",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiBasisZakat rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:pengurangLainSah",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:pengurangLainSah rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiRupiah",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiRupiah rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:hargaEmasPerGram",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:hargaEmasPerGram rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiZakat",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiZakat rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:biayaJenazah",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:biayaJenazah rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nominalUtang",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nominalUtang rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiAlokasi",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiAlokasi rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:penyebutBagianTetap",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:penyebutBagianTetap rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahAnakLakiLaki",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahAnakLakiLaki rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahSuami",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahSuami rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahSaudaraKandung",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahSaudaraKandung rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahIstri",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahIstri rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:pembilangBagianTetap",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:pembilangBagianTetap rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahAnakPerempuan",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahAnakPerempuan rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahAnak",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahAnak rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahSaudaraRelevanIbu",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahSaudaraRelevanIbu rdfs:range xsd:nonNegativeInteger"
+        }
+      ],
+      "on_datatype": [],
+      "with_restrictions": [],
+      "facets": [],
+      "simple_datatypes": [
+        {
+          "property": "kbr:tanggalPerhitungan",
+          "datatype": "xsd:date",
+          "axiom": "kbr:tanggalPerhitungan rdfs:range xsd:date"
+        },
+        {
+          "property": "kbr:tanggalJatuhTempo",
+          "datatype": "xsd:date",
+          "axiom": "kbr:tanggalJatuhTempo rdfs:range xsd:date"
+        },
+        {
+          "property": "kbr:tanggalMulaiMilik",
+          "datatype": "xsd:date",
+          "axiom": "kbr:tanggalMulaiMilik rdfs:range xsd:date"
+        },
+        {
+          "property": "kbr:ayahHidup",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:ayahHidup rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:ibuHidup",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:ibuHidup rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:haulTerpenuhi",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:haulTerpenuhi rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:faktaKeluargaLengkap",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:faktaKeluargaLengkap rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:nisabTerpenuhi",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:nisabTerpenuhi rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:bagianTetapSelesai",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:bagianTetapSelesai rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:kepemilikanPenuh",
+          "datatype": "xsd:boolean",
+          "axiom": "kbr:kepemilikanPenuh rdfs:range xsd:boolean"
+        },
+        {
+          "property": "kbr:kodeAyat",
+          "datatype": "xsd:string",
+          "axiom": "kbr:kodeAyat rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:namaAset",
+          "datatype": "xsd:string",
+          "axiom": "kbr:namaAset rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:kategoriBasisZakat",
+          "datatype": "xsd:string",
+          "axiom": "kbr:kategoriBasisZakat rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:peranKeluarga",
+          "datatype": "xsd:string",
+          "axiom": "kbr:peranKeluarga rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:terjemahanIndo",
+          "datatype": "xsd:string",
+          "axiom": "kbr:terjemahanIndo rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:tujuanKepemilikan",
+          "datatype": "xsd:string",
+          "axiom": "kbr:tujuanKepemilikan rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:teksArab",
+          "datatype": "xsd:string",
+          "axiom": "kbr:teksArab rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:jenisKelaminPewaris",
+          "datatype": "xsd:string",
+          "axiom": "kbr:jenisKelaminPewaris rdfs:range xsd:string"
+        },
+        {
+          "property": "kbr:beratEmasGram",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:beratEmasGram rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiBasisZakat",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiBasisZakat rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:pengurangLainSah",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:pengurangLainSah rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiRupiah",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiRupiah rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:hargaEmasPerGram",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:hargaEmasPerGram rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiZakat",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiZakat rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:biayaJenazah",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:biayaJenazah rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nominalUtang",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nominalUtang rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:nilaiAlokasi",
+          "datatype": "xsd:decimal",
+          "axiom": "kbr:nilaiAlokasi rdfs:range xsd:decimal"
+        },
+        {
+          "property": "kbr:penyebutBagianTetap",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:penyebutBagianTetap rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahAnakLakiLaki",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahAnakLakiLaki rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahSuami",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahSuami rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahSaudaraKandung",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahSaudaraKandung rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahIstri",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahIstri rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:pembilangBagianTetap",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:pembilangBagianTetap rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahAnakPerempuan",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahAnakPerempuan rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahAnak",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahAnak rdfs:range xsd:nonNegativeInteger"
+        },
+        {
+          "property": "kbr:jumlahSaudaraRelevanIbu",
+          "datatype": "xsd:nonNegativeInteger",
+          "axiom": "kbr:jumlahSaudaraRelevanIbu rdfs:range xsd:nonNegativeInteger"
+        }
+      ],
+      "datatype_restriction_count": 0
+    },
+    "xsd_date": {
+      "count": 3,
+      "rows": [
+        {
+          "subject": "kbr:tanggalJatuhTempo",
+          "predicate": "rdfs:range",
+          "object": "xsd:date",
+          "triple": "kbr:tanggalJatuhTempo rdfs:range xsd:date"
+        },
+        {
+          "subject": "kbr:tanggalMulaiMilik",
+          "predicate": "rdfs:range",
+          "object": "xsd:date",
+          "triple": "kbr:tanggalMulaiMilik rdfs:range xsd:date"
+        },
+        {
+          "subject": "kbr:tanggalPerhitungan",
+          "predicate": "rdfs:range",
+          "object": "xsd:date",
+          "triple": "kbr:tanggalPerhitungan rdfs:range xsd:date"
+        }
+      ]
+    }
+  },
+  "project_context": {
+    "project_root": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM",
+    "audited_ontology": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\quran_kbr_keuangan_islam_swrl.owl",
+    "files": {
+      "docker_compose": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\docker-compose.yml",
+        "exists": true
+      },
+      "translator": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\scripts\\swrl_to_jena.py",
+        "exists": true
+      },
+      "warisan_tests": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\tests\\test_warisan.py",
+        "exists": true
+      },
+      "zakat_tests": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\tests\\test_zakat.py",
+        "exists": true
+      },
+      "jena_config": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\jena\\config.ttl",
+        "exists": true
+      },
+      "jena_rules": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\jena\\reasoning.rules",
+        "exists": true
+      },
+      "jena_hierarchy_rules": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\jena\\hierarchy.rules",
+        "exists": true
+      },
+      "jena_service": {
+        "path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\engine\\jena_service.py",
+        "exists": true
+      }
+    },
+    "checks": {
+      "docker_mounts_ontology": true,
+      "translator_source": true,
+      "jena_config_source": true,
+      "warisan_test_exists": true,
+      "zakat_test_exists": true,
+      "tests_use_jena_service": true,
+      "fuseki_default_matches": true
+    },
+    "all_required_files_present": true
+  },
+  "version_context": {
+    "main_rule_count": 31,
+    "backup_path": "C:\\Users\\HP Victus\\Documents\\KNOWLEDGE BASE REASONING\\PROJECT\\EKONOMI-ISLAM\\quran_kbr_keuangan_islam_swrl.backup.owl",
+    "backup_exists": true,
+    "backup_sha256": "EC06D598B1504A67E4A5841EDC5B5997F311940D4095F1F59943148B0C9B6746",
+    "backup_rdf_triples": 859,
+    "backup_rule_count": 18,
+    "main_differs_from_backup": true
+  },
+  "validation": {
+    "robot": {
+      "status": "NOT_RUN",
+      "reason": "ROBOT executable was not found on PATH"
+    },
+    "owlapi": {
+      "profile": {
+        "status": "OUT_OF_PROFILE",
+        "violations": [
+          {
+            "type": "UseOfUndeclaredDatatype",
+            "message": "Use of undeclared datatype: xsd:date [DataPropertyRange(<http://kbr.quran.expert/ontology#tanggalMulaiMilik> xsd:date) in OntologyID(OntologyIRI(<http://kbr.quran.expert/ontology>) VersionIRI(<null>))]"
+          },
+          {
+            "type": "UseOfUndeclaredDatatype",
+            "message": "Use of undeclared datatype: xsd:date [DataPropertyRange(<http://kbr.quran.expert/ontology#tanggalPerhitungan> xsd:date) in OntologyID(OntologyIRI(<http://kbr.quran.expert/ontology>) VersionIRI(<null>))]"
+          },
+          {
+            "type": "UseOfUndeclaredDatatype",
+            "message": "Use of undeclared datatype: xsd:date [DataPropertyRange(<http://kbr.quran.expert/ontology#tanggalJatuhTempo> xsd:date) in OntologyID(OntologyIRI(<http://kbr.quran.expert/ontology>) VersionIRI(<null>))]"
+          }
+        ],
+        "tool": "C:\\Users\\HP Victus\\Downloads\\Protege-5.6.9-win\\Protege-5.6.9\\bundles\\owlapi-osgidistribution.jar"
+      },
+      "consistency": {
+        "status": "ERROR",
+        "reason": "java.lang.IllegalArgumentException: A SWRL rule uses a built-in atom, but built-in atoms are not supported yet.",
+        "tool": "C:\\Users\\HP Victus\\Downloads\\Protege-5.6.9-win\\Protege-5.6.9\\plugins\\org.semanticweb.hermit-1.4.3.456.jar",
+        "owl_only_status": "ERROR",
+        "owl_only_reason": "org.semanticweb.HermiT.datatypes.UnsupportedDatatypeException: HermiT supports all and only the datatypes of the OWL 2 datatype map, see "
+      },
+      "owlapi": {
+        "status": "OK",
+        "axioms": 375,
+        "logical_axioms": 162,
+        "classes": 45,
+        "object_properties": 6,
+        "data_properties": 36,
+        "individuals": 9
+      }
+    }
+  },
+  "statuses": {
+    "S": "BELUM ADA",
+    "R": "BELUM ADA",
+    "O": "BELUM ADA",
+    "I": "BELUM ADA",
+    "Q": "BELUM ADA",
+    "D": "ADA SEBAGIAN"
+  },
+  "inference_examples": {
+    "S": {
+      "initial": "Tidak ada fakta role dan tidak ada owl:TransitiveProperty.",
+      "conclusion": "Tidak ada inferensi transitif aktual."
+    },
+    "R": {
+      "initial": "Tidak ada rdfs:subPropertyOf atau owl:propertyChainAxiom.",
+      "conclusion": "Tidak ada inferensi hierarki/rantai aktual."
+    },
+    "O": {
+      "initial": "Tidak ada owl:oneOf/ObjectHasValue/hasValue; terdapat 9 named individual, tetapi individual biasa bukan nominal.",
+      "conclusion": "Tidak ada inferensi nominal aktual."
+    },
+    "I": {
+      "initial": "Tidak ada owl:inverseOf dan tidak ada fakta relasi object property.",
+      "conclusion": "Tidak ada inferensi arah balik aktual."
+    },
+    "Q": {
+      "initial": "Tidak ada owl:*QualifiedCardinality maupun owl:onClass.",
+      "conclusion": "Tidak ada inferensi kardinalitas terkualifikasi aktual."
+    },
+    "D": {
+      "initial": "Terdapat 36 rdfs:range XSD pada data properties.",
+      "conclusion": "Semantik datatype sederhana/range tersedia; tidak ada datatype restriction atau inferensi nilai baru."
+    }
+  },
+  "proposals": [
+    {
+      "id": "P1",
+      "element": "S",
+      "name": "subKategoriAset",
+      "axiom": "TransitiveObjectProperty( :subKategoriAset )",
+      "benefit": "Hierarki kategori aset untuk klasifikasi zakat; hanya transitive karena hubungan kategori-ke-subkategori memang bersifat hierarkis, bukan karena kasus memiliki aset.",
+      "fact": "kategoriEmas subKategoriAset kategoriLogam; kategoriLogam subKategoriAset kategoriAsetZakat",
+      "inferred": "kategoriEmas subKategoriAset kategoriAsetZakat",
+      "risk": "Jangan menerapkan property ini langsung pada instance aset atau menggantikan kategoriBasisZakat tanpa migrasi model.",
+      "jena": "Jena membutuhkan aturan transitive eksplisit atau reasoning OWL; SWRL 31 aturan tidak diubah.",
+      "axioms": 1
+    },
+    {
+      "id": "P2",
+      "element": "R",
+      "name": "memilikiPewarisKeluarga",
+      "axiom": "ObjectProperty: memilikiPewarisKeluarga\n  SubPropertyOf: memilikiPewaris",
+      "benefit": "Membedakan relasi umum pewaris dari relasi pewaris keluarga tanpa membuat relasi transitif.",
+      "fact": "kasusF1 memilikiPewarisKeluarga pewarisA",
+      "inferred": "kasusF1 memilikiPewaris pewarisA",
+      "risk": "Jika domain/range salah, klasifikasi otomatis dapat menambah tipe yang tidak diinginkan.",
+      "jena": "Perlu penambahan aturan/query bila hasil subproperty ingin dipakai Jena; tidak mengubah SWRL yang ada.",
+      "axioms": 1
+    },
+    {
+      "id": "P3",
+      "element": "R",
+      "name": "melibatkanAset",
+      "axiom": "ObjectProperty: memilikiAset\n  SubPropertyOf: melibatkanAset",
+      "benefit": "Menyatukan relasi aset pada kasus warisan/zakat di bawah relasi umum untuk query lintas domain.",
+      "fact": "kasusF1 memilikiAset aset1",
+      "inferred": "kasusF1 melibatkanAset aset1",
+      "risk": "Aset yang bukan objek kasus harus diberi tipe/range yang benar.",
+      "jena": "Subproperty OWL tidak otomatis berarti aturan Generic Rule jika model Jena tidak mengaktifkan OWL entailment.",
+      "axioms": 1
+    },
+    {
+      "id": "P4",
+      "element": "R",
+      "name": "memilikiPenerimaAlokasi",
+      "axiom": "SubObjectPropertyOf( ObjectPropertyChain( :memilikiAlokasi :alokasiKepada ) :memilikiPenerimaAlokasi )",
+      "benefit": "Complex role inclusion yang bermakna: dari kasus warisan ke alokasi lalu ke ahli waris, sistem mendapatkan penerima alokasi tanpa membuat relasi transitif.",
+      "fact": "kasusF1 memilikiAlokasi alokasi1; alokasi1 alokasiKepada ahli1",
+      "inferred": "kasusF1 memilikiPenerimaAlokasi ahli1",
+      "risk": "Jika alokasi tidak benar-benar milik kasus atau penerima bukan ahli waris, chain menghasilkan relasi yang salah.",
+      "jena": "Jena membutuhkan aturan chain/hierarchy eksplisit; SWRL tidak diubah.",
+      "axioms": 1
+    },
+    {
+      "id": "P5",
+      "element": "I",
+      "name": "asetMilikKasus",
+      "axiom": "ObjectProperty: memilikiAset\n  InverseOf: asetMilikKasus",
+      "benefit": "Query dapat berjalan dari kasus ke aset dan dari aset ke kasus; ini inverse role, bukan role hierarchy.",
+      "fact": "kasusF1 memilikiAset aset1",
+      "inferred": "aset1 asetMilikKasus kasusF1",
+      "risk": "Data yang menyatakan dua arah berbeda dapat menambah fakta konflik secara operasional.",
+      "jena": "Jena membutuhkan OWL inverse entailment atau aturan eksplisit; SWRL tidak diubah.",
+      "axioms": 1
+    },
+    {
+      "id": "P6",
+      "element": "I",
+      "name": "periodeUntukHaul",
+      "axiom": "ObjectProperty: memilikiPeriode\n  InverseOf: periodeUntukKasus",
+      "benefit": "Memungkinkan navigasi periode haul dua arah tanpa mengubah makna tanggal kalender.",
+      "fact": "kasusZ1 memilikiPeriode periodeH1",
+      "inferred": "periodeH1 periodeUntukKasus kasusZ1",
+      "risk": "Pastikan satu periode memang dapat dipakai banyak kasus sebelum menambah cardinality.",
+      "jena": "Tambahkan aturan/query inverse hanya jika konfigurasi Jena memerlukannya.",
+      "axioms": 1
+    },
+    {
+      "id": "P7",
+      "element": "O",
+      "name": "JenisKonsultasi",
+      "axiom": "Class: JenisKonsultasi\n  EquivalentTo: {Warisan, ZakatMal, ZakatPerdagangan}",
+      "benefit": "Nominal eksplisit untuk klasifikasi konsultasi yang tertutup dan mudah dijelaskan.",
+      "fact": "konsultasi1 memilikiJenis ZakatMal",
+      "inferred": "konsultasi1 memilikiJenis ZakatMal tetap memerlukan range JenisKonsultasi; nominal class membatasi anggota yang sah",
+      "risk": "Open-world data dengan nilai jenis baru dapat menjadi inkonsisten bila disertai closure/cardinality.",
+      "jena": "Jena Generic Rule Reasoner tidak otomatis memberi seluruh semantik nominal; gunakan query/rule eksplisit.",
+      "axioms": 1
+    },
+    {
+      "id": "P8",
+      "element": "Q",
+      "name": "KasusDenganSatuPeriode",
+      "axiom": "Class: KasusDenganSatuPeriode\n  SubClassOf: memilikiPeriode exactly 1 PeriodeHaul",
+      "benefit": "Menjamin kasus haul yang memang dimodelkan memiliki tepat satu periode, tanpa memaksa semua KasusZakat saat ini.",
+      "fact": "kasusZ1 a KasusDenganSatuPeriode; memilikiPeriode periodeH1",
+      "inferred": "kasusZ1 memenuhi pembatasan exactly 1 bila tidak ada periode kedua",
+      "risk": "Data kasus dengan dua periode atau tanpa periode menjadi inkonsisten hanya jika bertipe class ini.",
+      "jena": "Jena Generic Rule Reasoner bukan reasoner OWL DL; jangan menganggap Q diuji oleh rules Jena.",
+      "axioms": 2
+    },
+    {
+      "id": "P9",
+      "element": "D",
+      "name": "TanggalHaulKalender",
+      "axiom": "DatatypeDefinition( :TanggalHaulKalender DatatypeRestriction( xsd:date xsd:minInclusive \"1900-01-01\"^^xsd:date xsd:maxInclusive \"2100-12-31\"^^xsd:date ) )",
+      "benefit": "Datatype restriction dengan facet minInclusive/maxInclusive mempertahankan semantik tanggal kalender; batas tahun harus disetujui domain dan bukan pengganti sembarang dateTime.",
+      "fact": "tanggalMulai \"2026-01-01\"^^xsd:date",
+      "inferred": "nilai bertipe xsd:date dalam rentang yang disetujui memenuhi TanggalHaulKalender",
+      "risk": "Tanggal di luar rentang menjadi tidak memenuhi datatype; batas 1900–2100 harus dimigrasikan/diubah bila domain memerlukannya.",
+      "jena": "Perhitungan haul tetap memerlukan aturan perbandingan tanggal; Jena rule datatype support harus diuji terpisah.",
+      "axioms": 1
+    },
+    {
+      "id": "P10",
+      "element": "D",
+      "name": "DeklarasiXsdDate",
+      "axiom": "<http://www.w3.org/2001/XMLSchema#date> rdf:type rdfs:Datatype",
+      "benefit": "Perbaikan minimal yang mempertahankan semantik tanggal kalender dan mengatasi temuan OWLAPI UseOfUndeclaredDatatype tanpa mengubah ke dateTime.",
+      "fact": "tanggalPerhitungan \"2026-11-19\"^^xsd:date",
+      "inferred": "OWLAPI menerima xsd:date sebagai datatype yang dideklarasikan; perhitungan haul tetap memakai tanggal kalender",
+      "risk": "HermiT versi lokal tetap dapat menolak xsd:date karena hanya mendukung OWL 2 datatype map; validasi reasoner alternatif diperlukan.",
+      "jena": "Translator/Jena harus tetap membaca literal xsd:date; aturan haul yang membandingkan tanggal harus diuji ulang, tetapi 31 SWRL tidak diubah.",
+      "axioms": 1
+    }
+  ],
+  "proposal_axiom_estimate": {
+    "logical_domain_axioms": 11,
+    "entity_declarations_assuming_new": 18,
+    "total_added_conservative": 29,
+    "projected_owlapi_axioms": 404
+  }
+}

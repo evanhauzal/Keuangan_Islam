@@ -1,0 +1,11 @@
+# Audit hardcode keputusan waris Tahap 3E
+
+| Berkas | Peran nyata / risiko tersisa |
+|---|---|
+| `HIKMAH_SROIQD_Warisan_Tahap2.owl` | WR53 **memutus kelayakan kombinasi tertutup** melalui fakta positif/negatif eksplisit; WR54–56 memutus hak final per individu hanya dari marker + bagian kandidat; metadata kelas menentukan pecahan **kelompok**, penerima, status dan sumber. 1/3 KHI 181, 1/2 KHI 182, 1/6 **Sunnah** (bukan diklaim bagian KHI). |
+| `engine/jena_service.py:get_relative_decisions` | SPARQL scoped UUID membaca kelas, kode, pecahan, status, role dan sumber **dari KB**, bukan `BIND`/`IF` pecahan buatan Python. `get_inferences` membaca status marker. Query tidak menentukan bagian hukum. |
+| `engine/warisan.py:resolve_final_individual_decisions` | Nama marker merupakan gerbang integrasi teknis. Memeriksa fakta lengkap dan konflik roster, sumber tunggal/status, tiap ID tepat satu keputusan final, role sesuai metadata, subtotal pecahan **=1**, lalu `Fraction`, bagi kolektif dengan jumlah anggota, largest remainder, rekonsiliasi dan UUID cleanup. **Tidak ada if/else fraksi/hijab/residu baru** berdasarkan jenis kerabat. Daftar `CORE_REQUIRED`, pemeriksaan dua garis nenek dan pengecualian kerabat tidak layak tetap guard input Python (bukan keputusan bagian); ketergantungan ini belum dieliminasi. |
+| `engine/warisan.py:resolve_extended`, `resolve_verified_core_family`, `validate_scope` | Cabang domain keluarga inti dari 3D, including F01/F04/F05 review, residu ayah/anak, WR50 radd, masih ada dan **tidak dipindahkan/disembunyikan** di 3E. Lingkup agregat lama tidak otomatis diberi dukungan saudara/nenek. |
+| `backend/main.py` | Tidak mengandung hukum baru; meneruskan hasil engine melalui FastAPI, tes live 3E memverifikasi final dan fakta hilang. |
+
+Risiko tersisa: kelas kandidat WR27–38/44/51 tidak selalu aman untuk final; kerabat yang **tidak dilaporkan** tidak dapat dibuktikan nihil oleh open-world reasoning, sehingga flag dan pencatatan lengkap merupakan prasyarat operasional yang harus diaudit. Belum ada keputusan legal eksplisit untuk satu saudara/saudari seayah, ashabah binafsihi/bil/ma'al ghair, nenek di luar komposisi seimbang, kakek dengan saudara, radd tanpa nenek, atau prioritas kerabat lebih jauh. Jangan mengubah status menjadi `SUCCESS` hanya dari kelas kandidat.

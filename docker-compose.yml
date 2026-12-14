@@ -7,7 +7,7 @@ services:
     ports:
       - "127.0.0.1:${FUSEKI_HOST_PORT:-3032}:3030"
     volumes:
-      - ./quran_kbr_keuangan_islam_swrl.owl:/hikmah/ontology.owl:ro
+      - ./HIKMAH_SROIQD_Warisan_Tahap2.owl:/hikmah/ontology.owl:ro
       - ./jena/config.ttl:/fuseki/config.ttl:ro
       - ./jena/reasoning.rules:/hikmah/reasoning.rules:ro
       - ./jena/hierarchy.rules:/hikmah/hierarchy.rules:ro

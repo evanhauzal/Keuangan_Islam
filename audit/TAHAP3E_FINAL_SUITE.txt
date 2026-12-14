@@ -1,0 +1,176 @@
+C:\Users\HP Victus\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+======================================================================
+FAIL: test_aul_radd (test_api.APITests.test_aul_radd)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_api.py", line 25, in test_aul_radd
+    r=self.post('/api/warisan',fixture.case(n)); self.assertEqual(r['status'],'SUCCESS',r); self.assertEqual(r['metode_pembagian'],method)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NEEDS_EXPERT_REVIEW' != 'SUCCESS'
+- NEEDS_EXPERT_REVIEW
++ SUCCESS
+ : {'status': 'NEEDS_EXPERT_REVIEW', 'reasons': ['Kebijakan radd untuk kombinasi ini belum disimpulkan KB.']}
+
+======================================================================
+FAIL: test_F01 (test_warisan.IntegrationLanjutan.test_F01)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 242, in test_F01
+    def test_F01(self): self.assert_case(1, {'Ibu':40000000,'Ayah':80000000}, 'furudh_ashabah', ['WR11','WR12'])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 234, in assert_case
+    self.assertEqual(r['status'], 'SUCCESS', r)
+AssertionError: 'NEEDS_EXPERT_REVIEW' != 'SUCCESS'
+- NEEDS_EXPERT_REVIEW
++ SUCCESS
+ : {'status': 'NEEDS_EXPERT_REVIEW', 'reasons': ['Prioritas bagian ayah tanpa keturunan menurut KHI belum divalidasi.']}
+
+======================================================================
+FAIL: test_F04 (test_warisan.IntegrationLanjutan.test_F04)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 245, in test_F04
+    def test_F04(self): self.assert_case(4, {'Anak perempuan':60000000,'Ayah':60000000}, 'furudh_ashabah', ['WR06','WR09','WR12'])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 234, in assert_case
+    self.assertEqual(r['status'], 'SUCCESS', r)
+AssertionError: 'NEEDS_EXPERT_REVIEW' != 'SUCCESS'
+- NEEDS_EXPERT_REVIEW
++ SUCCESS
+ : {'status': 'NEEDS_EXPERT_REVIEW', 'reasons': ['Ayah bersama putri tanpa ashabah lain: prioritas sisa menurut KHI perlu validasi ahli.']}
+
+======================================================================
+FAIL: test_F05 (test_warisan.IntegrationLanjutan.test_F05)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 246, in test_F05
+    def test_F05(self): self.assert_case(5, {'Istri':15000000,'Anak perempuan':105000000}, 'radd', ['WR01','WR09','WR15','WR17'])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 234, in assert_case
+    self.assertEqual(r['status'], 'SUCCESS', r)
+AssertionError: 'NEEDS_EXPERT_REVIEW' != 'SUCCESS'
+- NEEDS_EXPERT_REVIEW
++ SUCCESS
+ : {'status': 'NEEDS_EXPERT_REVIEW', 'reasons': ['Kebijakan radd untuk kombinasi ini belum disimpulkan KB.']}
+
+======================================================================
+FAIL: test_advanced_hijab_and_rounding (test_warisan.IntegrationLanjutan.test_advanced_hijab_and_rounding)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 369, in test_advanced_hijab_and_rounding
+    r=calculate_inheritance(d,extended=True); self.assertEqual(r['status'],'SUCCESS',r)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NEEDS_EXPERT_REVIEW' != 'SUCCESS'
+- NEEDS_EXPERT_REVIEW
++ SUCCESS
+ : {'status': 'NEEDS_EXPERT_REVIEW', 'reasons': ['Kebijakan radd untuk kombinasi ini belum disimpulkan KB.']}
+
+======================================================================
+FAIL: test_legacy_opt_in (test_warisan.IntegrationLanjutan.test_legacy_opt_in)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\tests\test_warisan.py", line 259, in test_legacy_opt_in
+    self.assertEqual(calculate_inheritance(d, extended=True)['status'], 'SUCCESS')
+AssertionError: 'NEEDS_EXPERT_REVIEW' != 'SUCCESS'
+- NEEDS_EXPERT_REVIEW
++ SUCCESS
+
+
+----------------------------------------------------------------------
+Ran 131 tests in 38.315s
+
+FAILED (failures=6, skipped=1)
+[INFO] Loading OWL...
+[INFO] RDF triples: 6262
+[INFO] SWRL rules found: 88
+[OK] Translating AS01
+[OK] Translating AS02
+[OK] Translating AS03
+[OK] Translating AS04
+[OK] Translating AS05
+[OK] Translating AS06
+[OK] Translating AS07
+[OK] Translating WR01
+[OK] Translating WR02
+[OK] Translating WR03
+[OK] Translating WR04
+[OK] Translating WR05
+[OK] Translating WR06
+[OK] Translating WR07
+[OK] Translating WR08
+[OK] Translating WR09
+[OK] Translating WR10
+[OK] Translating WR11A
+[OK] Translating WR11B
+[OK] Translating WR12
+[OK] Translating WR13
+[OK] Translating WR14
+[OK] Translating WR15A
+[OK] Translating WR15B
+[OK] Translating WR15C
+[OK] Translating WR15D
+[OK] Translating WR15E
+[OK] Translating WR16A
+[OK] Translating WR16B
+[OK] Translating WR17
+[OK] Translating WR18_CucuLakiLakiDariAnakLakiLaki
+[OK] Translating WR18_CucuPerempuanDariAnakLakiLaki
+[OK] Translating WR18_SaudaraKandungPewaris
+[OK] Translating WR18_SaudaraSeayahPewaris
+[OK] Translating WR18_SaudaraSeibuPewaris
+[OK] Translating WR19_KakekDariAyah
+[OK] Translating WR19_SaudaraKandungPewaris
+[OK] Translating WR19_SaudaraSeayahPewaris
+[OK] Translating WR19_SaudaraSeibuPewaris
+[OK] Translating WR20_SaudaraSeibuPewaris
+[OK] Translating WR21_SaudaraKandungPewaris
+[OK] Translating WR21_SaudaraSeayahPewaris
+[OK] Translating WR21_SaudaraSeibuPewaris
+[OK] Translating WR22_SaudaraSeibuPewaris
+[OK] Translating WR23_NenekDariAyah
+[OK] Translating WR23_NenekDariIbu
+[OK] Translating WR24_SaudaraSeibuPewaris
+[OK] Translating WR25_SaudaraSeayahLakiLaki
+[OK] Translating WR25_SaudaraSeayahPerempuan
+[OK] Translating WR26_AhliWarisPenggantiPerluValidasi
+[OK] Translating WR27_SaudaraSeibuTunggal
+[OK] Translating WR28_SaudaraSeibuBersama
+[OK] Translating WR29_SaudaraKandungPerempuanTunggal
+[OK] Translating WR30_SaudaraKandungPerempuanBersama
+[OK] Translating WR31_SaudaraKandungLakiLakiAshabah
+[OK] Translating WR32_SeayahPerempuanTunggal
+[OK] Translating WR33_SeayahPerempuanKolektif
+[OK] Translating WR34_SeayahPerempuanPelengkap
+[OK] Translating WR35_SeayahLakiLakiAshabah
+[OK] Translating WR36_KandungPerempuanMaalGhair
+[OK] Translating WR37_SeayahPerempuanMaalGhair
+[OK] Translating WR38_TerhalangOlehSaudariKandungAshabah_SaudaraSeayahLakiLaki
+[OK] Translating WR38_TerhalangOlehSaudariKandungAshabah_SaudaraSeayahPerempuan
+[OK] Translating WR39_CucuLakiLakiGarisPutraAshabah
+[OK] Translating WR40_CucuPerempuanSetengah
+[OK] Translating WR41_CucuPerempuanDuaPertiga
+[OK] Translating WR42_CucuPerempuanPelengkap
+[OK] Translating WR43_CucuPerempuanDihijabDuaPutri
+[OK] Translating WR44_NenekSeperenam_NenekDariAyah
+[OK] Translating WR44_NenekSeperenam_NenekDariIbu
+[OK] Translating WR45_KakekSeperenamDenganPutra
+[OK] Translating WR46_PenandaHartaBersama
+[OK] Translating WR47_PenandaWasiat
+[OK] Translating WR48_PenandaPenggantiKHI
+[OK] Translating WR49A_UmariyatainSuamiKHI
+[OK] Translating WR49B_UmariyatainIstriKHI
+[OK] Translating WR50_RaddKHI193TanpaPasangan
+[OK] Translating WR51A_NenekIbuKolektifKandidat
+[OK] Translating WR51B_NenekAyahKolektifKandidat
+[OK] Translating WR52_PenggantiGarisPutriKHI185Review
+[OK] Translating WR53_FinalDuaNenek
+[OK] Translating WR53_FinalSatuNenekAyah
+[OK] Translating WR53_FinalSatuNenekIbu
+[OK] Translating WR54_FinalSeibu
+[OK] Translating WR55_FinalKandung
+[OK] Translating WR56_FinalNenekBersama
+[OK] Translating WR56_FinalNenekTunggal
+[OK] Translating ZK01
+[OK] 88 SWRL rules successfully translated.
+[OK] Output: C:\Users\HPVICT~1\AppData\Local\Temp\tmpoyv0mwq_\translator-test.rules

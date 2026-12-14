@@ -1,0 +1,416 @@
+[
+  {
+    "grandmothers": [
+      "nenek_dari_ibu"
+    ],
+    "case_marker": [
+      {
+        "class": "http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal",
+        "dasarHukumKHI": "KHI 181–182; Sunnah nenek 1/6",
+        "rujukanKebijakan": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "statusValidasiKebijakan": "FINAL_TERBATAS"
+      }
+    ],
+    "decisions": [
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p0",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_laki_laki",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p0",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_perempuan",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p1",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_laki_laki",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p1",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_perempuan",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p2",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudariKandung3E",
+        "code": "WR55",
+        "pembilang": "1",
+        "penyebut": "2",
+        "role": "saudara_kandung_perempuan",
+        "source": "KHI 182",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p3",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ayah",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:98e15155c3414a5abd0d7a69dcd2580c:kerabat:p3",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ibu",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      }
+    ],
+    "status": "SUCCESS",
+    "nominal": [
+      {
+        "id": "p0",
+        "hubungan": "saudara_seibu_laki_laki",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR54"
+      },
+      {
+        "id": "p1",
+        "hubungan": "saudara_seibu_perempuan",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR54"
+      },
+      {
+        "id": "p2",
+        "hubungan": "saudara_kandung_perempuan",
+        "bagian": "1/2",
+        "nominal": 60,
+        "aturan": "WR55"
+      },
+      {
+        "id": "p3",
+        "hubungan": "nenek_dari_ibu",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR56"
+      }
+    ],
+    "cleanup_ask": false,
+    "product_cleanup_ask": false
+  },
+  {
+    "grandmothers": [
+      "nenek_dari_ayah"
+    ],
+    "case_marker": [
+      {
+        "class": "http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal",
+        "dasarHukumKHI": "KHI 181–182; Sunnah nenek 1/6",
+        "rujukanKebijakan": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "statusValidasiKebijakan": "FINAL_TERBATAS"
+      }
+    ],
+    "decisions": [
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p0",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_laki_laki",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p0",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_perempuan",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p1",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_laki_laki",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p1",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_perempuan",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p2",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudariKandung3E",
+        "code": "WR55",
+        "pembilang": "1",
+        "penyebut": "2",
+        "role": "saudara_kandung_perempuan",
+        "source": "KHI 182",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p3",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ayah",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:5854019ff2f54a14bc2df41981be32e8:kerabat:p3",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ibu",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      }
+    ],
+    "status": "SUCCESS",
+    "nominal": [
+      {
+        "id": "p0",
+        "hubungan": "saudara_seibu_laki_laki",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR54"
+      },
+      {
+        "id": "p1",
+        "hubungan": "saudara_seibu_perempuan",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR54"
+      },
+      {
+        "id": "p2",
+        "hubungan": "saudara_kandung_perempuan",
+        "bagian": "1/2",
+        "nominal": 60,
+        "aturan": "WR55"
+      },
+      {
+        "id": "p3",
+        "hubungan": "nenek_dari_ayah",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR56"
+      }
+    ],
+    "cleanup_ask": false,
+    "product_cleanup_ask": false
+  },
+  {
+    "grandmothers": [
+      "nenek_dari_ibu",
+      "nenek_dari_ayah"
+    ],
+    "case_marker": [
+      {
+        "class": "http://kbr.quran.expert/ontology#KasusSaudaraNenekSeimbangFinal",
+        "dasarHukumKHI": "KHI 181–182; Sunnah nenek 1/6",
+        "rujukanKebijakan": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "statusValidasiKebijakan": "FINAL_TERBATAS"
+      }
+    ],
+    "decisions": [
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p0",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_laki_laki",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p0",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_perempuan",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p1",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_laki_laki",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p1",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudaraSeibuKolektif3E",
+        "code": "WR54",
+        "pembilang": "1",
+        "penyebut": "3",
+        "role": "saudara_seibu_perempuan",
+        "source": "KHI 181",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p2",
+        "class": "http://kbr.quran.expert/ontology#HakFinalSaudariKandung3E",
+        "code": "WR55",
+        "pembilang": "1",
+        "penyebut": "2",
+        "role": "saudara_kandung_perempuan",
+        "source": "KHI 182",
+        "reference": "https://bphn.go.id/data/documents/perkawinan.pdf",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p3",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ayah",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p3",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ibu",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p4",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ayah",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      },
+      {
+        "relative": "urn:hikmah:case:7d35ee3b18634c07add8ea0e7157402a:kerabat:p4",
+        "class": "http://kbr.quran.expert/ontology#HakFinalNenekKolektif3E",
+        "code": "WR56",
+        "pembilang": "1",
+        "penyebut": "6",
+        "role": "nenek_dari_ibu",
+        "source": "Sunan Tirmidzi 2027",
+        "reference": "https://hadits.tazkia.ac.id/hadits/bab/3:1387",
+        "status": "FINAL_TERBATAS"
+      }
+    ],
+    "status": "SUCCESS",
+    "nominal": [
+      {
+        "id": "p0",
+        "hubungan": "saudara_seibu_laki_laki",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR54"
+      },
+      {
+        "id": "p1",
+        "hubungan": "saudara_seibu_perempuan",
+        "bagian": "1/6",
+        "nominal": 20,
+        "aturan": "WR54"
+      },
+      {
+        "id": "p2",
+        "hubungan": "saudara_kandung_perempuan",
+        "bagian": "1/2",
+        "nominal": 60,
+        "aturan": "WR55"
+      },
+      {
+        "id": "p3",
+        "hubungan": "nenek_dari_ibu",
+        "bagian": "1/12",
+        "nominal": 10,
+        "aturan": "WR56"
+      },
+      {
+        "id": "p4",
+        "hubungan": "nenek_dari_ayah",
+        "bagian": "1/12",
+        "nominal": 10,
+        "aturan": "WR56"
+      }
+    ],
+    "cleanup_ask": false,
+    "product_cleanup_ask": false
+  },
+  {
+    "grandmothers": [],
+    "case_marker": [],
+    "decisions": [],
+    "status": "NEEDS_EXPERT_REVIEW",
+    "nominal": null,
+    "cleanup_ask": false,
+    "product_cleanup_ask": false
+  }
+]

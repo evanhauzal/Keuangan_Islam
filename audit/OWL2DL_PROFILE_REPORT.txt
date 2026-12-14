@@ -1,0 +1,12 @@
+HIKMAH OWL 2 DL PROFILE REPORT
+ROBOT: NOT_RUN
+ROBOT executable was not found on PATH
+OWLAPI OWL2DLProfile: OUT_OF_PROFILE
+
+HermiT consistency: ERROR
+java.lang.IllegalArgumentException: A SWRL rule uses a built-in atom, but built-in atoms are not supported yet.
+HermiT OWL-only (SWRL removed temporarily): ERROR
+org.semanticweb.HermiT.datatypes.UnsupportedDatatypeException: HermiT supports all and only the datatypes of the OWL 2 datatype map, see 
+VIOLATION UseOfUndeclaredDatatype: Use of undeclared datatype: xsd:date [DataPropertyRange(<http://kbr.quran.expert/ontology#tanggalMulaiMilik> xsd:date) in OntologyID(OntologyIRI(<http://kbr.quran.expert/ontology>) VersionIRI(<null>))]
+VIOLATION UseOfUndeclaredDatatype: Use of undeclared datatype: xsd:date [DataPropertyRange(<http://kbr.quran.expert/ontology#tanggalPerhitungan> xsd:date) in OntologyID(OntologyIRI(<http://kbr.quran.expert/ontology>) VersionIRI(<null>))]
+VIOLATION UseOfUndeclaredDatatype: Use of undeclared datatype: xsd:date [DataPropertyRange(<http://kbr.quran.expert/ontology#tanggalJatuhTempo> xsd:date) in OntologyID(OntologyIRI(<http://kbr.quran.expert/ontology>) VersionIRI(<null>))]

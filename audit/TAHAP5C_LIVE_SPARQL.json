@@ -1,0 +1,165 @@
+{
+  "asserted_policy": "SUNNI_JUMHUR_RADD",
+  "fixed": {
+    "http://kbr.quran.expert/ontology#BagianAnakPerempuanTunggal": {
+      "code": "WR09",
+      "fraction": "1/2",
+      "source": "4:11"
+    },
+    "http://kbr.quran.expert/ontology#BagianIstriSeperdelapan": {
+      "code": "WR01",
+      "fraction": "1/8",
+      "source": "4:12"
+    }
+  },
+  "verified_closed_case": true,
+  "no_in_scope_ashabah": true,
+  "jena_decisions": [
+    {
+      "class": "http://kbr.quran.expert/ontology#PasanganIstriTidakMenerimaRadd5C",
+      "decisionType": "RADD_EXCLUDED",
+      "decisionStatus": "FINAL",
+      "decisionPolicy": "SUNNI_JUMHUR_RADD",
+      "groupId": "istri",
+      "dasarHukumFikih": "Jumhur: radd kepada penerima furudh nasab sesuai bagian awal; suami/istri dikecualikan. Bukan tafsir tunggal KHI 193.",
+      "rujukanKebijakan": "https://ejournal.uinsatu.ac.id/index.php/ahkam/article/view/2824",
+      "code": "WR61"
+    },
+    {
+      "class": "http://kbr.quran.expert/ontology#PenerimaRaddAnakPerempuan",
+      "decisionType": "RADD_RECIPIENT",
+      "decisionStatus": "FINAL",
+      "decisionPolicy": null,
+      "groupId": "anak_perempuan",
+      "dasarHukumFikih": null,
+      "rujukanKebijakan": null,
+      "code": "WR15"
+    },
+    {
+      "class": "http://kbr.quran.expert/ontology#RaddJumhurFinal5C",
+      "decisionType": "RADD",
+      "decisionStatus": "FINAL",
+      "decisionPolicy": "SUNNI_JUMHUR_RADD",
+      "groupId": null,
+      "dasarHukumFikih": "Jumhur: radd kepada penerima furudh nasab sesuai bagian awal; suami/istri dikecualikan. Bukan tafsir tunggal KHI 193.",
+      "rujukanKebijakan": "https://ejournal.uinsatu.ac.id/index.php/ahkam/article/view/2824",
+      "code": "WR61"
+    }
+  ],
+  "output": {
+    "status": "SUCCESS",
+    "method": "radd",
+    "individual": [
+      {
+        "id": "p1",
+        "hubungan": "anak_perempuan",
+        "bagian": "7/8",
+        "nominal": 105000000,
+        "aturan": "WR09"
+      },
+      {
+        "id": "p0",
+        "hubungan": "istri",
+        "bagian": "1/8",
+        "nominal": 15000000,
+        "aturan": "WR01"
+      }
+    ],
+    "groups": [
+      {
+        "ahli_waris": "Anak perempuan",
+        "jumlah": 1,
+        "bagian_total": "7/8",
+        "bagian_awal": "1/2",
+        "bagian_per_orang": "7/8",
+        "nominal_per_orang": 105000000,
+        "nominal_individual": [
+          105000000
+        ],
+        "nominal_total": 105000000,
+        "aturan": "WR09",
+        "penyesuaian_pembulatan": [
+          0
+        ]
+      },
+      {
+        "ahli_waris": "Istri",
+        "jumlah": 1,
+        "bagian_total": "1/8",
+        "bagian_awal": "1/8",
+        "bagian_per_orang": "1/8",
+        "nominal_per_orang": 15000000,
+        "nominal_individual": [
+          15000000
+        ],
+        "nominal_total": 15000000,
+        "aturan": "WR01",
+        "penyesuaian_pembulatan": [
+          0
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "decision_class": "http://kbr.quran.expert/ontology#BagianAnakPerempuanTunggal",
+        "eligibility": "ENTITLED",
+        "share_type": "FIXED",
+        "group_id": "anak_perempuan",
+        "source_rule": "WR09",
+        "sources": [
+          "4:11"
+        ],
+        "decision_status": "FINAL",
+        "numerator": 1,
+        "denominator": 2
+      },
+      {
+        "decision_class": "http://kbr.quran.expert/ontology#BagianIstriSeperdelapan",
+        "eligibility": "ENTITLED",
+        "share_type": "FIXED",
+        "group_id": "istri",
+        "source_rule": "WR01",
+        "sources": [
+          "4:12"
+        ],
+        "decision_status": "FINAL",
+        "numerator": 1,
+        "denominator": 8
+      },
+      {
+        "decision_class": "http://kbr.quran.expert/ontology#PasanganIstriTidakMenerimaRadd5C",
+        "eligibility": "EXCLUDED_FROM_RADD",
+        "share_type": "RADD_EXCLUDED",
+        "group_id": "istri",
+        "source_rule": "WR61",
+        "sources": [
+          "Jumhur: radd kepada penerima furudh nasab sesuai bagian awal; suami/istri dikecualikan. Bukan tafsir tunggal KHI 193."
+        ],
+        "decision_status": "FINAL"
+      },
+      {
+        "decision_class": "http://kbr.quran.expert/ontology#PenerimaRaddAnakPerempuan",
+        "eligibility": "ADJUSTMENT",
+        "share_type": "RADD_RECIPIENT",
+        "group_id": "anak_perempuan",
+        "source_rule": "WR15",
+        "sources": [
+          "4:11"
+        ],
+        "decision_status": "FINAL"
+      },
+      {
+        "decision_class": "http://kbr.quran.expert/ontology#RaddJumhurFinal5C",
+        "eligibility": "ADJUSTMENT",
+        "share_type": "RADD",
+        "group_id": null,
+        "source_rule": "WR61",
+        "sources": [
+          "Jumhur: radd kepada penerima furudh nasab sesuai bagian awal; suami/istri dikecualikan. Bukan tafsir tunggal KHI 193."
+        ],
+        "decision_status": "FINAL"
+      }
+    ]
+  },
+  "cleanup": true
+}

@@ -1,0 +1,33 @@
+PASS T01 (0.39s): BagianIstriSeperdelapan: expected=True actual=True; cleanup: expected=False actual=False
+PASS T02 (0.22s): BagianIstriSeperempat: expected=True actual=True; cleanup: expected=False actual=False
+PASS T03 (0.44s): BagianSuamiSeperempat: expected=True actual=True; cleanup: expected=False actual=False
+PASS T04 (0.26s): BagianSuamiSetengah: expected=True actual=True; cleanup: expected=False actual=False
+PASS T05 (0.19s): BagianIbuSeperenam: expected=True actual=True; cleanup: expected=False actual=False
+PASS T06 (0.16s): BagianDasarAyahSeperenam: expected=True actual=True; cleanup: expected=False actual=False
+PASS T07 (0.14s): AnakLakiLakiAshabah: expected=True actual=True; cleanup: expected=False actual=False
+PASS T08 (0.12s): AnakLakiLakiAshabah: expected=True actual=True; SaudaraKandungTerhalangOlehAnakLakiLaki: expected=True actual=True; cleanup: expected=False actual=False
+PASS T09 (0.11s): BagianAnakPerempuanTunggal: expected=True actual=True; cleanup: expected=False actual=False
+PASS T10 (0.16s): BagianAnakPerempuanDuaPertiga: expected=True actual=True; cleanup: expected=False actual=False
+PASS T11 (0.11s): AsetSimpananZakat: expected=True actual=True; cleanup: expected=False actual=False
+PASS T12 (0.12s): EmasSimpananZakat: expected=True actual=True; cleanup: expected=False actual=False
+PASS T13 (0.14s): StokDagang: expected=True actual=True; cleanup: expected=False actual=False
+PASS T14 (0.19s): KasDagang: expected=True actual=True; cleanup: expected=False actual=False
+PASS T15 (0.14s): PiutangDagangLancar: expected=True actual=True; cleanup: expected=False actual=False
+PASS T16 (0.20s): BarangPribadiNonZakat: expected=True actual=True; cleanup: expected=False actual=False
+PASS T17 (0.14s): BarangOperasionalNonZakat: expected=True actual=True; cleanup: expected=False actual=False
+PASS T18 (0.16s): KasusZakat: expected=True actual=True; ZakatWajibDalamCakupan: expected=True actual=True; cleanup: expected=False actual=False
+PASS T19 (0.14s): KasusZakat: expected=True actual=True; ZakatWajibDalamCakupan: expected=True actual=True; cleanup: expected=False actual=False
+PASS T20 (0.14s): ZakatWajibDalamCakupan: expected=False actual=False; cleanup: expected=False actual=False
+PASS T21 (0.14s): ZakatWajibDalamCakupan: expected=False actual=False; cleanup: expected=False actual=False
+PASS T22 (0.17s): ZakatWajibDalamCakupan: expected=False actual=False; cleanup: expected=False actual=False
+PASS unknown child (0.14s): BagianIstriSeperempat: expected=False actual=False; BagianIstriSeperdelapan: expected=False actual=False; cleanup: expected=False actual=False
+PASS zero wife (0.14s): BagianIstriSeperempat: expected=False actual=False; BagianIstriSeperdelapan: expected=False actual=False; cleanup: expected=False actual=False
+PASS outside scope (0.09s): AnakLakiLakiAshabah: expected=False actual=False; cleanup: expected=False actual=False
+PASS unknown purpose (0.19s): StokDagang: expected=False actual=False; BarangPribadiNonZakat: expected=False actual=False; BarangOperasionalNonZakat: expected=False actual=False; cleanup: expected=False actual=False
+PASS boolean false (0.16s): BagianIbuSeperenam: expected=False actual=False; cleanup: expected=False actual=False
+PASS multiple (0.31s): BagianIstriSeperdelapan: expected=True actual=True; BagianIbuSeperenam: expected=True actual=True; BagianDasarAyahSeperenam: expected=True actual=True; AnakLakiLakiAshabah: expected=True actual=True; cleanup: expected=False actual=False
+  refresh: expected old=False new=True after_delete=False; actual old=False new=True after_delete=False
+PASS update and retract (0.45s): BarangPribadiNonZakat: expected=True actual=True; cleanup: expected=False actual=False
+PASS metadata (0.12s): AnakLakiLakiAshabah: expected=True actual=True; cleanup: expected=False actual=False
+PASS separate URIs (0.20s): AnakLakiLakiAshabah: expected=True actual=True; SaudaraKandungTerhalangOlehAnakLakiLaki: expected=False actual=False; cleanup: expected=False actual=False
+31/31 PASS

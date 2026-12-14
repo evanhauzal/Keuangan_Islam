@@ -43,7 +43,9 @@ def response(data):
 
 
 def forbidden(data):
-    keys = {'nisab_terpenuhi', 'haul_terpenuhi', 'status_kewajiban', 'kelas_inferensi', 'inferensi', 'pembagian', 'nisabTerpenuhi', 'haulTerpenuhi'}
+    keys = {'nisab_terpenuhi', 'haul_terpenuhi', 'status_kewajiban', 'kelas_inferensi',
+            'inferensi', 'pembagian', 'pembagian_individual', 'metode_pembagian',
+            'bagian_total', 'bagian_per_orang', 'nisabTerpenuhi', 'haulTerpenuhi'}
     if isinstance(data, dict): return any(k in keys or forbidden(v) for k, v in data.items())
     if isinstance(data, list): return any(forbidden(v) for v in data)
     return False
@@ -87,6 +89,10 @@ def csp(data: CSPRequest):
 
 @app.get('/')
 def home(): return FileResponse(frontend / 'index.html')
+
+
+@app.get('/favicon.ico', include_in_schema=False)
+def favicon(): return FileResponse(frontend / 'favicon.svg', media_type='image/svg+xml')
 
 
 @app.get('/{page}.html')

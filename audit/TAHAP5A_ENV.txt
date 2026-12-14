@@ -1,0 +1,19 @@
+﻿Python 3.11.9
+Version 1.65.2
+Docker Compose version v5.1.4
+NAME                      IMAGE                     COMMAND                  SERVICE   CREATED      STATUS         PORTS
+hikmah-ekonomi-fuseki-1   stain/jena-fuseki:5.1.0   "/sbin/tini -- sh /dΓÇª"   fuseki    9 days ago   Up 7 minutes   127.0.0.1:3032->3030/tcp
+{"status":"OK","fuseki":true}
+2df914e46b15c2ad23f22f979a79ce4f356aeadac3778091f426409c0c7b685b  /hikmah/ontology.owl
+511bdc0f4c1a39c8a9e3c35c6530067f407ab199ddba229bc246876a087d1adc  /hikmah/reasoning.rules
+
+
+Path : C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\HIKMAH_SROIQD_Warisan_Tahap2.owl
+Hash : 2DF914E46B15C2AD23F22F979A79CE4F356AEADAC3778091F426409C0C7B685B
+
+Path : C:\Users\HP Victus\Documents\KNOWLEDGE BASE REASONING\PROJECT\EKONOMI-ISLAM\jena\reasoning.rules
+Hash : 511BDC0F4C1A39C8A9E3C35C6530067F407AB199DDBA229BC246876A087D1ADC
+
+
+
+{'head': {'vars': ['swrl']}, 'results': {'bindings': [{'swrl': {'type': 'literal', 'datatype': 'http://www.w3.org/2001/XMLSchema#integer', 'value': '99'}}]}}

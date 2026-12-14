@@ -10,11 +10,64 @@ const money = x => x == null ? 'Belum dapat ditentukan' : `Rp ${String(x).replac
 let lastWarisan = null, historyRows = null;
 app.innerHTML = `<div class="layout"><div><form id="form"><section class="panel"><div class="actions"><button type="button" class="secondary" id="demo">Muat Contoh Kasus</button></div><p class="muted">Contoh adalah data sintetis demonstrasi, bukan data atau harga aktual.</p><h2>${isW?'Data pewaris':'Data perhitungan'}</h2><div class="grid" id="general"></div><div id="confirm"></div></section><section class="panel"><h2>Daftar aset</h2><p class="muted">Masukkan tiap aset satu kali dan gunakan nama unik.</p><div id="assets"></div><button class="secondary" type="button" id="add-asset">+ Tambah aset</button></section>${isW?'<section class="panel"><h2>Keluarga</h2><div class="grid" id="family"></div><div id="family-confirm"></div></section>':''}${isW||isTrade?'<section class="panel"><h2>Utang</h2><div id="debts"></div><button class="secondary" type="button" id="add-debt">+ Tambah utang</button></section>':''}${!isW?`<section class="panel"><h2>Riwayat haul</h2><p class="muted">Diperlukan minimum basis dan maksimum harga emas terverifikasi setiap hari hingga tanggal perhitungan. Basis perdagangan adalah basis bersih. Periode tetap hanya boleh dipakai jika fakta benar-benar terverifikasi untuk setiap hari.</p><div class="grid">${field('Mulai periode','history_start','date')}${field('Akhir periode','history_end','date')}${field('Minimum basis tetap','history_min')}${field('Maksimum harga emas tetap','history_max')}${select('Unit basis','history_unit',[['rupiah','Rupiah'],['gram_emas_murni','Gram emas murni']])}</div>${checkbox('Saya mengonfirmasi nilai tersebut benar untuk setiap hari dalam periode.','history_confirm')}<div class="actions"><button type="button" class="secondary" id="period">Gunakan periode terverifikasi</button></div><label>Atau impor CSV: tanggal,minimum_basis,maksimum_harga_emas<input type="file" id="csv" accept=".csv,text/csv"></label><p id="history-status" class="muted">Belum ada riwayat.</p></section>`:''}<div class="actions"><button type="submit">Jalankan konsultasi →</button></div></form></div><aside><div class="panel result"><span class="eyebrow">HASIL KONSULTASI</span><div id="result"><h2>Hasil Anda muncul di sini</h2><p class="muted">Lengkapi data, lalu jalankan konsultasi. Tidak ada data yang disimpan.</p></div></div><div id="csp"></div></aside></div>`;
 const $ = s => document.querySelector(s), form = $('#form');
-$('#general').innerHTML = isW ? select('Jenis kelamin pewaris','gender',[['laki_laki','Laki-laki'],['perempuan','Perempuan']]) + field('Biaya jenazah (Rp)','funeral','number','min="0" required') + field('Kewajiban lain terverifikasi (Rp)','other','number','min="0" required') : field('Tanggal perhitungan','date','date','required') + field('Harga emas per gram (Rp)','price','text','required') + field('Tanggal harga emas','price_date','date','required') + field('Sumber harga emas','source','text','required') + (isTrade ? field('Nama usaha','business','text','required')+field('Tanggal mulai usaha','business_start','date','required'):'');
+$('#general').innerHTML = isW ? select('Jenis kelamin pewaris','gender',[['laki_laki','Laki-laki'],['perempuan','Perempuan']]) + field('Biaya jenazah (Rp)','funeral','number','min="0" required') + field('Kewajiban lain terverifikasi (Rp)','other','number','min="0" required') : field('Tanggal perhitungan zakat','date','date','required') + field(isTrade?'Harga emas per gram (Rp)':'Harga emas acuan nisab per gram (Rp)','price','text','required inputmode="decimal"') + field(isTrade?'Tanggal harga emas':'Tanggal harga acuan emas','price_date','date','required') + field(isTrade?'Sumber harga emas':'Sumber harga acuan emas','source','text','required') + (isTrade ? field('Nama usaha','business','text','required')+field('Tanggal mulai usaha','business_start','date','required'):'');
 if(isW){$('#confirm').innerHTML=fact('Aset milik pewaris telah diverifikasi?','ownership'); const counts=[['jumlah_istri','Jumlah istri'],['jumlah_suami','Jumlah suami'],['jumlah_anak_laki_laki','Jumlah anak laki-laki'],['jumlah_anak_perempuan','Jumlah anak perempuan'],['jumlah_saudara_kandung','Jumlah saudara kandung'],['jumlah_saudara_seayah','Jumlah saudara seayah'],['jumlah_saudara_seibu','Jumlah saudara seibu']]; $('#family').innerHTML=counts.map(([n,l])=>field(l,n,'number','min="0" required')).join('')+fact('Ayah hidup?','ayah_hidup')+fact('Ibu hidup?','ibu_hidup'); $('#family-confirm').innerHTML=fact('Ada ahli waris lain di luar daftar?','other_heirs')+fact('Ada sengketa atau kondisi khusus?','special');}
-function addAsset(a={}){const row=document.createElement('div');row.className='row asset';row.innerHTML=`<div class="grid">${field('Nama','nama','text','required')}${select('Jenis','jenis',(isW?[['barang','Barang'],['uang','Uang'],['emas','Emas'],['piutang','Piutang']]:[['uang','Uang'],['emas','Emas'],['barang','Barang'],['piutang','Piutang']]))}${isW?'':select('Tujuan','tujuan',(isTrade?[['kas_usaha','Kas usaha'],['dijual_kembali','Dijual kembali'],['piutang_lancar','Piutang lancar'],['operasional','Operasional']]:[['simpanan','Simpanan'],['pribadi','Pribadi']]))}${field('Nilai rupiah (bukan untuk emas zakat)','nilai_rupiah','text')}${!isW?field('Berat emas (gram)','berat_emas_gram')+field('Kadar emas (0–1)','kadar_emas')+(!isTrade?field('Tanggal mulai milik simpanan','tanggal_mulai_milik','date'):'')+checkbox('Kepemilikan penuh terverifikasi','kepemilikan_penuh'):''}</div><button type="button" class="danger remove">Hapus</button>`;$('#assets').append(row);Object.entries(a).forEach(([k,v])=>{const e=row.querySelector(`[name="${k}"]`);if(e){if(e.type==='checkbox')e.checked=v;else e.value=v;}});row.querySelector('.remove').onclick=()=>row.remove();}
+function addAsset(a={}){
+  const row=document.createElement('div');row.className='row asset';
+  row.innerHTML=`<div class="grid">${field('Nama','nama','text','required')}${select('Jenis','jenis',(isW?[['barang','Barang'],['uang','Uang'],['emas','Emas'],['piutang','Piutang']]:isTrade?[['uang','Uang'],['emas','Emas'],['barang','Barang'],['piutang','Piutang']]:[['uang','Uang / tabungan'],['emas','Emas simpanan'],['barang','Barang dipakai pribadi']]))}${isW?'':select('Tujuan','tujuan',(isTrade?[['kas_usaha','Kas usaha'],['dijual_kembali','Dijual kembali'],['piutang_lancar','Piutang lancar'],['operasional','Operasional']]:a.jenis==='barang'?[['pribadi','Dipakai pribadi']]:[['simpanan','Simpanan']]))}${field('Nilai rupiah (bukan untuk emas zakat)','nilai_rupiah','text')}${!isW?field('Berat emas (gram)','berat_emas_gram')+field('Kadar emas (0–1)','kadar_emas')+(!isTrade?field('Tanggal pertama memiliki simpanan ini (bukan awal haul)','tanggal_mulai_milik','date'):'')+checkbox('Kepemilikan penuh terverifikasi','kepemilikan_penuh'):''}</div><button type="button" class="danger remove">Hapus</button>`;
+  $('#assets').append(row);
+  Object.entries(a).forEach(([k,v])=>{const e=row.querySelector(`[name="${k}"]`);if(e){if(e.type==='checkbox')e.checked=v;else e.value=v;}});
+  if (!isW && !isTrade) {
+    const kind = row.querySelector('[name="jenis"]');
+    const purpose = row.querySelector('[name="tujuan"]');
+    row.querySelector('[name="nilai_rupiah"]').closest('label').insertAdjacentHTML('beforeend', '<span class="muted" style="display:block">Masukkan angka saja, tanpa Rp atau titik pemisah ribuan.</span>');
+    purpose.closest('label').insertAdjacentHTML('beforeend', '<span class="muted" style="display:block">Uang/emas yang disimpan: Simpanan. Barang untuk dipakai sendiri: Pribadi. Pilihan Pribadi bukan cara menandai tabungan milik pribadi.</span>');
+    const ownedSince = row.querySelector('[name="tanggal_mulai_milik"]');
+    ownedSince.closest('label').insertAdjacentHTML('beforeend', '<span class="muted" style="display:block">Tanggal pertama kali memiliki simpanan ini, bukan saat saldo mencapai nisab. Awal haul ditentukan dari riwayat nilai harian yang terus memenuhi nisab; setoran baru pada simpanan lama tidak otomatis mengulangnya.</span>');
+    const toggleGoldFields = () => {
+      const gold = kind.value === 'emas';
+      const saving = kind.value === 'uang' || gold;
+      purpose.innerHTML = saving ? '<option value="simpanan">Simpanan</option>' : '<option value="pribadi">Dipakai pribadi</option>';
+      if (!saving) ownedSince.value = '';
+      ownedSince.closest('label').style.display = saving ? '' : 'none';
+      row.querySelector('[name="nilai_rupiah"]').closest('label').style.display = gold ? 'none' : '';
+      for (const name of ['berat_emas_gram', 'kadar_emas']) {
+        row.querySelector(`[name="${name}"]`).closest('label').style.display = gold ? '' : 'none';
+      }
+    };
+    kind.addEventListener('change', toggleGoldFields);
+    toggleGoldFields();
+  }
+  row.querySelector('.remove').onclick=()=>row.remove();
+}
 function addDebt(d={}){const row=document.createElement('div');row.className='row debt';row.innerHTML=`<div class="grid">${field('Nama','nama','text','required')}${field('Saldo belum dibayar (Rp)','nominal','text','required')}${isTrade?field('Tanggal jatuh tempo sekaligus','tanggal_jatuh_tempo','date'):''}</div>${isTrade?'<label>Jadwal angsuran lengkap (opsional): satu baris tanggal,nominal<textarea name="angsuran" placeholder="2027-01-01,10000000"></textarea></label>':''}<button type="button" class="danger remove">Hapus</button>`;$('#debts').append(row);Object.entries(d).forEach(([k,v])=>{let e=row.querySelector(`[name="${k}"]`);if(e)e.value=Array.isArray(v)?v.map(x=>`${x.tanggal_jatuh_tempo},${x.nominal}`).join('\n'):v;});row.querySelector('.remove').onclick=()=>row.remove();}
 $('#add-asset').onclick=()=>addAsset(); if($('#add-debt'))$('#add-debt').onclick=()=>addDebt(); addAsset();
+if (!isW && !isTrade) {
+  $('#general').insertAdjacentHTML('beforebegin', '<ol class="muted"><li>Isi tanggal serta harga emas <b>sebagai acuan nisab</b>, meski Anda tidak memiliki emas.</li><li>Catat hanya aset yang benar-benar Anda miliki, misalnya tabungan.</li><li>Tambahkan bukti riwayat harta untuk pemeriksaan haul.</li></ol>');
+  const help = (name, id, text) => {
+    const input = form.querySelector(`[name="${name}"]`);
+    input.setAttribute('aria-describedby', id);
+    input.closest('label').insertAdjacentHTML('beforeend', `<span id="${id}" class="muted" style="display:block">${text}</span>`);
+  };
+  help('price', 'gold-price-help', 'Ini harga pasar 1 gram emas sebagai acuan, bukan jumlah emas milik Anda. Ketik angka saja tanpa Rp atau titik pemisah ribuan. Wajib positif; jangan isi 0 jika tidak punya emas.');
+  help('price_date', 'gold-price-date-help', 'Tanggal harga ini harus sama dengan tanggal perhitungan zakat di atas.');
+  help('source', 'gold-price-source-help', 'Tuliskan nama lembaga atau situs tempat Anda memeriksa harga; aplikasi tidak mengambil atau memverifikasi harga pasar otomatis. Harga dari tombol contoh bukan harga aktual.');
+  $('#assets').insertAdjacentHTML('beforebegin', '<p class="muted">Tidak punya emas? Pilih jenis <b>Uang</b> untuk tabungan; tidak perlu membuat baris emas. Pada baris Uang, isi nilai rupiah dan tanggal mulai memiliki simpanan. Kolom berat dan kadar hanya muncul bila memilih jenis Emas.</p>');
+  const historySection = form.querySelector('[name="history_start"]').closest('section');
+  historySection.querySelector('h2').textContent = 'Bukti haul (riwayat kepemilikan)';
+  historySection.querySelector('p.muted').textContent = 'Awal haul adalah hari pertama nilai simpanan terus memenuhi nisab, bukan tanggal mulai menabung atau hari saldo saat ini tercapai. Diperlukan nilai terendah harta dan harga emas tertinggi yang benar-benar terverifikasi setiap hari. Jika ada aset terpisah yang baru dimiliki di tengah riwayat gabungan, aplikasi akan meminta pemeriksaan ahli karena belum bisa memeriksa rinciannya per aset. Jangan menganggap dua tanggal saja cukup atau mencentang konfirmasi tanpa bukti harian.';
+  form.querySelector('[name="history_max"]').closest('label').firstChild.textContent = 'Harga emas acuan tertinggi selama periode (Rp/gram)';
+  form.querySelector('[name="history_unit"]').closest('label').insertAdjacentHTML('beforeend', '<span class="muted" style="display:block">Untuk tabungan rupiah pilih Rupiah. Pilih Gram emas murni hanya jika riwayat basis Anda memang dicatat dalam gram.</span>');
+  const historyUnit = form.querySelector('[name="history_unit"]');
+  const setHistoryMinLabel = () => {
+    form.querySelector('[name="history_min"]').closest('label').firstChild.textContent = historyUnit.value === 'rupiah'
+      ? 'Nilai simpanan terendah selama periode (Rp)'
+      : 'Basis emas murni terendah selama periode (gram)';
+  };
+  historyUnit.addEventListener('change', setHistoryMinLabel);
+  form.addEventListener('reset', () => queueMicrotask(setHistoryMinLabel));
+  setHistoryMinLabel();
+}
 function get(row,n){return row.querySelector(`[name="${n}"]`)?.value ?? ''} function val(n){return get(form,n)} function checked(n){let e=form.querySelector(`[name="${n}"]`);return e.type==='checkbox'?e.checked:e.value==='true'}
 function int(s){if(!/^\d+$/.test(s)||!Number.isSafeInteger(Number(s))) throw Error('Nilai rupiah dan jumlah warisan harus integer nonnegatif dalam batas aman browser.');return Number(s)}
 function period(start,end,min,max){let d=new Date(start+'T00:00:00Z'), stop=new Date(end+'T00:00:00Z');if(!start||!end||!min||!max||isNaN(d)||isNaN(stop)||d>stop||(stop-d)/86400000>10000)throw Error('Periode dan nilai riwayat tidak valid.');let rows=[];while(d<=stop){rows.push({tanggal:d.toISOString().slice(0,10),minimum_basis:min,maksimum_harga_emas:max});d.setUTCDate(d.getUTCDate()+1)}return rows}
@@ -23,8 +76,70 @@ function collect(){const rows=[...document.querySelectorAll('.asset')];let aset=
 async function post(url,data){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});let body=await r.json();if(!r.ok)throw Error(JSON.stringify(body));return body}
 function detail(title, content){return `<details><summary>${title}</summary>${content}</details>`}
 function display(r){let out=$('#result');if(r.status!=='SUCCESS'){out.innerHTML=`<div class="error"><b>${esc(r.status)}</b><p>${esc((r.reasons||[r.penjelasan||'Data tidak dapat diproses']).join(' '))}</p></div>`;return}let html=`<p class="eyebrow">${esc(r.status)}</p>`;if(isW){html+=`<div class="metric">Harta bersih<strong>${money(r.harta_bersih)}</strong></div><p>Total harta ${money(r.total_harta)} · Utang ${money(r.total_utang)} · Biaya dan kewajiban lain ${money(r.biaya_jenazah+r.kewajiban_lain_terverifikasi)}</p><p>Metode: <b>${esc(r.metode_pembagian)}</b></p><table><tr><th>Ahli waris</th><th>Bagian</th><th>Nominal individual</th></tr>${r.pembagian.map(g=>`<tr><td>${esc(g.ahli_waris)} (${g.jumlah})</td><td>${esc(g.bagian_total)}</td><td>${g.nominal_individual.map(money).join('<br>')}</td></tr>`).join('')}</table>${r.pembagian.map(g=>`<p>${esc(g.ahli_waris)} · ${money(g.nominal_total)}</p><div class="bar"><span style="width:${Math.min(100,100*g.nominal_total/r.harta_bersih)}%"></span></div>`).join('')}<p>Terhalang: ${r.ahli_waris_terhalang.map(x=>esc(x.ahli_waris)+' ('+esc(x.alasan)+')').join(', ')||'Tidak ada hasil penghalang'}</p>`}else{html+=`<div class="metric">Basis zakat<strong>${money(r.basis_zakat)}</strong></div><p>Aset terhitung ${money(r.total_aset_terhitung)} · Dikecualikan ${money(r.total_aset_dikecualikan)} · Pengurang ${money(r.total_pengurang)}</p><p>Nisab ${money(r.nisab_rupiah)}: ${r.nisab_terpenuhi?'terpenuhi':'belum terpenuhi'}<br>Haul: ${r.haul_terpenuhi?'terpenuhi':'belum terpenuhi'}<br>Status kewajiban: <b>${esc(r.status_kewajiban)}</b></p><div class="metric">Nominal zakat<strong>${money(r.nominal_zakat)}</strong></div><table><tr><th>Aset</th><th>Klasifikasi / aturan</th><th>Nilai</th></tr>${r.aset.map(a=>`<tr><td>${esc(a.nama)}</td><td>${esc(a.kelas)} · ${esc(a.aturan)}<br>${esc(a.ketentuan)}</td><td>${money(a.nilai_rupiah)}</td></tr>`).join('')}</table>`+detail('Bukti haul dan utang',`<pre>${esc(JSON.stringify({haul:r.bukti_haul,utang:r.utang},null,2))}</pre>`)}html+=`<p>Aturan aktif: ${esc(r.aturan_aktif.join(', '))}</p>`+detail('Reasoning trace',`<ol>${r.trace.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`);let ayat=isW?r.inferensi:[...r.aset.flatMap(a=>a.dalil.map(d=>({kodeAyat:d.kode,teksArab:d.arab,terjemahan:d.terjemahan,code:a.aturan}))),...r.inferensi_kewajiban];html+=detail('Dalil dan aturan',ayat.map(a=>`<p><b>${esc(a.code)} · ${esc(a.kodeAyat)}</b></p><p class="arab" lang="ar" dir="rtl">${esc(a.teksArab)}</p><p>${esc(a.terjemahan)}</p>`).join(''));out.innerHTML=html}
-form.onsubmit=async e=>{e.preventDefault();lastWarisan=null;$('#csp').innerHTML='';try{let data=collect();$('#result').innerHTML='<p>Memproses inferensi Jena…</p>';let r=await post('/api/'+page,data);display(r);if(isW&&r.status==='SUCCESS'){lastWarisan=data;showCSP(data)}}catch(err){$('#result').innerHTML=`<div class="error">${esc(err.message)}</div>`}};
-function showCSP(data){$('#csp').innerHTML=`<div class="panel"><h2>Distribusi aset residual</h2><p class="muted">Setelah kewajiban diselesaikan, masukkan nilai residual untuk aset awal; gunakan nol bila tidak tersisa. Aset nonuang harus utuh. Hak dihitung ulang oleh server.</p>${data.aset.map((a,i)=>field(esc(a.nama)+' · '+esc(a.jenis),'res'+i,'number',`min="0" value="${a.nilai_rupiah}"`)).join('')}${checkbox('Kewajiban telah diselesaikan; daftar residual benar-benar tersedia.','settled')}<button id="solve" type="button">Cari Solusi Distribusi Aset</button><div id="csp-result"></div></div>`;$('#solve').onclick=async()=>{try{let residual={kewajiban_selesai:checkedOutside('settled'),aset:data.aset.map((a,i)=>({...a,nilai_rupiah:int(document.querySelector(`[name=res${i}]`).value)})).filter(a=>a.nilai_rupiah>0)};$('#csp-result').textContent='Mencari solusi…';let r=await post('/api/csp/distribusi-aset',{warisan:lastWarisan,residual});$('#csp-result').innerHTML=`<h3>${esc(r.status)}</h3>${r.alokasi?r.alokasi.map(a=>`<p><b>${esc(a.nama)}</b>: ${a.aset.map(x=>esc(x.nama)).join(', ')||'tanpa aset fisik'}; uang ${money(a.uang)} · total ${money(a.total)}</p>`).join(''):`<p>${esc((r.reasons||[]).join(' '))} ${esc(r.saran||'')}</p>`}`}catch(e){$('#csp-result').textContent=e.message}}}
+let consultationVersion = 0;
+function resetConsultation() {
+  consultationVersion++;
+  lastWarisan = null;
+  for (const id of ['#result', '#individual-result', '#csp']) {
+    const el = $(id);
+    if (el) el.replaceChildren();
+  }
+  return consultationVersion;
+}
+// Edits, row operations and native invalid submissions can bypass onsubmit.
+for (const event of ['input', 'invalid', 'reset']) {
+  document.addEventListener(event, e => { if (e.target.closest('form')) resetConsultation(); }, true);
+}
+document.addEventListener('click', e => {
+  if (e.target.closest('form button[type="button"]')) resetConsultation();
+}, true);
+form.onsubmit = async e => {
+  e.preventDefault();
+  const version = resetConsultation();
+  try {
+    const data = collect();
+    $('#result').textContent = 'Memproses inferensi Jena…';
+    const result = await post('/api/' + page, data);
+    if (version !== consultationVersion) return;
+    display(result);
+    if (!isW && !isTrade && result.status === 'SUCCESS') {
+      const evidence = result.bukti_haul;
+      const paragraph = document.createElement('p');
+      paragraph.id = 'haul-start-explanation';
+      paragraph.textContent = evidence.mulai_nisab_berkelanjutan
+        ? `Awal periode nisab berkelanjutan menurut riwayat: ${evidence.mulai_nisab_berkelanjutan}. Perkiraan genap satu tahun Hijriah: ${evidence.anniversary}. ${result.haul_terpenuhi ? 'Haul terverifikasi.' : 'Haul belum terpenuhi.'}`
+        : 'Belum ada periode nisab berkelanjutan yang terbukti dalam riwayat.';
+      $('#result .metric').insertAdjacentElement('afterend', paragraph);
+    }
+    if (isW && result.status === 'SUCCESS' && result.valid === true) {
+      lastWarisan = data;
+      showCSP(data);
+    }
+  } catch (err) {
+    if (version === consultationVersion) $('#result').textContent = err.message;
+  }
+};
+function showCSP(data) {
+  const panel = $('#csp');
+  panel.innerHTML = `<div class="panel"><h2>Pembagian aset setelah kewajiban</h2><p class="muted">Masukkan nilai setiap aset yang masih tersedia; isi nol bila habis. Aset nonuang harus utuh. Server memeriksa kembali hak setiap penerima.</p>${data.aset.map((a,i)=>field(esc(a.nama)+' · '+esc(a.jenis),'res'+i,'number',`min="0" value="${a.nilai_rupiah}"`)).join('')}${checkbox('Kewajiban telah diselesaikan; daftar residual benar-benar tersedia.','settled')}<button id="solve" type="button" disabled>Cari Solusi Distribusi Aset</button><div id="csp-result" aria-live="polite"></div></div>`;
+  const solve = $('#solve'), output = $('#csp-result');
+  let revision = 0;
+  panel.oninput = () => {
+    revision++;
+    output.replaceChildren();
+    solve.disabled = !checkedOutside('settled');
+  };
+  solve.onclick = async () => {
+    const ticket = ++revision;
+    try {
+      const residual = {kewajiban_selesai: checkedOutside('settled'), aset: data.aset.map((a,i)=>({...a,nilai_rupiah:int(panel.querySelector(`[name=res${i}]`).value)})).filter(a=>a.nilai_rupiah>0)};
+      output.textContent = 'Mencari solusi…';
+      const r = await post('/api/csp/distribusi-aset',{warisan:data,residual});
+      if (ticket !== revision || !output.isConnected) return;
+      output.innerHTML = `<h3>${esc(r.status)}</h3>` + (r.alokasi ? r.alokasi.map(a=>`<p><b>${esc(a.nama)}</b>: ${a.aset.map(x=>esc(x.nama)).join(', ')||'tanpa aset fisik'}; uang ${money(a.uang)} · total ${money(a.total)}</p>`).join('') : `<p>${esc((r.reasons||[]).join(' '))} ${esc(r.saran||'')}</p>`);
+    } catch (e) { if (ticket === revision) output.textContent = e.message; }
+  };
+}
 function checkedOutside(n){return document.querySelector(`[name=${n}]`).checked}
 function set(n,v){let e=form.querySelector(`[name="${n}"]`);if(e){if(e.type==='checkbox')e.checked=v;else e.value=v}}
 $('#demo').onclick=()=>{form.reset();$('#assets').innerHTML='';if($('#debts'))$('#debts').innerHTML='';if(isW){set('gender','laki_laki');set('funeral',0);set('other',0);set('ownership',true);['ayah_hidup','ibu_hidup','other_heirs','special'].forEach(n=>set(n,false));['jumlah_istri','jumlah_suami','jumlah_anak_perempuan','jumlah_saudara_kandung','jumlah_saudara_seayah','jumlah_saudara_seibu'].forEach(n=>set(n,0));set('jumlah_anak_laki_laki',2);addAsset({nama:'Rumah',jenis:'barang',nilai_rupiah:300000000});addAsset({nama:'Mobil',jenis:'barang',nilai_rupiah:150000000});addAsset({nama:'Uang tunai',jenis:'uang',nilai_rupiah:150000000})}else{set('date','2026-11-19');set('price',1500000);set('price_date','2026-11-19');set('source','Harga ilustrasi demonstrasi');set('history_start','2025-11-01');set('history_end','2026-11-19');set('history_max',1500000);set('history_unit','rupiah');set('history_min',isTrade?260000000:170000000);set('history_confirm',true);historyRows=period(val('history_start'),val('history_end'),val('history_min'),val('history_max'));$('#history-status').textContent=`${historyRows.length} hari sintetis demonstrasi dimuat; bukan bukti riil.`;if(isTrade){set('business','Toko');set('business_start','2025-01-01');[{nama:'Kas',jenis:'uang',tujuan:'kas_usaha',nilai_rupiah:100000000},{nama:'Stok',jenis:'barang',tujuan:'dijual_kembali',nilai_rupiah:150000000},{nama:'Piutang',jenis:'piutang',tujuan:'piutang_lancar',nilai_rupiah:50000000},{nama:'Toko',jenis:'barang',tujuan:'operasional',nilai_rupiah:500000000}].forEach(a=>addAsset({...a,kepemilikan_penuh:true}));addDebt({nama:'Utang pemasok',nominal:40000000,tanggal_jatuh_tempo:'2027-01-01'});addDebt({nama:'Jangka panjang',nominal:100000000,tanggal_jatuh_tempo:'2029-01-01'})}else addAsset({nama:'Simpanan',jenis:'uang',tujuan:'simpanan',nilai_rupiah:170000000,tanggal_mulai_milik:'2025-01-01',kepemilikan_penuh:true})}$('#result').innerHTML='<p>Data sintetis dimuat. Jalankan konsultasi untuk hasil aktual.</p>';$('#csp').innerHTML='';lastWarisan=null};

@@ -6,7 +6,8 @@ import unittest
 
 from engine.jena_service import JenaError, JenaService, KBR
 from engine.zakat import (ZakatError, build_zakat_rdf, classify_assets, calculate_haul, calculate_nisab, calculate_zakat_mal,
-                          calculate_zakat_perdagangan, deductible_debts, hijri_anniversary)
+                           calculate_zakat_perdagangan, deductible_debts, hijri_anniversary,
+                           validate_mal_history_ownership)
 
 
 def history(amount, unit='rupiah'):
@@ -76,6 +77,19 @@ class UnitZakat(unittest.TestCase):
         details=deductible_debts(d)
         self.assertEqual([x['pengurang'] for x in details],[40000000,10000000])
 
+    def test_ownership_boundary_without_jena(self):
+        d=base(); decisions=[{'kelompok':'uang'}]
+        validate_mal_history_ownership(d, decisions, d['riwayat'])
+        d['aset'][0]['tanggal_mulai_milik']='2026-01-01'
+        with self.assertRaises(ZakatError) as ctx:
+            validate_mal_history_ownership(d, decisions, d['riwayat'])
+        self.assertEqual(ctx.exception.status,'INCOMPLETE_DATA')
+        # A personal-use good is excluded from the zakat basis and cannot
+        # invalidate the earlier savings account's history.
+        d['aset'][0]['tanggal_mulai_milik']='2025-01-01'
+        d['aset'].append({'id':'P1','tanggal_mulai_milik':'2026-01-01'})
+        validate_mal_history_ownership(d, decisions+[{'kelompok':'pribadi'}], d['riwayat'])
+
 
 class IntegrationZakat(unittest.TestCase):
     def test_ZM01(self):
@@ -114,6 +128,79 @@ class IntegrationZakat(unittest.TestCase):
     def test_ZM08_mixed_group(self):
         d=base(); d['aset'].append({'id':'E','nama':'Emas','jenis':'emas','tujuan':'simpanan','berat_emas_gram':30,'kadar_emas':1,'tanggal_mulai_milik':'2025-01-01','kepemilikan_penuh':True})
         self.assertEqual(calculate_zakat_mal(d)['status'],'OUT_OF_SCOPE')
+
+    def test_history_cannot_predate_ownership_of_contributing_asset(self):
+        for kind, changes in (
+            ('uang', {'tanggal_mulai_milik': '2026-01-01'}),
+            ('emas', {'tanggal_mulai_milik': '2026-01-01'}),
+        ):
+            with self.subTest(kind=kind):
+                d=base()
+                if kind == 'emas':
+                    d['aset']=[{'id':'E1','nama':'Emas simpanan','jenis':'emas',
+                                'tujuan':'simpanan','berat_emas_gram':100,'kadar_emas':1,
+                                'tanggal_mulai_milik':'2026-01-01','kepemilikan_penuh':True}]
+                    d['riwayat']=history(100,'gram_emas_murni')
+                else:
+                    d['aset'][0].update(changes)
+                r=calculate_zakat_mal(d)
+                self.assertEqual(r['status'],'INCOMPLETE_DATA',r)
+                self.assertNotIn('nominal_zakat',r)
+                self.assertIn('setelah awal riwayat gabungan',r['reasons'][0])
+
+    def test_late_separate_asset_requires_attributable_evidence_not_haul_reset(self):
+        d=base()
+        d['aset'].append({'id':'A2','nama':'Tabungan baru','jenis':'uang',
+                          'tujuan':'simpanan','nilai_rupiah':20000000,
+                          'tanggal_mulai_milik':'2026-10-01','kepemilikan_penuh':True})
+        # Earlier savings alone may have met nisab; we cannot attribute the
+        # combined historical minimum to each asset from this payload.
+        r=calculate_zakat_mal(d)
+        self.assertEqual(r['status'],'INCOMPLETE_DATA',r)
+        self.assertNotIn('nominal_zakat',r)
+        self.assertIn('pemeriksaan ahli',r['reasons'][0])
+
+    def test_personal_good_acquired_later_does_not_block_old_savings(self):
+        d=base()
+        d['aset'].append({'id':'P1','nama':'Barang pribadi','jenis':'barang',
+                          'tujuan':'pribadi','nilai_rupiah':10000000,
+                          'tanggal_mulai_milik':'2026-10-01','kepemilikan_penuh':True})
+        r=calculate_zakat_mal(d)
+        self.assertEqual(r['status'],'SUCCESS',r)
+        self.assertEqual(r['basis_zakat'],170000000)
+        self.assertEqual(r['nominal_zakat'],4250000)
+
+    def test_multiple_savings_owned_before_history_still_allowed(self):
+        d=base()
+        d['aset'][0]['nilai_rupiah']=140000000
+        d['aset'].append({'id':'A2','nama':'Tabungan kedua','jenis':'uang',
+                          'tujuan':'simpanan','nilai_rupiah':30000000,
+                          'tanggal_mulai_milik':'2025-07-01','kepemilikan_penuh':True})
+        r=calculate_zakat_mal(d)
+        self.assertEqual(r['status'],'SUCCESS',r)
+        self.assertEqual(r['basis_zakat'],170000000)
+        self.assertTrue(r['haul_terpenuhi'])
+
+    def test_later_deposit_in_existing_account_does_not_restart_haul(self):
+        d=base()
+        d['riwayat']=history(140000000)
+        d['riwayat']['catatan'][-1]['minimum_basis']=170000000
+        r=calculate_zakat_mal(d)
+        self.assertEqual(r['status'],'SUCCESS',r)
+        self.assertTrue(r['haul_terpenuhi'])
+        self.assertEqual(r['bukti_haul']['mulai_nisab_berkelanjutan'],'2025-11-01')
+        self.assertEqual(r['nominal_zakat'],4250000)
+
+    def test_early_saving_below_nisab_does_not_start_haul(self):
+        d=base()
+        d['riwayat']=history(170000000)
+        for entry in d['riwayat']['catatan'][:30]:
+            entry['minimum_basis']=50000000
+        r=calculate_zakat_mal(d)
+        self.assertEqual(r['status'],'SUCCESS',r)
+        self.assertFalse(r['haul_terpenuhi'])
+        self.assertEqual(r['bukti_haul']['mulai_nisab_berkelanjutan'],'2025-12-01')
+        self.assertIsNone(r['nominal_zakat'])
 
     def test_ZP01(self):
         r=calculate_zakat_perdagangan(base('zakat_perdagangan')); self.assertEqual(r['status'],'SUCCESS',r)
