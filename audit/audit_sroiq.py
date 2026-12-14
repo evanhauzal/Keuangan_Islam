@@ -30,7 +30,7 @@ from rdflib.namespace import OWL, XSD
 
 
 ROOT = Path(__file__).resolve().parent.parent
-AUDIT_DIR = Path(__file__).resolve().parent
+AUDIT_DIR = ROOT / 'hasil_uji' / 'audit'
 KBR = Namespace("http://kbr.quran.expert/ontology#")
 OWL_NS = str(OWL)
 RDF_NS = str(RDF)
@@ -716,7 +716,7 @@ def main() -> int:
                                      "total_added_conservative": sum(item["axioms"] for item in proposal_list) + 18,
                                      "projected_owlapi_axioms": (current_axioms + sum(item["axioms"] for item in proposal_list) + 18) if isinstance(current_axioms, int) else None},
     }
-    AUDIT_DIR.mkdir(exist_ok=True)
+    AUDIT_DIR.mkdir(parents=True, exist_ok=True)
     (AUDIT_DIR / "AUDIT_SROIQ.json").write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
     (AUDIT_DIR / "AUDIT_SROIQ.md").write_text(make_report(data), encoding="utf-8")
     print(f"Audited: {audited}")

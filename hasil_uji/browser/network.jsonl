@@ -201,3 +201,6 @@
 {"case": "test_money_only_nisab_guide", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
 {"case": "test_money_only_nisab_guide_mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
 {"case": "test_ownership_after_combined_history_refuses_nominal", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_money_only_nisab_guide", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_money_only_nisab_guide_mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_ownership_after_combined_history_refuses_nominal", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}

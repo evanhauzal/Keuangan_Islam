@@ -5,11 +5,11 @@
 ## Lingkungan dan bukti integrasi
 
 - Windows, Python 3.11.9, FastAPI 0.162.0, Uvicorn 0.49.0. Frontend dan API dilayani dari `http://127.0.0.1:8765`. Docker Desktop awalnya tidak aktif; setelah `docker desktop start` dan `docker compose up -d`, `/api/health` memberikan `{"status":"OK","fuseki":true}`.
-- Fuseki `stain/jena-fuseki:5.1.0` pada port 3032. SPARQL menghitung **99** `swrl:Imp` pada dataset aktif. Hash SHA-256 OWL dan rules di container cocok dengan berkas lokal (`audit/TAHAP5A_ENV.txt`). Uji saudara B/C juga memeriksa inferensi final Tahap 4 saat runtime.
+- Fuseki `stain/jena-fuseki:5.1.0` pada port 3032. SPARQL menghitung **99** `swrl:Imp` pada dataset aktif. Hash SHA-256 OWL dan rules di container cocok dengan berkas lokal (`hasil_uji/audit/TAHAP5A_ENV.txt`). Uji saudara B/C juga memeriksa inferensi final Tahap 4 saat runtime.
 - **Browser nyata:** Microsoft Edge berbasis Chromium 158.0.4370.61, headless, dikendalikan Playwright 1.65.2 dan pytest 9.0.1. Instalasi browser bundel Playwright sempat timeout saat mengunduh headless shell; pengujian memakai Edge yang sudah terpasang (`HIKMAH_BROWSER_CHANNEL=msedge`). Desktop 1280×900; emulasi mobile 390×844 dengan sentuhan. Bukan perangkat fisik.
 - Tiap tes membuka halaman pada konteks browser baru. Fixture dipindahkan melalui kontrol DOM, atau tombol **Muat Contoh Kasus** pada form agregat/zakat. Submit mengirim request sebenarnya ke server; tes membandingkan JSON respons dengan expected dan elemen yang tampil. Tidak ada intersepsi route, respons mock, atau nominal khusus frontend.
 - Eksekusi akhir: **33 screenshot, 0 console error, 0 page exception, 0 request gagal/HTTP ≥400**. Dari halaman: 22 POST warisan, 2 POST CSP, 4 POST zakat mal, 3 POST zakat perdagangan; semuanya HTTP 200, termasuk respons bisnis nonfinal. Lima skenario validasi lokal memeriksa **tidak ada POST**. Tambahan empat pemeriksaan API langsung pada pagar CSP tidak dihitung sebagai tes browser tersendiri. Tidak ada kesalahan CORS pada konfigurasi same-origin yang diuji.
-- Bukti: [hasil pytest](audit/TAHAP5A_BROWSER.txt), [JUnit XML](audit/TAHAP5A_BROWSER.xml), [log request/error per tes](tests/e2e/network.jsonl), [screenshot per skenario](tests/e2e/screenshots/). Nama gambar mengikuti ID tes. Waktu suite browser: 271,32 detik. Dua peringatan deprecation berasal dari import fixture Starlette/TestClient di Python.
+- Bukti: [hasil pytest](audit/TAHAP5A_BROWSER.txt), [JUnit XML](audit/TAHAP5A_BROWSER.xml), [log request/error per tes](browser/network.jsonl), [screenshot per skenario](browser/screenshots/). Nama gambar mengikuti ID tes. Waktu suite browser: 271,32 detik. Dua peringatan deprecation berasal dari import fixture Starlette/TestClient di Python.
 
 ## Alur yang terbukti dari layar
 
@@ -31,7 +31,7 @@
 
 Run awal kasus A mencapai API dan menerima keputusan yang benar. Namun hasil `FINAL` juga menampilkan “belum ada hak final”; rupiah tidak diformat konsisten; browser melaporkan pola ID tidak valid dan permintaan ikon 404. Simpanan sebelum perbaikan: [gambar](audit/TAHAP5A_BEFORE.png), [log](audit/TAHAP5A_BEFORE.jsonl). Run akhir kasus yang sama lolos di desktop dan mobile.
 
-Pemeriksaan alur juga menemukan risiko kontrol CSP lama setelah edit, pilihan kebijakan individual yang dikunci di JavaScript, dan akses `reasons` yang hilang pada jalur harta bersih nol. Perubahan teknis dan berkasnya dijelaskan di [changelog](CHANGELOG_WEBSITE_HIKMAH_TAHAP5A.md). Tidak diperlukan keputusan hukum baru.
+Pemeriksaan alur juga menemukan risiko kontrol CSP lama setelah edit, pilihan kebijakan individual yang dikunci di JavaScript, dan akses `reasons` yang hilang pada jalur harta bersih nol. Perubahan teknis dan berkasnya dijelaskan di [changelog](../CHANGELOG_WEBSITE_HIKMAH_TAHAP5A.md). Tidak diperlukan keputusan hukum baru.
 
 ## Regresi setelah perbaikan
 
@@ -49,4 +49,4 @@ Keenam kegagalan: `test_api.APITests.test_aul_radd` serta `IntegrationLanjutan.t
 
 Hasil ini mencakup Edge lokal pada dua ukuran layar, bukan sertifikasi Safari/Firefox, perangkat fisik, beban paralel produksi, atau deployment beda origin. CSP diuji pada formulir dengan daftar aset aktual; formulir individual hanya menangkap nilai harta dan tidak mengalokasikan barang. Status review menunjukkan batas kebijakan aplikasi.
 
-Mulai [UAT manual](UAT_MANUAL_HIKMAH.md) dengan A dan F05 secara berurutan, lalu distribusi aset dan dua contoh zakat. Minta pengguna memastikan mereka memahami perbedaan antara nominal hak, usulan alokasi barang, dan hasil yang masih perlu diperiksa ahli.
+Mulai [UAT manual](../UAT_MANUAL_HIKMAH.md) dengan A dan F05 secara berurutan, lalu distribusi aset dan dua contoh zakat. Minta pengguna memastikan mereka memahami perbedaan antara nominal hak, usulan alokasi barang, dan hasil yang masih perlu diperiksa ahli.

@@ -16,7 +16,7 @@ Tahap 5D menyatukan halaman konsultasi warisan ([frontend/warisan.html](frontend
 | `tests/test_csp.py` | Menambah pengujian `test_individual_pathway_csp_and_id_matching` dan `test_individual_csp_rejects_mismatched_recipient_ids`. |
 | `tests/test_api.py` | Menambah pemeriksaan `/static/warisan-individual.js` dan pengujian `test_individual_api_and_csp_recomputes` untuk alur individual + utang + CSP + validasi ID penerima. |
 | `tests/e2e/test_website.py` | Memperbarui suite Playwright E2E menjadi 31 skenario untuk satu formulir terpadu (struktur 1 form/1 submit, quick-add & ID stabil, detail cucu, reasoning A/B/C/D1/D2, non-final/review/incomplete/out-of-scope, validasi lokal, CSP desktop/mobile + utang + invalidasi hasil lama, serta regresi Zakat). |
-| `CHANGELOG_UI_TERPADU_TAHAP5D.md`, `TEST_REPORT_UI_TERPADU_TAHAP5D.md`, `UAT_MANUAL_HIKMAH_TERPADU.md` | Dokumentasi perubahan, laporan hasil uji aktual, dan panduan UAT manual formulir terpadu. |
+| `CHANGELOG_UI_TERPADU_TAHAP5D.md`, `hasil_uji/TEST_REPORT_UI_TERPADU_TAHAP5D.md`, `UAT_MANUAL_HIKMAH_TERPADU.md` | Dokumentasi perubahan, laporan hasil uji aktual, dan panduan UAT manual formulir terpadu. |
 
 ## Dua Formulir Lama yang Digabung
 

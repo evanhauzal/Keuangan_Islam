@@ -12,8 +12,8 @@
 | `python -m unittest tests.test_zakat -q`; `python -m unittest tests.test_csp -q` | **30 PASS**; **4 PASS** | Regresi modul zakat/CSP |
 | `node --check frontend/warisan-individual.js` | PASS | Tidak setara tes interaksi browser |
 | `python scripts/swrl_to_jena.py` | **75/75** tanpa gagal | Baseline 31 aturan tetap identik (uji statis PASS). Tidak ada aturan SWRL baru. |
-| RDF parse; ROBOT full source DL | **5.221 triples**, profil **PASS** | `audit/TAHAP3_FULL_PROFILE.txt` |
-| HermiT OWL-only; HermiT OWL + SWRL | exit 0 OWL-only; ERROR pada SWRL built-in | OWL+SWRL konsisten/unsatisfiable lengkap **belum dibuktikan**; detail `audit/OWL2DL_VALIDATION_TAHAP3.md` |
+| RDF parse; ROBOT full source DL | **5.221 triples**, profil **PASS** | `hasil_uji/audit/TAHAP3_FULL_PROFILE.txt` |
+| HermiT OWL-only; HermiT OWL + SWRL | exit 0 OWL-only; ERROR pada SWRL built-in | OWL+SWRL konsisten/unsatisfiable lengkap **belum dibuktikan**; detail `hasil_uji/audit/OWL2DL_VALIDATION_TAHAP3.md` |
 
 ## Bukti end-to-end terbatas
 

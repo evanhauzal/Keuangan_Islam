@@ -28,7 +28,8 @@ def main():
                 'body': [atom(g, a) for a in Collection(g, g.value(rule,S.body))],
                 'head': [atom(g, a) for a in Collection(g, g.value(rule,S.head))]})
     selected.sort(key=lambda item:item['name'])
-    path = ROOT / 'audit' / 'TAHAP3E_RULE_INVENTORY.json'
+    path = ROOT / 'hasil_uji' / 'audit' / 'TAHAP3E_RULE_INVENTORY.json'
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(selected, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'{len(selected)} auditable SWRL rule bodies in {path}')
 

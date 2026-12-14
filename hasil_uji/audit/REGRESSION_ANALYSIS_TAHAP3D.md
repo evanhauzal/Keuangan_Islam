@@ -1,6 +1,6 @@
 # Audit enam kegagalan Tahap 3C (diulang Tahap 3D)
 
-Baseline diulang: `audit/TAHAP3D_BASELINE_SUITE.txt`: **119 tes, 112 PASS, 6 FAIL, 1 SKIP**. Setelah perubahan: `audit/TAHAP3D_FINAL_SUITE.txt`: **124 tes, 117 PASS, 6 FAIL, 1 SKIP**; lima tes live baru PASS. Tidak mengubah expected test lama. Input dan hasil Jena tahap 1/2 untuk F01/F04/F05: `audit/TAHAP3D_F_CASES_LIVE.json`; tes live positif/negatif: `tests/test_tahap3d.py`.
+Baseline diulang: `hasil_uji/audit/TAHAP3D_BASELINE_SUITE.txt`: **119 tes, 112 PASS, 6 FAIL, 1 SKIP**. Setelah perubahan: `hasil_uji/audit/TAHAP3D_FINAL_SUITE.txt`: **124 tes, 117 PASS, 6 FAIL, 1 SKIP**; lima tes live baru PASS. Tidak mengubah expected test lama. Input dan hasil Jena tahap 1/2 untuk F01/F04/F05: `hasil_uji/audit/TAHAP3D_F_CASES_LIVE.json`; tes live positif/negatif: `tests/test_tahap3d.py`.
 
 | Kegagalan | Premis Jena, bagian awal, expected vs actual | Akar penyebab dan tindak lanjut |
 |---|---|---|

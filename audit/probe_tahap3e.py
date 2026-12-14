@@ -29,7 +29,8 @@ def main():
                          'status':result['status'],'nominal':result.get('pembagian_individual'),
                          'cleanup_ask':service.execute_query(f'ASK {{ <{uri}> ?p ?o }}')['boolean'],
                          'product_cleanup_ask':service.execute_query(f'ASK {{ <{result["case_uri"]}> ?p ?o }}')['boolean']})
-    path=Path(__file__).with_name('TAHAP3E_LIVE_SPARQL.json')
+    path=Path(__file__).resolve().parent.parent / 'hasil_uji' / 'audit' / 'TAHAP3E_LIVE_SPARQL.json'
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(evidence,indent=2,ensure_ascii=False),encoding='utf-8')
     print(path)
 

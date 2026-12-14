@@ -1,6 +1,6 @@
 # Matriks cakupan warisan Tahap 3E — bukan fatwa
 
-Legenda: **FINAL TERBATAS** = inferensi hak final per ID + seluruh bagian berjumlah tepat satu + fakta keluarga/kelayakan nenek lengkap, tanpa ahli waris relevan lain. **KANDIDAT** = ada klasifikasi Jena tetapi belum hak final. Bukti live: `tests/test_tahap3e.py`, `audit/TAHAP3E_LIVE_SPARQL.json`; referensi [KHI 181–182](https://bphn.go.id/data/documents/perkawinan.pdf), [Tirmidzi 2027](https://hadits.tazkia.ac.id/hadits/bab/3:1387).
+Legenda: **FINAL TERBATAS** = inferensi hak final per ID + seluruh bagian berjumlah tepat satu + fakta keluarga/kelayakan nenek lengkap, tanpa ahli waris relevan lain. **KANDIDAT** = ada klasifikasi Jena tetapi belum hak final. Bukti live: `tests/test_tahap3e.py`, `hasil_uji/audit/TAHAP3E_LIVE_SPARQL.json`; referensi [KHI 181–182](https://bphn.go.id/data/documents/perkawinan.pdf), [Tirmidzi 2027](https://hadits.tazkia.ac.id/hadits/bab/3:1387).
 
 | Kerabat/kombinasi | Aturan dan status | Nominal Rp120 / batas |
 |---|---|---|

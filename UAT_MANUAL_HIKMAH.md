@@ -56,7 +56,7 @@ Dari direktori proyek dengan aplikasi aktif pada port di atas:
 ```powershell
 python -m pip install -r tests/e2e/requirements.txt
 $env:HIKMAH_BROWSER_CHANNEL='msedge' # untuk Microsoft Edge yang sudah terpasang
-python -m pytest tests/e2e -v --tb=short --junitxml=audit/TAHAP5A_BROWSER.xml
+python -m pytest tests/e2e -v --tb=short --junitxml=hasil_uji/audit/TAHAP5A_BROWSER.xml
 ```
 
-Tanpa Edge, jalankan `python -m playwright install chromium` dan biarkan `HIKMAH_BROWSER_CHANNEL` tidak disetel. Untuk port lain, set `HIKMAH_BASE_URL`. Bukti ada di `tests/e2e/screenshots/`, `tests/e2e/network.jsonl` (satu baris per skenario per eksekusi), dan XML. Gunakan dataset pengujian lokal; jangan menguji terhadap data pengguna aktif.
+Tanpa Edge, jalankan `python -m playwright install chromium` dan biarkan `HIKMAH_BROWSER_CHANNEL` tidak disetel. Untuk port lain, set `HIKMAH_BASE_URL`. Bukti ada di `hasil_uji/browser/screenshots/`, `hasil_uji/browser/network.jsonl` (satu baris per skenario per eksekusi), dan XML. Gunakan dataset pengujian lokal; jangan menguji terhadap data pengguna aktif.

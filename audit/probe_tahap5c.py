@@ -50,7 +50,8 @@ def main():
               'groups': result.get('pembagian'), 'trace': result.get('decisions')},
               'cleanup': cleanup and not service.execute_query(
                   f'ASK {{ <{result["case_uri"]}> ?p ?o }}')['boolean']}
-    target = Path(__file__).resolve().parent / 'TAHAP5C_LIVE_SPARQL.json'
+    target = Path(__file__).resolve().parent.parent / 'hasil_uji' / 'audit' / 'TAHAP5C_LIVE_SPARQL.json'
+    target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
     print(f'{report["output"]["status"]} / {len(decisions)} decision rows / cleanup={report["cleanup"]}: {target}')
 

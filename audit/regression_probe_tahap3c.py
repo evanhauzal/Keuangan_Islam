@@ -51,6 +51,7 @@ def probe(service=None):
 
 
 if __name__ == '__main__':
-    output = Path(__file__).with_name('TAHAP3C_REGRESSION_LIVE.json')
+    output = Path(__file__).resolve().parent.parent / 'hasil_uji' / 'audit' / 'TAHAP3C_REGRESSION_LIVE.json'
+    output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(probe(), indent=2, ensure_ascii=False), encoding='utf-8')
     print(output)

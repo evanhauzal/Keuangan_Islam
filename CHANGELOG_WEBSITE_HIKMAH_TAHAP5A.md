@@ -7,6 +7,6 @@
 | `frontend/favicon.svg`, `backend/main.py` | Browser meminta `/favicon.ico` dan mendapat 404 saat membuka aplikasi. Sajikan ikon lokal melalui rute tersebut. |
 | `engine/warisan.py` | Jalur individual tanpa harta bersih mencoba membaca `reasons` yang tidak disediakan oleh `NO_DISTRIBUTABLE_ESTATE`; akibatnya status bisa berubah menjadi `REASONING_ERROR`. Teruskan status dan informasi harta, disertai alasan tanpa nominal penerima. |
 | `tests/e2e/conftest.py`, `tests/e2e/test_website.py`, `tests/e2e/requirements.txt` | Suite pytest + Playwright terpisah dari dependency produksi. Mengisi kontrol browser, memeriksa respons dan hasil DOM, mendeteksi error browser/HTTP, menyimpan screenshot dan log. Fixture keluarga diambil dari tes proyek. |
-| `UAT_MANUAL_HIKMAH.md`, `TEST_REPORT_WEBSITE_HIKMAH_TAHAP5A.md` | Langkah menjalankan ulang, lembar uji pengguna, hasil aktual dan lokasi bukti. |
+| `UAT_MANUAL_HIKMAH.md`, `hasil_uji/TEST_REPORT_WEBSITE_HIKMAH_TAHAP5A.md` | Langkah menjalankan ulang, lembar uji pengguna, hasil aktual dan lokasi bukti. |
 
 Tidak ada perubahan aturan OWL/SWRL, rumus zakat, expected historis F01/F04/F05, maupun algoritme alokasi CSP. `jena/reasoning.rules` diregenerasi dengan translator proyek.

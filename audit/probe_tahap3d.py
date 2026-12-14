@@ -14,6 +14,7 @@ if __name__ == '__main__':
         row['final_status'] = actual['status']
         row['final_reason'] = actual.get('reasons', [])
         row['has_nominal'] = 'pembagian' in actual
-    target = Path(__file__).with_name('TAHAP3D_F_CASES_LIVE.json')
+    target = Path(__file__).resolve().parent.parent / 'hasil_uji' / 'audit' / 'TAHAP3D_F_CASES_LIVE.json'
+    target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding='utf-8')
     print(target)

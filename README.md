@@ -34,7 +34,7 @@ Browser HTML/CSS/JavaScript → FastAPI (`backend/main.py`) → engine warisan/z
 
 File utama: `engine/jena_service.py`, `engine/warisan.py`, `engine/zakat.py`, `engine/csp_solver.py`, `backend/main.py`, `frontend/index.html`, `frontend/warisan.html`, `frontend/zakat-mal.html`, `frontend/zakat-perdagangan.html`, `frontend/style.css`, `frontend/script.js`. `jena/`, `queries/`, `scripts/` dan OWL tetap sumber dan konfigurasi reasoning; `tests/test_csp.py` dan `tests/test_api.py` menambah tes baru tanpa menggantikan suite lama.
 
-Jalankan `python -m unittest discover -s tests -p test_csp.py -v`, `python -m unittest discover -s tests -p test_api.py -v`, `python -m unittest discover -s tests -p test_warisan.py -v`, `python -m unittest discover -s tests -p test_zakat.py -v`, dan `python -u tests/test_reasoning.py` dengan Fuseki aktif. `TEST_REPORT.md` memuat hasil dan durasi aktual. Batas domain, riwayat, radd, ketergantungan ontologi, dan sumber fikih selengkapnya tetap berlaku sebagaimana dijelaskan di bawah.
+Jalankan `python -m unittest discover -s tests -p test_csp.py -v`, `python -m unittest discover -s tests -p test_api.py -v`, `python -m unittest discover -s tests -p test_warisan.py -v`, `python -m unittest discover -s tests -p test_zakat.py -v`, dan `python -u tests/test_reasoning.py` dengan Fuseki aktif. Laporan, log audit, dan bukti browser dikumpulkan di [`hasil_uji/`](hasil_uji/README.md); `hasil_uji/TEST_REPORT.md` memuat hasil dan durasi pengujian historis. Batas domain, riwayat, radd, ketergantungan ontologi, dan sumber fikih selengkapnya tetap berlaku sebagaimana dijelaskan di bawah.
 
 ## Modul zakat: cakupan dan audit
 
@@ -91,7 +91,7 @@ print(calculate_zakat_mal(data))
 
 Cuplikan output aktual: `status=SUCCESS`, `basis_zakat=170000000`, `nisab_rupiah=127500000`, `status_kewajiban=WAJIB_DALAM_CAKUPAN`, `nominal_zakat=4250000`, `aturan_aktif=['AS01', 'ZK01']`. Output lengkap memuat klasifikasi, rincian utang, ayat dan trace. Untuk perdagangan gunakan `jenis_konsultasi='zakat_perdagangan'`, `nama_usaha`, `tanggal_mulai_usaha`, daftar aset tujuan `kas_usaha`, `dijual_kembali`, `piutang_lancar` atau `operasional`, serta `utang` termasuk daftar kosong bila memang tidak ada; contoh lengkap dan jadwal angsuran tersedia pada `tests/test_zakat.py`.
 
-Jalankan tes dengan `python -m unittest discover -s tests -p test_zakat.py -v`, `python -m unittest discover -s tests -p test_warisan.py -v`, dan `python -u tests/test_reasoning.py`. Hasil aktual, keterbatasan dan usulan aturan terdapat pada `TEST_REPORT.md`.
+Jalankan tes dengan `python -m unittest discover -s tests -p test_zakat.py -v`, `python -m unittest discover -s tests -p test_warisan.py -v`, dan `python -u tests/test_reasoning.py`. Hasil aktual, keterbatasan dan usulan aturan terdapat pada `hasil_uji/TEST_REPORT.md`.
 
 Prototipe akademik untuk klasifikasi awal warisan, zakat harta pribadi, dan zakat perdagangan. Aturan fikih dan batas cakupan harus divalidasi pakar; sistem ini bukan fatwa atau perhitungan final.
 
@@ -123,11 +123,11 @@ Atom aktual adalah class, data property, dan built-in (`greaterThan`, `greaterTh
 * `engine/jena_service.py`: koneksi SPARQL dan pembersihan fakta kasus ber-UUID.
 * `engine/warisan.py`: validasi, RDF dan perhitungan waris terbatas berdasarkan inferensi Jena.
 * `tests/test_warisan.py`: unit dan integrasi modul waris.
-* `TEST_REPORT.md`: hasil integrasi dan bukti query aktual.
+* `hasil_uji/TEST_REPORT.md`: hasil integrasi dan bukti query aktual.
 
 ## Hasil pengujian integrasi
 
-Pengujian terbaru terhadap Fuseki Compose menghasilkan **41/41 PASS untuk suite warisan** dan **31/31 PASS regression Jena**. Expected dan actual serta bukti SPARQL dicatat di `TEST_REPORT.md`. Pengujian menggunakan SPARQL Update dan Query pada Fuseki, bukan mesin inferensi Python.
+Pengujian terbaru terhadap Fuseki Compose menghasilkan **41/41 PASS untuk suite warisan** dan **31/31 PASS regression Jena**. Expected dan actual serta bukti SPARQL dicatat di `hasil_uji/TEST_REPORT.md`. Pengujian menggunakan SPARQL Update dan Query pada Fuseki, bukan mesin inferensi Python.
 
 Test runner menampilkan waktu, expected, dan actual untuk setiap kasus; setiap HTTP request memiliki timeout 30 detik. Timeout atau kegagalan komunikasi dicatat sebagai FAIL dan menghasilkan exit code nonzero.
 
@@ -411,7 +411,7 @@ kbr:RaddLayak(?x) ^ kbr:BagianAnakPerempuanDuaPertiga(?x)
 
 #### Matriks cakupan dan rancangan uji — belum dijalankan
 
-Tabel ini menyimpan rancangan audit sebelum implementasi. Expected didasarkan pada kebijakan Sunni klasik dan masih memerlukan validasi pakar. Hasil aktual F01–F08 dalam mode lanjutan ada di `TEST_REPORT.md`. `Sebelum`: semua baris tanpa anak laki-laki `OUT_OF_SCOPE`. `Sesudah`: hanya subset tanpa ahli waris lain, data lengkap, tanpa kondisi khusus, serta input baru; satuan nominal Rp juta.
+Tabel ini menyimpan rancangan audit sebelum implementasi. Expected didasarkan pada kebijakan Sunni klasik dan masih memerlukan validasi pakar. Hasil aktual F01–F08 dalam mode lanjutan ada di `hasil_uji/TEST_REPORT.md`. `Sebelum`: semua baris tanpa anak laki-laki `OUT_OF_SCOPE`. `Sesudah`: hanya subset tanpa ahli waris lain, data lengkap, tanpa kondisi khusus, serta input baru; satuan nominal Rp juta.
 
 | Kasus dan harta bersih | Sesudah usulan | Expected manual dan kondisi |
 | --- | --- | --- |

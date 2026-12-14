@@ -8,6 +8,7 @@ import pytest
 from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
+RESULTS = HERE.parent.parent / 'hasil_uji' / 'browser'
 BASE = os.getenv('HIKMAH_BASE_URL', 'http://127.0.0.1:8765').rstrip('/')
 
 
@@ -41,11 +42,11 @@ def page(browser, request):
     p.on('response', response)
     yield p
     name = request.node.name.replace('[', '-').replace(']', '')
-    shots = HERE / 'screenshots'
-    shots.mkdir(exist_ok=True)
+    shots = RESULTS / 'screenshots'
+    shots.mkdir(parents=True, exist_ok=True)
     try:
         p.screenshot(path=shots / (name + '.png'), timeout=10000)
-        with (HERE / 'network.jsonl').open('a', encoding='utf-8') as f:
+        with (RESULTS / 'network.jsonl').open('a', encoding='utf-8') as f:
             print(json.dumps({'case': name, 'viewport': p.viewport_size, 'posts': calls,
                               'browser_errors': errors}, ensure_ascii=False), file=f)
     finally:

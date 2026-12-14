@@ -15,7 +15,7 @@
 | Kakek dan nenek | Tidak digeneralisasi. Final nenek hanya berlaku pada pola Tahap 3E; kakek dan kombinasi lain tetap kandidat/review. |
 | Paman, keponakan, dan kerabat jauh | Belum dimodelkan; harus memakai `ada_ahli_waris_lain=true` dan menghasilkan `OUT_OF_SCOPE`. |
 
-Dasar perbedaan kebijakan F01/F04/F05 tetap dicatat di `audit/LEGAL_POLICY_DECISIONS_TAHAP3D.md`; keberadaan class kandidat atau marker review bukan hak final.
+Dasar perbedaan kebijakan F01/F04/F05 tetap dicatat di `hasil_uji/audit/LEGAL_POLICY_DECISIONS_TAHAP3D.md`; keberadaan class kandidat atau marker review bukan hak final.
 
 ## 2. Batas format input dan premis tertutup
 
@@ -68,4 +68,4 @@ Sebuah pola baru hanya boleh menjadi `SUCCESS` jika:
 5. translator 100%, OWL 2 DL profile, serta pemeriksaan konsistensi yang jujur dijalankan ulang;
 6. kasus di luar pola tetap fail-closed tanpa `pembagian` atau nominal.
 
-Rujukan hasil aktual: `TEST_REPORT_HIKMAH_TAHAP4.md`, `audit/TAHAP4_TRANSLATOR_LOG.txt`, `audit/TAHAP4_REASONING_LOG.txt`, `audit/TAHAP4_FINAL_SUITE.txt`, `audit/TAHAP4_FULL_PROFILE.txt`, dan `audit/TAHAP4_OWL_ONLY_CHECK.txt`.
+Rujukan hasil aktual: `TEST_REPORT_HIKMAH_TAHAP4.md`, `hasil_uji/audit/TAHAP4_TRANSLATOR_LOG.txt`, `hasil_uji/audit/TAHAP4_REASONING_LOG.txt`, `hasil_uji/audit/TAHAP4_FINAL_SUITE.txt`, `hasil_uji/audit/TAHAP4_FULL_PROFILE.txt`, dan `hasil_uji/audit/TAHAP4_OWL_ONLY_CHECK.txt`.

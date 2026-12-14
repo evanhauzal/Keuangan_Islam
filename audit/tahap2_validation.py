@@ -95,11 +95,12 @@ def main():
     for category in a:
         print(category, 'old',len(a[category]),'new',len(b[category]),
               'removed',sorted(a[category]-b[category])[:15])
-    output = ROOT/'audit'/'TAHAP2_DIFF.json'
+    output = ROOT/'hasil_uji'/'audit'/'TAHAP2_DIFF.json'
+    output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps({k:{'old':len(a[k]),'new':len(b[k]),
                                   'removed':sorted(a[k]-b[k]),'added':sorted(b[k]-a[k])}
                                   for k in a},indent=2,ensure_ascii=False),encoding='utf-8')
-    (ROOT/'audit'/'TAHAP2_RULE_AUDIT.md').write_text(rule_audit(new),encoding='utf-8')
+    (output.parent/'TAHAP2_RULE_AUDIT.md').write_text(rule_audit(new),encoding='utf-8')
     if a['swrl']-b['swrl']:
         raise ValueError('Legacy SWRL labels disappeared')
     jar = Path.home()/'AppData/Local/Temp/opencode/robot-1.9.8.jar'
@@ -114,14 +115,14 @@ def main():
         result = subprocess.run(['java','-jar',str(jar),'validate-profile','--input',str(source),
                                  '--profile','DL','--output',str(report)],capture_output=True,text=True,timeout=120)
         text = report.read_text(encoding='utf-8') if report.exists() else result.stdout+'\n'+result.stderr
-        (ROOT/'audit'/'TAHAP2_OWL_ONLY_PROFILE.txt').write_text(text,encoding='utf-8')
-        print('OWL-only ROBOT exit:',result.returncode,'report:',ROOT/'audit'/'TAHAP2_OWL_ONLY_PROFILE.txt')
+        (output.parent/'TAHAP2_OWL_ONLY_PROFILE.txt').write_text(text,encoding='utf-8')
+        print('OWL-only ROBOT exit:',result.returncode,'report:',output.parent/'TAHAP2_OWL_ONLY_PROFILE.txt')
         if result.returncode == 0:
             inferred = Path(directory)/'inferred.owl'
             reason = subprocess.run(['java','-jar',str(jar),'reason','--reasoner','HermiT',
                                      '--input',str(source),'--output',str(inferred)],
                                     capture_output=True,text=True,timeout=120)
-            (ROOT/'audit'/'TAHAP2_OWL_ONLY_CONSISTENCY.txt').write_text(
+            (output.parent/'TAHAP2_OWL_ONLY_CONSISTENCY.txt').write_text(
                 f'exit={reason.returncode}\n{reason.stdout}\n{reason.stderr}',encoding='utf-8')
             print('OWL-only HermiT exit:',reason.returncode)
 

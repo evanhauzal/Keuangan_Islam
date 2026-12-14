@@ -1,6 +1,6 @@
 # Cakupan faraid Tahap 3D — hasil aktual, bukan fatwa
 
-Status **FINAL terbatas** mensyaratkan keluarga inti lengkap, tidak ada kerabat luar cakupan/penghalang yang tidak diverifikasi, kesimpulan Jena dan metadata bagian valid, serta kebijakan KHI yang didukung. **KANDIDAT** tidak menghasilkan nominal. Semua 81 SWRL diterjemahkan; cuma satu baru (WR52) dan **tidak** memfinalkan hak. Bukti pengujian: `TEST_REPORT_WARISAN_TAHAP3D.md`, `audit/TAHAP3D_F_CASES_LIVE.json`.
+Status **FINAL terbatas** mensyaratkan keluarga inti lengkap, tidak ada kerabat luar cakupan/penghalang yang tidak diverifikasi, kesimpulan Jena dan metadata bagian valid, serta kebijakan KHI yang didukung. **KANDIDAT** tidak menghasilkan nominal. Semua 81 SWRL diterjemahkan; cuma satu baru (WR52) dan **tidak** memfinalkan hak. Bukti pengujian: `TEST_REPORT_WARISAN_TAHAP3D.md`, `hasil_uji/audit/TAHAP3D_F_CASES_LIVE.json`.
 
 | Kelompok | Aturan/kelayakan live | Nominal/status & sumber |
 |---|---|---|

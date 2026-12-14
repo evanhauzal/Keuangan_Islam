@@ -2,7 +2,7 @@
 
 ## 1. Struktur Formulir Setelah Penggabungan
 
-Halaman [frontend/warisan.html](frontend/warisan.html) kini hanya menampilkan **satu formulir terpadu** (`#warisan-form` di `#warisan-app`, dikelola oleh [frontend/warisan-individual.js](frontend/warisan-individual.js)) tanpa formulir agregat terpisah dan tanpa pilihan mode *Ringkas vs Per Orang*:
+Halaman [frontend/warisan.html](../frontend/warisan.html) kini hanya menampilkan **satu formulir terpadu** (`#warisan-form` di `#warisan-app`, dikelola oleh [frontend/warisan-individual.js](../frontend/warisan-individual.js)) tanpa formulir agregat terpisah dan tanpa pilihan mode *Ringkas vs Per Orang*:
 
 1. **Bagian 1 — Data Pewaris & Harta:** jenis kelamin pewaris, tanggal perhitungan opsional, sumber nilai harta yang saling eksklusif (*Rincian aset* vs *Total harta sederhana*), chip tambah aset cepat (`+ Rumah`, `+ Mobil`, `+ Uang`, `+ Emas`, `+ Piutang`), tombol `+ Tambah Aset`, daftar utang (`+ Tambah Utang`), biaya pengurusan jenazah, wasiat/kewajiban sah lain, verifikasi kepemilikan/harta bersama/wasiat/pemeriksaan kewajiban (3 status eksplisit), serta ringkasan otomatis perkiraan harta bersih.
 2. **Bagian 2 & 3 — Daftar Ahli Waris & Detail Individual:** input cepat berbasis hubungan keluarga + jumlah + `+ Tambahkan` yang menghasilkan ID otomatis unik & stabil (`p1`, `p2`, ...), proteksi batas domain (mis. ayah/ibu maksimal 1, konsistensi pasangan dengan jenis kelamin pewaris), dan panel detail kontekstual per individu (termasuk dropdown *"Anak dari siapa cucu ini?"* beserta status hidup orang tua penghubung).
@@ -16,10 +16,10 @@ Halaman [frontend/warisan.html](frontend/warisan.html) kini hanya menampilkan **
 
 Pengujian dijalankan terhadap server FastAPI/Uvicorn lokal (`http://127.0.0.1:8766`) yang terhubung langsung ke Fuseki 5.1.0 (`http://127.0.0.1:3032/hikmah`) menggunakan Microsoft Edge Chromium (`HIKMAH_BROWSER_CHANNEL=msedge`), tanpa mock API atau intersepsi route:
 
-- Perintah: `python -m pytest tests/e2e -v --tb=short --junitxml=audit/TAHAP5D_BROWSER.xml`
+- Perintah: `python -m pytest tests/e2e -v --tb=short --junitxml=hasil_uji/audit/TAHAP5D_BROWSER.xml`
 - Hasil aktual: **31 passed, 0 failed, 0 skipped** dalam **53,49 detik**.
-- Catatan jaringan & browser ([tests/e2e/network.jsonl](tests/e2e/network.jsonl)): **31/31 skenario memiliki `browser_errors: []`** (0 JS exception, 0 console error, 0 request gagal, 0 HTTP ≥ 400).
-- Bukti XML: [audit/TAHAP5D_BROWSER.xml](audit/TAHAP5D_BROWSER.xml) dan 31 tangkapan layar di `tests/e2e/screenshots/`.
+- Catatan jaringan & browser ([hasil_uji/browser/network.jsonl](browser/network.jsonl)): **31/31 skenario memiliki `browser_errors: []`** (0 JS exception, 0 console error, 0 request gagal, 0 HTTP ≥ 400).
+- Bukti XML: [audit/TAHAP5D_BROWSER.xml](audit/TAHAP5D_BROWSER.xml) dan 31 tangkapan layar di `hasil_uji/browser/screenshots/`.
 
 | Kelompok Uji | Skenario | Hasil |
 |---|---|---|

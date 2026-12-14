@@ -12,7 +12,7 @@ Migrasi idempoten `scripts/extend_tahap5c_radd.py` menambahkan tepat **lima SWRL
 
 ## Bukti reasoning nyata
 
-`python -m audit.probe_tahap5c` menjalankan query SPARQL di Jena dan menyimpan hasilnya di [`audit/TAHAP5C_LIVE_SPARQL.json`](audit/TAHAP5C_LIVE_SPARQL.json); sumber query ada di [`audit/probe_tahap5c.py`](audit/probe_tahap5c.py). Dari kasus F05 dengan profil eksplisit, Jena menghasilkan fakta berikut (prefix `k:` = `http://kbr.quran.expert/ontology#`; `?kasus` = UUID sementara):
+`python -m audit.probe_tahap5c` menjalankan query SPARQL di Jena dan menyimpan hasilnya di [`audit/TAHAP5C_LIVE_SPARQL.json`](audit/TAHAP5C_LIVE_SPARQL.json); sumber query ada di [`audit/probe_tahap5c.py`](../audit/probe_tahap5c.py). Dari kasus F05 dengan profil eksplisit, Jena menghasilkan fakta berikut (prefix `k:` = `http://kbr.quran.expert/ontology#`; `?kasus` = UUID sementara):
 
 ```turtle
 ?kasus a k:BagianIstriSeperdelapan, k:BagianAnakPerempuanTunggal,
@@ -50,7 +50,7 @@ Tanpa profil / KHI F05, tanpa premis jumlah saudara, tanpa verifikasi nenek/sils
 | `python tests/test_reasoning.py` | **31/31 PASS** (live); [`audit/TAHAP5C_REASONING.txt`](audit/TAHAP5C_REASONING.txt). |
 | `python -m unittest tests.test_tahap3d tests.test_tahap3e tests.test_tahap4 tests.test_tahap5c -q` | **23/23 PASS** (live), termasuk 5 metode Tahap 5C dengan banyak subkasus. |
 | `python -m unittest discover -s tests -p "test_*.py" -q` | **145 metode: 139 OK, 6 FAIL historis, 1 SKIP tingkat `setUpClass`**; [`audit/TAHAP5C_PYTHON.txt`](audit/TAHAP5C_PYTHON.txt). Perintah exit 1: **bukan** suite PASS. Enam kegagalan masih ekspektasi lama KHI F01/F04/F05 dan turunannya; tidak ada kegagalan baru. |
-| `python -m pytest tests/e2e -q` (browser Edge, server 8766) | **35 PASS, 0 FAIL, 0 SKIP** termasuk skenario F05 jumhur desktop/mobile dan F05 KHI tetap review. [`audit/TAHAP5C_ALL_BROWSER.txt`](audit/TAHAP5C_ALL_BROWSER.txt), screenshot `tests/e2e/screenshots/test_jumhur_f05_browser.png` / `test_jumhur_f05_mobile_browser.png`. |
+| `python -m pytest tests/e2e -q` (browser Edge, server 8766) | **35 PASS, 0 FAIL, 0 SKIP** termasuk skenario F05 jumhur desktop/mobile dan F05 KHI tetap review. [`audit/TAHAP5C_ALL_BROWSER.txt`](audit/TAHAP5C_ALL_BROWSER.txt), screenshot `hasil_uji/browser/screenshots/test_jumhur_f05_browser.png` / `test_jumhur_f05_mobile_browser.png`. |
 | ROBOT 1.9.11 `validate-profile --profile DL` | **PASS:** [`audit/TAHAP5C_FULL_PROFILE.txt`](audit/TAHAP5C_FULL_PROFILE.txt). |
 | HermiT dengan semua SWRL dikecualikan | **OWL-only konsisten**, `EXCLUDED_SWRL=104`, `UNSATISFIABLE_NAMED_CLASSES=0`; [`audit/TAHAP5C_OWL_ONLY.txt`](audit/TAHAP5C_OWL_ONLY.txt). **Tidak membuktikan konsistensi OWL+SWRL.** |
 

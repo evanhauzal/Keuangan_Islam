@@ -56,7 +56,9 @@ def main():
                 raise RuntimeError('OWLAPI still cannot load SWRL: '+run.stderr[:600])
             print('Full source profile exit:',run.returncode)
             if report.exists():
-                (ROOT/'audit'/'TAHAP2_FULL_PROFILE.txt').write_text(report.read_text(encoding='utf-8'),encoding='utf-8')
+                output = ROOT/'hasil_uji'/'audit'/'TAHAP2_FULL_PROFILE.txt'
+                output.parent.mkdir(parents=True, exist_ok=True)
+                output.write_text(report.read_text(encoding='utf-8'),encoding='utf-8')
         SOURCE.write_bytes(temp.read_bytes())
     print('Cloned shared atom references:',changed,'(of',sum(n>1 for n in counts.values()),'shared atom nodes)')
 
