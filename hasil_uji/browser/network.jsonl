@@ -204,3 +204,70 @@
 {"case": "test_money_only_nisab_guide", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
 {"case": "test_money_only_nisab_guide_mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
 {"case": "test_ownership_after_combined_history_refuses_nominal", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_jumhur_f05_browser", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_jumhur_f05_mobile_browser", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_khi_f05_still_review_browser", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_missing_premise_jumhur_review_browser", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_unified_form_structure_quick_add_and_stable_ids", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_grandchild_parent_linking_and_review", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-A", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-B", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-C", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-D1", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-D2", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-A-mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-F01", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_final-SIBLING_ONLY", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_only_grandchild_receives_final_nominal_and_parent_remains_recorded", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_grandchild_blocked_by_living_father_returns_success", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-F04-NEEDS_EXPERT_REVIEW", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-F05-NEEDS_EXPERT_REVIEW", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-count-INFERENCE_CONFLICT", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-deceased-NEEDS_EXPERT_REVIEW", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-unknown-INCOMPLETE_DATA", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-outside-OUT_OF_SCOPE", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-policy-NEEDS_EXPERT_REVIEW", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-empty-estate-NO_DISTRIBUTABLE_ESTATE", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_no_academic_simulation_policy", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_validation-empty", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_validation-negative-asset", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_validation-text-asset", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_validation-duplicate-asset", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_csp-desktop", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}, {"url": "/api/csp/distribusi-aset", "http": 200}], "browser_errors": []}
+{"case": "test_csp-mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/warisan", "http": 200}, {"url": "/api/csp/distribusi-aset", "http": 200}], "browser_errors": []}
+{"case": "test_csp_with_debt_and_invalidate_final", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}, {"url": "/api/csp/distribusi-aset", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-mal", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-mal-mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-trade", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-perdagangan", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-trade-mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/zakat-perdagangan", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-below", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-mal-invalid", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_zakat-trade-invalid", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-perdagangan", "http": 200}], "browser_errors": []}
+{"case": "test_money_only_nisab_guide", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_money_only_nisab_guide_mobile", "viewport": {"width": 390, "height": 844}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_ownership_after_combined_history_refuses_nominal", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_grandchild_blocked_by_living_father_returns_success", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_nonfinal-outside-OUT_OF_SCOPE", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/warisan", "http": 200}], "browser_errors": []}
+{"case": "test_money_only_nisab_guide", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_money_only_nisab_guide_mobile", "viewport": {"width": 390, "height": 844}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_ownership_after_combined_history_refuses_nominal", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_live_quote_shown_and_browser_does_not_send_price_or_source", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-mal", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-mal-mobile", "viewport": {"width": 390, "height": 844}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-trade", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-perdagangan.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-trade-mobile", "viewport": {"width": 390, "height": 844}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-perdagangan.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-below", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-mal-invalid", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-mal.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_zakat-trade-invalid", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": ["http://127.0.0.1:8765/zakat-perdagangan.html: net::ERR_CONNECTION_REFUSED"]}
+{"case": "test_real_quote_preview_and_refresh-zakat-mal", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_real_quote_preview_and_refresh-zakat-perdagangan", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_real_quote_preview_and_refresh-zakat-mal", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_real_quote_preview_and_refresh-zakat-perdagangan", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_real_quote_preview_and_refresh-zakat-mal", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_real_quote_preview_and_refresh-zakat-perdagangan", "viewport": {"width": 1280, "height": 900}, "posts": [], "browser_errors": []}
+{"case": "test_confirmed_period_is_sent_without_preview_button", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}, {"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_confirmed_period_is_sent_without_preview_button", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}, {"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_confirmed_period_is_sent_without_preview_button", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}, {"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_historical_yahoo_suggestion_never_silently_certifies_haul", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_confirmed_period_is_sent_without_preview_button", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}, {"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}
+{"case": "test_historical_yahoo_suggestion_never_silently_certifies_haul", "viewport": {"width": 1280, "height": 900}, "posts": [{"url": "/api/zakat-mal", "http": 200}], "browser_errors": []}

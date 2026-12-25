@@ -130,8 +130,9 @@ class LiveTahap3E(unittest.TestCase):
         result=calculate_inheritance(data,self.service)
         self.assertNotEqual(result['status'],'SUCCESS',result)
 
-    def test_single_siblings_and_seayah_ashabah_stay_candidate(self):
-        # WR27/29/32/33/31/35/36/37 are classifications, not global final rights.
+    def test_single_siblings_and_seayah_ashabah_have_closed_final_decisions(self):
+        # WR27/29/32/33/31/35 alone are classifications; WR63 is a closed
+        # final decision only when every other category is verified absent.
         for relations,expected in (
             (['saudara_seibu_perempuan'], 'BagianSaudaraSeibuTunggal'),
             (['saudara_kandung_perempuan'], 'BagianSaudaraKandungPerempuanSetengah'),
@@ -158,9 +159,13 @@ class LiveTahap3E(unittest.TestCase):
                 if 'nenek_dari_ibu' not in relations:
                     f.update(jumlahNenekPenerimaLayak=0,kondisiNenekSudahDiverifikasi=True)
                 result=calculate_inheritance(data,self.service)
-                self.assertNotEqual(result['status'],'SUCCESS',result)
-                self.assertNotIn('pembagian',result)
+                self.assertEqual(result['status'],'SUCCESS',result)
+                self.assertEqual(sum(p['nominal'] for p in result['pembagian_individual']),120)
                 self.assertTrue(any(expected in p['kelas_inferensi'] for p in result['kandidat']),result)
+                f['kondisiNenekSudahDiverifikasi']=False
+                rejected=calculate_inheritance(data,self.service)
+                self.assertNotEqual(rejected['status'],'SUCCESS',rejected)
+                self.assertNotIn('pembagian',rejected)
 
     def test_missing_decisions_and_conflicting_metadata_fail_closed(self):
         class Hide(JenaService):

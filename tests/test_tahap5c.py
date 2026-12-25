@@ -31,7 +31,7 @@ class JumhurRadd(unittest.TestCase):
     def test_rule_inventory_and_idempotent_migration_contract(self):
         ontology = Graph().parse(Path(__file__).resolve().parent.parent / 'HIKMAH_SROIQD_Warisan_Tahap2.owl')
         swrl = URIRef('http://www.w3.org/2003/11/swrl#Imp')
-        self.assertEqual(len(set(ontology.subjects(RDF.type, swrl))), 104)
+        self.assertEqual(len(set(ontology.subjects(RDF.type, swrl))), 146)
         self.assertEqual(ontology.value(K.RaddKHI193TanpaPasangan, K.profilKeputusanRadd), Literal('KHI_REVIEW'))
 
     def test_jena_proves_fixed_exclusion_and_pool(self):

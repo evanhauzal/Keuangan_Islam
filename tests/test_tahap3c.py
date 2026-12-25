@@ -71,7 +71,7 @@ class LiveKhi3C(unittest.TestCase):
                 self.assertEqual(sum(p['nominal'] for p in result['pembagian_individual']), 120)
 
     def test_partner_radd_father_with_daughter_and_no_spouse_policy(self):
-        for relatives in (['istri','anak_perempuan'], ['ayah','anak_perempuan'], ['ayah','ibu']):
+        for relatives in (['istri','anak_perempuan'], ['ayah','anak_perempuan']):
             with self.subTest(relatives=relatives):
                 result = calculate_inheritance(core_case(relatives), self.service)
                 self.assertEqual(result['status'], 'NEEDS_EXPERT_REVIEW', result)

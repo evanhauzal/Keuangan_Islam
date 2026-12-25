@@ -485,7 +485,7 @@ def adjudicate_kb_decisions(case_decisions, relative_decisions, expected_count,
     prefix = case_uri + ':kerabat:' if case_uri else None
     by_uri = {prefix + p['id']: p for p in active} if prefix else {}
     groups, weighted, singles, blocked = {}, [], [], {}
-    covered_ids = set()
+    covered_ids, blocked_ids = set(), set()
     member_groups = {}
 
     def members_for(decision):
@@ -551,12 +551,32 @@ def adjudicate_kb_decisions(case_decisions, relative_decisions, expected_count,
             singles.append(decision)
             merge_group(decision, None)
         elif decision['kind'] == 'BLOCKED':
+            # A case-level aggregate without a recipient role cannot establish
+            # which particular relative is blocked. Keep it for aggregate
+            # consultations, but never use it as individual-level proof.
+            if people is not None and 'relative' not in decision and not decision.get('role'):
+                continue
+            members = members_for(decision)
+            if people is not None:
+                if 'relative' in decision and not decision.get('roles'):
+                    raise WarisanError('INSUFFICIENT_KNOWLEDGE', 'Keputusan hijab individual tidak menyebut peran kerabat.')
+                if decision['group'] in groups:
+                    raise WarisanError('INFERENCE_CONFLICT', 'Kelompok penerima juga diputus terhalang.')
             group = blocked.setdefault(decision['group'], {
                 'ahli_waris': decision.get('label') or decision['group'],
-                'jumlah': decision['count'], 'nominal': 0, 'aturan_set': set(),
+                'jumlah': 0 if people is not None else decision['count'],
+                'nominal': 0, 'aturan_set': set(), 'ids': [],
             })
-            if group['jumlah'] != decision['count']:
+            if people is None and group['jumlah'] != decision['count']:
                 raise WarisanError('INFERENCE_CONFLICT', 'Jumlah kelompok terhalang bertentangan.')
+            if people is not None:
+                for member in members:
+                    if member['id'] in blocked_ids and member['id'] not in group['ids']:
+                        raise WarisanError('INFERENCE_CONFLICT', 'Satu ID terhalang oleh keputusan kelompok yang bertentangan.')
+                    if member['id'] not in group['ids']:
+                        group['ids'].append(member['id'])
+                        blocked_ids.add(member['id'])
+                group['jumlah'] = len(group['ids'])
             group['aturan_set'].add(decision['code'])
 
     ordinary_total = sum((g['bagian'] for g in groups.values() if g['bagian'] is not None), Fraction())
@@ -566,11 +586,16 @@ def adjudicate_kb_decisions(case_decisions, relative_decisions, expected_count,
     for decision in remainder_fractions:
         merge_group(decision, (1 - ordinary_total) * decision['fraction'])
 
-    # Every recorded active relative must be covered by an entitlement decision.
-    # Aggregate input uses a factual count; BLOCKED decisions cover zero-share heirs.
+    # Every recorded active relative needs an entitlement or a proven final
+    # BLOCKED decision. A classification marker alone does not cover an ID.
     if people is not None:
-        if covered_ids != {p['id'] for p in active}:
-            raise WarisanError('NEEDS_EXPERT_REVIEW', 'KB belum memberi keputusan final untuk setiap kerabat aktif.')
+        if covered_ids & blocked_ids:
+            raise WarisanError('INFERENCE_CONFLICT', 'Satu ID menerima hak dan keputusan terhalang sekaligus.')
+        missing_ids = {p['id'] for p in active} - covered_ids - blocked_ids
+        if missing_ids:
+            raise WarisanError('NEEDS_EXPERT_REVIEW',
+                               'KB belum memberi keputusan hak atau hijab final bagi ID: ' +
+                               ', '.join(sorted(missing_ids)) + '.')
     else:
         covered_groups = {d['group']: d['count'] for d in case_decisions
                           if d['kind'] in entitlement_kinds | {'BLOCKED'}}
@@ -669,7 +694,24 @@ def resolve_final_individual_decisions(data, service, case_uri, case_rows, facts
     people = data['ahli_waris']
     if any(not p['hidup_saat_pewaris_wafat'] or not p['hubungan_keluarga_terverifikasi'] or
            p['penghalang_waris'] for p in people):
-        return None
+        # The only supported deceased roster node is the verified intermediary
+        # required by the KB's closed, sole-grandchild replacement rule. Keep
+        # that parent in the factual roster, but never allocate a share to them.
+        markers = {r.get('class') for r in case_rows}
+        grandchild_cases = {KBR + 'KasusCucuLakiLakiPenggantiTunggalKHI',
+                            KBR + 'KasusCucuPerempuanPenggantiTunggalKHI'}
+        active = [p for p in people if p['hidup_saat_pewaris_wafat'] and
+                  p['hubungan_keluarga_terverifikasi'] and not p['penghalang_waris']]
+        if (not markers & grandchild_cases or len(people) != 2 or len(active) != 1 or
+                active[0]['hubungan'] not in ('cucu_laki_laki_garis_putra',
+                                              'cucu_perempuan_garis_putra')):
+            return None
+        parent = next((p for p in people if p['id'] == active[0].get('melalui_anak_id')), None)
+        if (not parent or parent['hubungan'] != 'anak_laki_laki' or
+                parent['hidup_saat_pewaris_wafat'] or not parent['hubungan_keluarga_terverifikasi'] or
+                parent['penghalang_waris']):
+            return None
+        people = active
     verify_snapshot(service, case_uri, facts)
     inferred = {r.get('class') for r in case_rows}
     policy = data.get('kebijakan_hukum', 'KHI_REVIEW')
@@ -749,7 +791,7 @@ def resolve_final_individual_decisions(data, service, case_uri, case_rows, facts
 
 
 def calculate_individual_inheritance(data, service):
-    """Classification is not a legal entitlement; never return nominal here."""
+    """Classify relatives and return nominal only for complete final KB decisions."""
     case_uri = 'urn:hikmah:case:' + uuid.uuid4().hex
     inserted = False
     result = None
@@ -788,8 +830,13 @@ def calculate_individual_inheritance(data, service):
                                            for p in data['ahli_waris']) and not set(CORE_REQUIRED) <= set(data.get('fakta_kasus', {})) else
                   'TERHALANG' if all(p['status_data'] == 'TERHALANG' for p in candidates) else
                   'NEEDS_EXPERT_REVIEW')
+        review_reason = ('Terdapat ahli waris lain di luar daftar hubungan yang didukung sistem (ada_ahli_waris_lain = Ya).'
+                         if status == 'OUT_OF_SCOPE' else
+                         'Profil pemeriksaan ahli yang dipilih belum memiliki keputusan pembagian final; klasifikasi kerabat bukan nominal.'
+                         if data.get('kebijakan_hukum') in ('KHI_PASAL185_REVIEW', 'SUNNI_KLASIK_REVIEW') else
+                         'KB belum membuktikan keputusan final untuk semua kerabat dan seluruh sisa harta. Lihat klasifikasi per ID; nominal belum tersedia.')
         result = {'status': status, **estate,
-                  'reasons': ['Inferensi per individual belum membuktikan bagian final, prioritas hijab, residu, dan kebijakan hukum. Tidak ada nominal dibagikan.'],
+                   'reasons': [review_reason],
                   'kebijakan_hukum': data.get('kebijakan_hukum', 'KHI_REVIEW'),
                   'kandidat': candidates,
                   'penanda_kasus': sorted({r['class'][len(KBR):] for r in case_rows if r.get('class', '').startswith(KBR)}),
@@ -814,7 +861,11 @@ def calculate_individual_inheritance(data, service):
     except JenaConnectionError as exc:
         result = {'status': 'CONNECTION_ERROR', 'reasons': [str(exc)]}
     except (WarisanError, JenaError) as exc:
-        result = {'status': getattr(exc, 'status', 'REASONING_ERROR'), 'reasons': [str(exc)]}
+        status = getattr(exc, 'status', 'REASONING_ERROR')
+        if status == 'NEEDS_EXPERT_REVIEW' and result and result.get('status') == status:
+            result['reasons'] = [str(exc)]
+        else:
+            result = {'status': status, 'reasons': [str(exc)]}
     except Exception as exc:
         result = {'status': 'REASONING_ERROR', 'reasons': [str(exc)]}
     finally:

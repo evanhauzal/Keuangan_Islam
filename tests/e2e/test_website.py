@@ -91,7 +91,12 @@ def fill_unified_warisan(page, data, *, use_simple_estate=True, omit_facts=(), d
 
     control(f, 'ada_ahli_waris_lain', data['ada_ahli_waris_lain'])
     control(f, 'ada_sengketa_atau_kondisi_khusus', data['ada_sengketa_atau_kondisi_khusus'])
-    for flag in ('faktaSilsilahLengkap', 'ayahHidup', 'ibuHidup', 'kakekDariAyahHidup'):
+    if facts.get('kondisiGenerasiCucuTerverifikasi') is True:
+        details = f.locator('#extra-verification-details')
+        if details.get_attribute('open') is None:
+            details.locator('summary').click()
+    for flag in ('faktaSilsilahLengkap', 'ayahHidup', 'ibuHidup', 'kakekDariAyahHidup',
+                 'kondisiGenerasiCucuTerverifikasi'):
         if flag in facts and flag not in omit_facts:
             control(f, flag, facts[flag])
 
@@ -215,9 +220,18 @@ def test_grandchild_parent_linking_and_review(page):
     expect(page.locator('#solve')).to_have_count(0)
 
 
-@pytest.mark.parametrize('case', ['A', 'B', 'C', 'D1', 'D2', 'A-mobile'])
+@pytest.mark.parametrize('case', ['A', 'B', 'C', 'D1', 'D2', 'A-mobile', 'F01', 'SIBLING_ONLY'])
 def test_final(page, case):
-    if case.startswith('A'):
+    if case == 'SIBLING_ONLY':
+        from tests.test_siblings_only_khi import sibling_case
+        d = sibling_case(['saudara_kandung_laki_laki'])
+        values, shares = [120], ['1']
+    elif case == 'F01':
+        d = core_case(['ayah', 'ibu'])
+        d['fakta_kasus'].update(jumlahNenekPenerimaLayak=0,
+                                kondisiNenekSudahDiverifikasi=True)
+        values, shares = [60, 60], ['1/2', '1/2']
+    elif case.startswith('A'):
         d = core_case(['istri', 'anak_laki_laki'])
         values, shares = [15, 105], ['1/8', '7/8']
     elif case in ('B', 'C'):
@@ -244,8 +258,34 @@ def test_final(page, case):
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
 
 
+def test_only_grandchild_receives_final_nominal_and_parent_remains_recorded(page):
+    from tests.test_only_grandchild_khi import only_grandchild
+    d = only_grandchild()
+    d['ahli_waris'] = [d['ahli_waris'][1], d['ahli_waris'][0]]
+    result, _, out, id_map = fill_unified_warisan(page, d, use_simple_estate=True)
+    assert result['status'] == 'SUCCESS', result
+    assert result['pembagian_individual'][0]['id'] == id_map['p0']
+    assert result['pembagian_individual'][0]['nominal'] == 120_000_000
+    assert result['kandidat'][0]['status_data'] == 'WAFAT_SEBELUM_PEWARIS'
+    expect(out).to_contain_text('Rp 120.000.000')
+    expect(out.locator('tr').filter(has_text=id_map['p1'])).to_contain_text('Wafat sebelum pewaris')
+
+
+def test_grandchild_blocked_by_living_father_returns_success(page):
+    from tests.test_grandchild_blocked_by_son import son_and_grandchildren
+    d = son_and_grandchildren(('anak_laki_laki',), ('cucu_laki_laki_garis_putra',))
+    result, _, out, id_map = fill_unified_warisan(page, d, use_simple_estate=True)
+    assert result['status'] == 'SUCCESS', result
+    assert result['pembagian_individual'][0]['id'] == id_map['p0']
+    assert result['pembagian_individual'][0]['nominal'] == 120_000_000
+    assert result['ahli_waris_terhalang'][0]['ids'] == [id_map['gc0']]
+    assert result['ahli_waris_terhalang'][0]['nominal'] == 0
+    expect(out).to_contain_text('Anggota Keluarga Terhalang')
+    expect(out.locator('tr').filter(has_text=id_map['gc0'])).to_contain_text('Rp 0')
+
+
 @pytest.mark.parametrize('case,status', [
-    ('F01', 'NEEDS_EXPERT_REVIEW'), ('F04', 'NEEDS_EXPERT_REVIEW'), ('F05', 'NEEDS_EXPERT_REVIEW'),
+    ('F04', 'NEEDS_EXPERT_REVIEW'), ('F05', 'NEEDS_EXPERT_REVIEW'),
     ('count', 'INFERENCE_CONFLICT'), ('deceased', 'NEEDS_EXPERT_REVIEW'), ('unknown', 'INCOMPLETE_DATA'),
     ('outside', 'OUT_OF_SCOPE'), ('policy', 'NEEDS_EXPERT_REVIEW'), ('empty-estate', 'NO_DISTRIBUTABLE_ESTATE')])
 def test_nonfinal(page, case, status):
@@ -277,10 +317,16 @@ def test_nonfinal(page, case, status):
         expect(out).to_contain_text('Tidak ada pembagian final')
     expect(out).not_to_contain_text('Rp ')
     expect(page.locator('#solve')).to_have_count(0)
-    if case in ('F01', 'count', 'unknown', 'outside'):
+    if case in ('count', 'unknown', 'outside'):
         res = page.request.post('/api/csp/distribusi-aset', data={'warisan': d, 'residual':
             {'kewajiban_selesai': True, 'aset': d['aset']}})
         assert res.ok and res.json()['status'] == status and 'alokasi' not in res.json()
+
+
+def test_no_academic_simulation_policy(page):
+    open_page(page, 'warisan')
+    assert 'SIMULASI_AKADEMIK' not in page.locator('#kebijakan_hukum').locator('option').evaluate_all(
+        'options => options.map(option => option.value)')
 
 
 @pytest.mark.parametrize('case', ['empty', 'negative-asset', 'text-asset', 'duplicate-asset'])
@@ -377,7 +423,7 @@ def test_zakat(page, case):
         control(f, 'history_min', 127499999)
         f.locator('#period').click()
     if case.endswith('invalid'):
-        control(f, 'price', '-1')
+        control(f.locator('.asset').first, 'nilai_rupiah', '-1')
     r, sent = submit(page, f.locator('[type=submit]'), path)
     out = page.locator('#result')
     expect(out).to_contain_text(r['status'])

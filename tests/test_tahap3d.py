@@ -1,7 +1,8 @@
 """Tahap 3D: live legal-boundary assertions and new verified individual cases.
 
 Expected final arithmetic: KHI 176–180 (children/spouses/parents), KHI 193
-for radd with no spouse. F01/F04/F05 deliberately have no approved policy.
+for radd with no spouse. F01 individual uses the explicitly adopted 177/178/193
+policy; legacy aggregate F01 and F04/F05 remain outside that approved subset.
 """
 import copy
 import unittest

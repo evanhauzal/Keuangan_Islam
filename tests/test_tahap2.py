@@ -37,8 +37,8 @@ class StaticTahap2(unittest.TestCase):
         # Tahap 3C adds three policy guards and two collective grandmother candidates;
         # Tahap 3D adds one review-only KHI 185 marker. None removes prior rules.
         # Tahap 4 adds eleven reusable final-decision rules (WR57-WR60).
-        self.assertEqual(len(rules), 104)
-        self.assertEqual(len(set(names)), 104)
+        self.assertEqual(len(rules), 146)
+        self.assertEqual(len(set(names)), 146)
         self.assertEqual(len([n for n in names if n.startswith('WR32_')]), 1)
         with tempfile.TemporaryDirectory() as directory:
             result = translate(SOURCE, Path(directory) / 'translator-test.rules')

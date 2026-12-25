@@ -43,7 +43,8 @@ Pada **formulir pertama** halaman warisan, klik **Muat Contoh Kasus** dan **Jala
 | Zakat Mal → Muat Contoh Kasus → hitung | Simpanan Rp170 juta, nisab Rp127,5 juta dan haul terpenuhi, `WAJIB_DALAM_CAKUPAN`, nominal Rp4,25 juta | ___ |
 | Mal: ubah nilai simpanan **dan** minimum basis tetap menjadi `127499999`. Konfirmasi periode, klik **Gunakan periode terverifikasi**, hitung lagi. | Di bawah nisab; `BELUM_DAPAT_DITENTUKAN` dan tidak ada nominal zakat | ___ |
 | Zakat Perdagangan → muat contoh → hitung | Kas + stok + piutang Rp300 juta, pengurang Rp40 juta, basis Rp260 juta, nisab dan haul terpenuhi; Rp6,5 juta | ___ |
-| Kedua halaman: isi harga emas `-1` lalu hitung | Alasan input tidak valid, tidak menampilkan nominal hasil lama | ___ |
+| Kedua halaman, tanpa tombol contoh: buka halaman dan lihat harga acuan otomatis | Harga Rp/gram, sumber Yahoo dan waktu emas/kurs ditampilkan; kolom harga tidak bisa diisi manual | ___ |
+| Putus koneksi Yahoo lalu klik **Perbarui harga** | Harga tidak tersedia ditampilkan, perhitungan riil tidak mengarang nominal; contoh sintetis tetap berlabel demonstrasi | ___ |
 
 ## Melaporkan masalah
 

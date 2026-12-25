@@ -15,7 +15,7 @@ class Tahap4Contract(unittest.TestCase):
         graph = Graph().parse(Path(__file__).resolve().parent.parent / 'HIKMAH_SROIQD_Warisan_Tahap2.owl')
         k = Namespace(KBR)
         swrl = Namespace('http://www.w3.org/2003/11/swrl#')
-        self.assertEqual(len(set(graph.subjects(RDF.type, swrl.Imp))), 104)
+        self.assertEqual(len(set(graph.subjects(RDF.type, swrl.Imp))), 144)
         for cls in (k.BagianIstriSeperdelapan, k.HakFinalResiduAnakLakiLaki4,
                     k.HakFinalSaudaraKandungLakiLaki4, k.HakFinalSaudaraSeayahPerempuan4):
             self.assertEqual(str(graph.value(cls, k.statusKeputusan)), 'FINAL')

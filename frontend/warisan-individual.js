@@ -35,7 +35,7 @@
   ];
 
   const POLICIES = [
-    ['KHI_REVIEW', 'Kompilasi Hukum Islam (KHI) — Cakupan Final Tervalidasi', 'Profil utama yang menghasilkan pembagian final bila seluruh fakta dan aturan KB terpenuhi.'],
+    ['KHI_REVIEW', 'Kompilasi Hukum Islam (KHI) — Kasus yang Tercakup', 'Menghitung nominal untuk susunan yang memiliki kebijakan aplikasi dan aturan KB lengkap; hasilnya bukan putusan pengadilan atas perkara nyata.'],
     ['KHI_PASAL185_REVIEW', 'KHI Pasal 185 (Ahli Waris Pengganti) — Mode Pemeriksaan Ahli', 'Mode pemeriksaan ahli untuk jalur cucu/pengganti; belum menghasilkan nominal pembagian final.'],
     ['SUNNI_KLASIK_REVIEW', 'Fikih Sunni Klasik — Mode Pemeriksaan Ahli', 'Mode pemeriksaan ahli untuk perbandingan mazhab; belum menghasilkan nominal pembagian final.'],
     ['SUNNI_JUMHUR_RADD', 'Radd Jumhur — Pengecualian Pasangan (Cakupan Terbatas)', 'Profil akademik eksplisit untuk radd: pasangan menerima bagian tetap, tambahan sisa hanya bagi penerima nasab yang diputus KB; komposisi lain tetap perlu review.'],
@@ -277,9 +277,9 @@
                 ${threeStateOptions('Ya, daftar sudah lengkap', 'Belum lengkap')}
               </select>
             </label>
-            <label>Apakah ada ahli waris lain di luar daftar hubungan sistem?
+            <label>Apakah ada ahli waris lain di luar daftar di atas (mis. paman, bibi, keponakan)?
               <select name="ada_ahli_waris_lain" id="ada_ahli_waris_lain">
-                ${threeStateOptions('Ya, ada ahli waris lain', 'Tidak ada')}
+                ${threeStateOptions('Ya, ada ahli waris lain di luar daftar', 'Tidak ada (semua sudah di daftar)')}
               </select>
             </label>
             <label>Apakah terdapat sengketa keluarga atau kondisi khusus?
@@ -308,7 +308,7 @@
           <p class="muted">Setiap kategori perlu dikonfirmasi terpisah. Mengubah daftar ahli waris akan mengatur ulang verifikasi kategori terkait menjadi “Belum diketahui”.</p>
           <div id="category-verifications" class="grid"></div>
 
-          <details>
+          <details id="extra-verification-details">
             <summary>Verifikasi tambahan kakek &amp; generasi cucu (opsional)</summary>
             <div class="grid">
               <label>Apakah kondisi kakek sudah diverifikasi menyeluruh?
@@ -526,6 +526,10 @@
   }
 
   function renderHeirs() {
+    const extraDetails = $('#extra-verification-details');
+    if (extraDetails && heirs.some(h => h.hubungan.startsWith('cucu_') || h.hubungan === 'kakek_dari_ayah')) {
+      extraDetails.open = true;
+    }
     const box = $('#heirs-list');
     if (!heirs.length) {
       box.innerHTML = '<p class="muted">Belum ada ahli waris ditambahkan. Pilih hubungan keluarga dan jumlah orang di atas, lalu klik "+ Tambahkan".</p>';
@@ -1174,6 +1178,28 @@
         return `<p style="margin:8px 0 4px">${esc(p.id)} (${esc(REL_MAP[p.hubungan]?.label || p.hubungan)}) · ${money(p.nominal)}</p><div class="bar"><span style="width:${pct}%"></span></div>`;
       }).join('');
 
+      const blockedRows = (r.ahli_waris_terhalang || []).flatMap(group =>
+        (group.ids || []).map(id => {
+          const relative = (r.kandidat || []).find(p => p.id === id);
+          const label = REL_MAP[relative?.hubungan]?.label || group.ahli_waris;
+          return `<tr>
+          <td><b>${esc(id)}</b></td>
+          <td>${esc(label)}</td>
+          <td>${money(0)}</td>
+          <td>${esc(group.alasan)}</td>
+        </tr>`;
+        })).join('');
+      const blockedHtml = blockedRows
+        ? `<h3>Anggota Keluarga Terhalang (Tidak Menerima Bagian)</h3>
+           <table><tr><th>ID</th><th>Hubungan</th><th>Nominal</th><th>Alasan</th></tr>${blockedRows}</table>`
+        : (r.ahli_waris_terhalang || []).length
+          ? `<p>Kerabat terhalang: ${(r.ahli_waris_terhalang || []).map(x => `${esc(x.ahli_waris)} (${esc(x.alasan)})`).join(', ')}</p>`
+          : '<p>Anggota keluarga terhalang: Tidak ada.</p>';
+      const deceasedRows = (r.kandidat || []).filter(p => p.status_data === 'WAFAT_SEBELUM_PEWARIS')
+        .map(p => `<tr><td><b>${esc(p.id)}</b></td>
+          <td>${esc(REL_MAP[p.hubungan]?.label || p.hubungan)}</td>
+          <td>${money(0)}</td><td>Wafat sebelum pewaris; bukan penerima bagian.</td></tr>`).join('');
+
       const decisionsHtml = (r.decisions || []).length
         ? `<ul>${r.decisions.map(d => `<li><b>${esc(d.source_rule)}</b> (${esc(d.share_type)}${d.relative_id ? `, ID ${esc(d.relative_id)}` : ''}): ${esc((d.sources || []).join('; '))}</li>`).join('')}</ul>`
         : '<p class="muted">Tidak ada rincian keputusan tambahan.</p>';
@@ -1198,7 +1224,8 @@
           ${individualRows}
         </table>
         ${bars}
-        <p>Ahli waris terhalang: ${(r.ahli_waris_terhalang || []).map(x => `${esc(x.ahli_waris)} (${esc(x.alasan)})`).join(', ') || 'Tidak ada'}</p>
+        ${blockedHtml}
+        ${deceasedRows ? `<h3>Kerabat Penghubung yang Telah Wafat</h3><table><tr><th>ID</th><th>Hubungan</th><th>Nominal</th><th>Alasan</th></tr>${deceasedRows}</table>` : ''}
 
         <details open>
           <summary>Dasar Hukum &amp; Sumber Keputusan KB</summary>
